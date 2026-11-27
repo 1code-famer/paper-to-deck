@@ -1,0 +1,3 @@
+﻿# 3 Method
+
+Our approach utilizes a two-stage pipeline \cite{zhang2021} and reaches 91.2% accuracy on the internal benchmark (Fig. 2). It is important to note that the second stage may amplify label noise \cite{li2022}. The model proves that pre-training always helps, as shown in Table 1.

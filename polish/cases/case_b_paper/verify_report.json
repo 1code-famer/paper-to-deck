@@ -1,0 +1,62 @@
+{
+ "draft": "draft.txt",
+ "polished": "polished.txt",
+ "checks": {
+  "V1_numbers": {
+   "pass": true,
+   "detail": []
+  },
+  "V2_citations": {
+   "pass": true,
+   "detail": []
+  },
+  "V3_units": {
+   "pass": true,
+   "detail": []
+  },
+  "V4_float_refs": {
+   "pass": true,
+   "detail": []
+  },
+  "V5_hedging": {
+   "pass": true,
+   "detail": []
+  },
+  "V6_negation": {
+   "pass": true,
+   "detail": []
+  },
+  "V7_ledger": {
+   "pass": true,
+   "detail": []
+  },
+  "V8_structure": {
+   "pass": true,
+   "detail": []
+  },
+  "V9_glossary": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "issues": [],
+ "passed": true,
+ "summary": {
+  "V1_numbers": "pass",
+  "V2_citations": "pass",
+  "V3_units": "pass",
+  "V4_float_refs": "pass",
+  "V5_hedging": "pass",
+  "V6_negation": "pass",
+  "V7_ledger": "pass",
+  "V8_structure": "pass",
+  "V9_glossary": "pass"
+ },
+ "counts": {
+  "sentences": 8,
+  "words_draft": 158,
+  "words_polished": 158,
+  "edits_applied": 0,
+  "sentences_changed": 0
+ }
+}

@@ -1,0 +1,4 @@
+﻿sentence,type,rule,before,after,reason,applied
+S001,word_choice,R05b,utilizes,uses,utilize 在学术文本中通常不如 use,yes
+S002,concision,R04,It is important to note that,,空转开头，删除后句子更直接,yes
+S003,hedging,R10,proves,indicates,prove 强度过高；除非形式证明，否则用 indicates/suggests,yes

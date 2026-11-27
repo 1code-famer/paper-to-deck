@@ -1,0 +1,22 @@
+[
+  {"sentence": "S001", "type": "chinglish", "rule": "R12",
+   "before": "With the development of deep learning, more and more researchers utilize pre-trained language models.",
+   "after": "Deep learning has made pre-trained language models increasingly common.",
+   "reason": "中式开头套语 + 直译腔 more and more；改为陈述事实的句子，信息量不减"},
+  {"sentence": "S002", "type": "register", "rule": "R07",
+   "before": "These models play an important role in natural language processing, and they don't need task-specific architectures any more.",
+   "after": "These models are central to natural language processing, and they no longer require task-specific architectures.",
+   "reason": "去掉宣传化表述与口语缩合；否定范围保持（don't need → no longer require）"},
+  {"sentence": "S004", "type": "hedging", "rule": "R11",
+   "before": "As we all know, this proves that bidirectional pre-training is always better, as shown in Table 2 and Fig. 3.",
+   "after": "This indicates that bidirectional pre-training improves performance, as shown in Table 2 and Fig. 3.",
+   "reason": "As we all know 是口语套语、proves/always 是绝对化断言；降为 indicates 并保留图表指向"},
+  {"sentence": "S005", "type": "terminology", "rule": "G01",
+   "before": "The Bert model may reduce the training cost, but a lot of experiments are needed in order to confirm it.",
+   "after": "The BERT model may reduce training cost, but further experiments are needed to confirm this.",
+   "reason": "术语统一为 BERT；删冗余冠词与指代不清的 it，保留 may 的情态限定"},
+  {"sentence": "S006", "type": "citation", "rule": "R15",
+   "before": "According to the literature, the research shows that the performance is quite good, and it is worth noting that the error rate drops to 1.5% .",
+   "after": "Prior work reports strong performance, with the error rate dropping to 1.5%.",
+   "reason": "指代不明的 according to the literature、空转句 it is worth noting that、程度副词 quite 均删除；1.5% 原样保留，并提示需补具体引用"}
+]

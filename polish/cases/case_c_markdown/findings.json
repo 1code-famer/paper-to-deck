@@ -1,0 +1,115 @@
+{
+ "input": "draft.txt",
+ "sentences": [
+  {
+   "id": "S001",
+   "text": "# 3 Method\n\nOur approach utilizes a two-stage pipeline \\cite{zhang2021} and reaches 91.2% accuracy on the internal benchmark (Fig. 2)."
+  },
+  {
+   "id": "S002",
+   "text": "It is important to note that the second stage may amplify label noise \\cite{li2022}."
+  },
+  {
+   "id": "S003",
+   "text": "The model proves that pre-training always helps, as shown in Table 1."
+  }
+ ],
+ "counts": {
+  "sentences": 3,
+  "findings": 4,
+  "auto_fixable": 3,
+  "by_severity": {
+   "error": 0,
+   "warn": 4,
+   "info": 3
+  }
+ },
+ "findings": [
+  {
+   "sentence": "S001",
+   "rule": "R05b",
+   "category": "word_choice",
+   "severity": "warn",
+   "span": "utilizes",
+   "reason": "utilize 在学术文本中通常不如 use",
+   "snippet": "# 3 Method\n\nOur approach utilizes a two-stage pipeline \\cite{zhang2021} and reaches 91.2% accuracy on the internal benchmark (Fig. 2)."
+  },
+  {
+   "sentence": "S001",
+   "rule": "M01",
+   "category": "metrics",
+   "severity": "info",
+   "span": "",
+   "reason": "sentence metrics",
+   "metrics": {
+    "words": 20,
+    "hedges": [],
+    "boosters": [],
+    "negations": []
+   },
+   "snippet": "# 3 Method\n\nOur approach utilizes a two-stage pipeline \\cite{zhang2021} and reaches 91.2% accuracy on the internal benchmark (Fig. 2)."
+  },
+  {
+   "sentence": "S002",
+   "rule": "R04",
+   "category": "concision",
+   "severity": "warn",
+   "span": "It is important to note that",
+   "reason": "空转开头，删除后句子更直接",
+   "snippet": "It is important to note that the second stage may amplify label noise \\cite{li2022}."
+  },
+  {
+   "sentence": "S002",
+   "rule": "M01",
+   "category": "metrics",
+   "severity": "info",
+   "span": "",
+   "reason": "sentence metrics",
+   "metrics": {
+    "words": 14,
+    "hedges": [
+     "may"
+    ],
+    "boosters": [],
+    "negations": []
+   },
+   "snippet": "It is important to note that the second stage may amplify label noise \\cite{li2022}."
+  },
+  {
+   "sentence": "S003",
+   "rule": "R10",
+   "category": "hedging",
+   "severity": "warn",
+   "span": "proves",
+   "reason": "prove 强度过高；除非形式证明，否则用 indicates/suggests",
+   "snippet": "The model proves that pre-training always helps, as shown in Table 1."
+  },
+  {
+   "sentence": "S003",
+   "rule": "R11",
+   "category": "hedging",
+   "severity": "warn",
+   "span": "always",
+   "reason": "绝对量词容易与数据不一致，需核对",
+   "snippet": "The model proves that pre-training always helps, as shown in Table 1."
+  },
+  {
+   "sentence": "S003",
+   "rule": "M01",
+   "category": "metrics",
+   "severity": "info",
+   "span": "",
+   "reason": "sentence metrics",
+   "metrics": {
+    "words": 12,
+    "hedges": [],
+    "boosters": [
+     "proves",
+     "always"
+    ],
+    "negations": []
+   },
+   "snippet": "The model proves that pre-training always helps, as shown in Table 1."
+  }
+ ]
+}

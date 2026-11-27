@@ -1,0 +1,291 @@
+{
+ "input": "draft.txt",
+ "sentences": [
+  {
+   "id": "S001",
+   "text": "With the development of deep learning, more and more researchers utilize pre-trained language models."
+  },
+  {
+   "id": "S002",
+   "text": "These models play an important role in natural language processing, and they don't need task-specific architectures any more."
+  },
+  {
+   "id": "S003",
+   "text": "It is important to note that BERT achieves a score of 80.5% on GLUE, due to the fact that it is pre-trained on unlabeled text [12]."
+  },
+  {
+   "id": "S004",
+   "text": "As we all know, this proves that bidirectional pre-training is always better, as shown in Table 2 and Fig. 3."
+  },
+  {
+   "id": "S005",
+   "text": "The Bert model may reduce the training cost, but a lot of experiments are needed in order to confirm it."
+  },
+  {
+   "id": "S006",
+   "text": "According to the literature, the research shows that the performance is quite good, and it is worth noting that the error rate drops to 1.5% ."
+  }
+ ],
+ "counts": {
+  "sentences": 6,
+  "findings": 17,
+  "auto_fixable": 10,
+  "by_severity": {
+   "error": 7,
+   "warn": 10,
+   "info": 6
+  }
+ },
+ "findings": [
+  {
+   "sentence": "S001",
+   "rule": "R05",
+   "category": "word_choice",
+   "severity": "warn",
+   "span": "utilize",
+   "reason": "utilize 在学术文本中通常不如 use",
+   "snippet": "With the development of deep learning, more and more researchers utilize pre-trained language models."
+  },
+  {
+   "sentence": "S001",
+   "rule": "R12",
+   "category": "chinglish",
+   "severity": "warn",
+   "span": "With the development of",
+   "reason": "中式开头套语；改法取决于具体动因，需改写整句",
+   "snippet": "With the development of deep learning, more and more researchers utilize pre-trained language models."
+  },
+  {
+   "sentence": "S001",
+   "rule": "R14",
+   "category": "chinglish",
+   "severity": "error",
+   "span": "more and more",
+   "reason": "直译腔；increasingly 需重排语序，需人工改写",
+   "snippet": "With the development of deep learning, more and more researchers utilize pre-trained language models."
+  },
+  {
+   "sentence": "S001",
+   "rule": "M01",
+   "category": "metrics",
+   "severity": "info",
+   "span": "",
+   "reason": "sentence metrics",
+   "metrics": {
+    "words": 14,
+    "hedges": [],
+    "boosters": [],
+    "negations": []
+   },
+   "snippet": "With the development of deep learning, more and more researchers utilize pre-trained language models."
+  },
+  {
+   "sentence": "S002",
+   "rule": "R07",
+   "category": "register",
+   "severity": "error",
+   "span": "don't",
+   "reason": "缩写形式不符合学术语域，应展开",
+   "snippet": "These models play an important role in natural language processing, and they don't need task-specific architectures any more."
+  },
+  {
+   "sentence": "S002",
+   "rule": "R13",
+   "category": "chinglish",
+   "severity": "warn",
+   "span": "play an important role in",
+   "reason": "宣传化表述；替换需同时调整主谓一致，需人工改写",
+   "snippet": "These models play an important role in natural language processing, and they don't need task-specific architectures any more."
+  },
+  {
+   "sentence": "S002",
+   "rule": "M01",
+   "category": "metrics",
+   "severity": "info",
+   "span": "",
+   "reason": "sentence metrics",
+   "metrics": {
+    "words": 18,
+    "hedges": [],
+    "boosters": [],
+    "negations": [
+     "don't"
+    ]
+   },
+   "snippet": "These models play an important role in natural language processing, and they don't need task-specific architectures any more."
+  },
+  {
+   "sentence": "S003",
+   "rule": "R02",
+   "category": "concision",
+   "severity": "error",
+   "span": "due to the fact that",
+   "reason": "冗长连词，替换为 because",
+   "snippet": "It is important to note that BERT achieves a score of 80.5% on GLUE, due to the fact that it is pre-trained on unlabeled text [12]."
+  },
+  {
+   "sentence": "S003",
+   "rule": "R04",
+   "category": "concision",
+   "severity": "warn",
+   "span": "It is important to note that",
+   "reason": "空转开头，删除后句子更直接",
+   "snippet": "It is important to note that BERT achieves a score of 80.5% on GLUE, due to the fact that it is pre-trained on unlabeled text [12]."
+  },
+  {
+   "sentence": "S003",
+   "rule": "M01",
+   "category": "metrics",
+   "severity": "info",
+   "span": "",
+   "reason": "sentence metrics",
+   "metrics": {
+    "words": 26,
+    "hedges": [],
+    "boosters": [],
+    "negations": []
+   },
+   "snippet": "It is important to note that BERT achieves a score of 80.5% on GLUE, due to the fact that it is pre-trained on unlabeled text [12]."
+  },
+  {
+   "sentence": "S004",
+   "rule": "R10",
+   "category": "hedging",
+   "severity": "warn",
+   "span": "proves",
+   "reason": "prove 强度过高；除非形式证明，否则用 indicates/suggests",
+   "snippet": "As we all know, this proves that bidirectional pre-training is always better, as shown in Table 2 and Fig. 3."
+  },
+  {
+   "sentence": "S004",
+   "rule": "R11",
+   "category": "hedging",
+   "severity": "warn",
+   "span": "always",
+   "reason": "绝对量词容易与数据不一致，需核对",
+   "snippet": "As we all know, this proves that bidirectional pre-training is always better, as shown in Table 2 and Fig. 3."
+  },
+  {
+   "sentence": "S004",
+   "rule": "R23",
+   "category": "register",
+   "severity": "error",
+   "span": "As we all know",
+   "reason": "口语化套语，学术文本不应出现",
+   "snippet": "As we all know, this proves that bidirectional pre-training is always better, as shown in Table 2 and Fig. 3."
+  },
+  {
+   "sentence": "S004",
+   "rule": "M01",
+   "category": "metrics",
+   "severity": "info",
+   "span": "",
+   "reason": "sentence metrics",
+   "metrics": {
+    "words": 20,
+    "hedges": [],
+    "boosters": [
+     "proves",
+     "always"
+    ],
+    "negations": []
+   },
+   "snippet": "As we all know, this proves that bidirectional pre-training is always better, as shown in Table 2 and Fig. 3."
+  },
+  {
+   "sentence": "S005",
+   "rule": "R01",
+   "category": "concision",
+   "severity": "warn",
+   "span": "in order to",
+   "reason": "冗余不定式标记，学术写作中直接用 to",
+   "snippet": "The Bert model may reduce the training cost, but a lot of experiments are needed in order to confirm it."
+  },
+  {
+   "sentence": "S005",
+   "rule": "R06",
+   "category": "register",
+   "severity": "error",
+   "span": "a lot of",
+   "reason": "口语化量词",
+   "snippet": "The Bert model may reduce the training cost, but a lot of experiments are needed in order to confirm it."
+  },
+  {
+   "sentence": "S005",
+   "rule": "M01",
+   "category": "metrics",
+   "severity": "info",
+   "span": "",
+   "reason": "sentence metrics",
+   "metrics": {
+    "words": 20,
+    "hedges": [
+     "may"
+    ],
+    "boosters": [],
+    "negations": []
+   },
+   "snippet": "The Bert model may reduce the training cost, but a lot of experiments are needed in order to confirm it."
+  },
+  {
+   "sentence": "S006",
+   "rule": "R04",
+   "category": "concision",
+   "severity": "warn",
+   "span": "it is worth noting that",
+   "reason": "空转开头，删除后句子更直接",
+   "snippet": "According to the literature, the research shows that the performance is quite good, and it is worth noting that the error rate drops to 1.5% ."
+  },
+  {
+   "sentence": "S006",
+   "rule": "R15",
+   "category": "citation",
+   "severity": "warn",
+   "span": "According to the literature",
+   "reason": "指代不明，应给出具体引用",
+   "snippet": "According to the literature, the research shows that the performance is quite good, and it is worth noting that the error rate drops to 1.5% ."
+  },
+  {
+   "sentence": "S006",
+   "rule": "R16",
+   "category": "clarity",
+   "severity": "warn",
+   "span": "the research shows",
+   "reason": "主语过泛，应写明谁做了什么",
+   "snippet": "According to the literature, the research shows that the performance is quite good, and it is worth noting that the error rate drops to 1.5% ."
+  },
+  {
+   "sentence": "S006",
+   "rule": "R18",
+   "category": "format",
+   "severity": "error",
+   "span": " .",
+   "reason": "标点前多余空格",
+   "snippet": "According to the literature, the research shows that the performance is quite good, and it is worth noting that the error rate drops to 1.5% ."
+  },
+  {
+   "sentence": "S006",
+   "rule": "M01",
+   "category": "metrics",
+   "severity": "info",
+   "span": "",
+   "reason": "sentence metrics",
+   "metrics": {
+    "words": 26,
+    "hedges": [],
+    "boosters": [],
+    "negations": []
+   },
+   "snippet": "According to the literature, the research shows that the performance is quite good, and it is worth noting that the error rate drops to 1.5% ."
+  },
+  {
+   "sentence": "S005",
+   "rule": "G01",
+   "category": "terminology",
+   "severity": "error",
+   "span": "Bert",
+   "reason": "术语大小写不统一：应为「BERT」",
+   "snippet": "The Bert model may reduce the training cost, but a lot of experiments are needed in order to confirm it."
+  }
+ ]
+}

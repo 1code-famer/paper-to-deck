@@ -1,0 +1,4 @@
+﻿[
+  {"term": "BERT", "canonical": "BERT", "variants": ["Bert", "bert"]},
+  {"term": "GLUE", "canonical": "GLUE", "variants": ["Glue"]}
+]
