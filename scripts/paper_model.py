@@ -269,7 +269,7 @@ def main() -> int:
     if title_block:
         idx = blocks_all.index(title_block)
         picked = []
-        for nb in blocks_all[idx + 1: idx + 5]:
+        for nb in blocks_all[idx + 1: idx + 6]:
             if nb["page"] != 1:
                 break
             low = nb["text"].lower()
@@ -277,6 +277,8 @@ def main() -> int:
                 break
             if len(nb["text"]) > 400:
                 break
+            if NOISE.match(nb["text"].strip()):
+                continue
             picked.append(nb["text"].replace("\n", " "))
             if len(picked) >= 2:
                 break

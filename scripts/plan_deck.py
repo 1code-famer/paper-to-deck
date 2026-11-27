@@ -40,14 +40,27 @@ def sentences(text: str) -> list[str]:
     return [p.strip() for p in parts if len(p.strip()) > 20]
 
 
+CLAUSE_SEPS = ("; ", ", ", "，", "、", " — ", " - ", "；", "：")
+
+
 def shorten(text: str, limit: int = MAX_BULLET_CHARS) -> str:
+    """Cut a paper sentence down to a spoken phrase.
+
+    Prefer a clause boundary over a hard character cut: "Here, the encoder maps …"
+    reads as a phrase, while "… symbol representations(x1, …" reads as a bug.  Only
+    fall back to an ellipsis when there is no boundary in the second half.
+    """
     text = re.sub(r"\s+", " ", text).strip()
     if len(text) <= limit:
         return text
     cut = text[:limit]
+    for sep in CLAUSE_SEPS:
+        i = cut.rfind(sep)
+        if i >= limit * 0.5:
+            return cut[:i].rstrip(" ,;，；、:")
     if " " in cut[limit // 2:]:
         cut = cut[: cut.rfind(" ")]
-    return cut.rstrip(",;，；") + "…"
+    return cut.rstrip(" ,;，；:") + "…"
 
 
 CAPTION_LIKE = re.compile(r"^\s*(Figure|Fig\.?|Table|图|表)\s*\d+", re.I)
@@ -210,6 +223,15 @@ def main() -> int:
             "回到第 2 页的问题，说明它被回答到什么程度、还留下什么。")
 
     # budget
+    for s in slides:
+        if s["bullets"] or s["kind"] == "title":
+            continue
+        page = s["evidence"][0]["page"] if s["evidence"] else None
+        s["bullets"] = [f"本页其余内容未引用：该段落在 PDF 中字间空格丢失，见原文 p.{page}"]
+        s["notes"] = (s.get("notes", "") +
+                      " 本页只有一句可用正文，其余段落因字间空格丢失未做引用；"
+                      "被追问时直接翻原文对应页。")
+
     if len(slides) > args.max_slides:
         keep = slides[: args.max_slides - 1] + [slides[-1]]
         slides = keep

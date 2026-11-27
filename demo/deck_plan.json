@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Attention Is All You Need",
-  "authors": "arXiv:1706.03762v7  [cs.CL]  2 Aug 2023 · Ashish Vaswani∗",
+  "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
   "audience": "课题组组会",
   "minutes": 15,
   "per_slide_seconds": 150,
@@ -14,7 +14,7 @@
    "n": 1,
    "kind": "title",
    "title": "Attention Is All You Need",
-   "claim": "arXiv:1706.03762v7  [cs.CL]  2 Aug 2023 · Ashish Vaswani∗",
+   "claim": "Ashish Vaswani∗ · Noam Shazeer∗",
    "bullets": [],
    "evidence": [
     {
@@ -32,7 +32,7 @@
    "n": 2,
    "kind": "claim",
    "title": "研究问题",
-   "claim": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been…",
+   "claim": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular",
    "bullets": [
     "Recurrent models typically factor computation along the symbol positions of the input and…",
     "Attention mechanisms have become an integral part of compelling sequence modeling and…"
@@ -62,7 +62,9 @@
    "kind": "claim",
    "title": "现有做法的缺口",
    "claim": "Attention mechanisms have become an integral part of compelling sequence modeling and transduc- tion models in various…",
-   "bullets": [],
+   "bullets": [
+    "本页其余内容未引用：该段落在 PDF 中字间空格丢失，见原文 p.2"
+   ],
    "evidence": [
     {
      "page": 2,
@@ -70,15 +72,17 @@
      "what": "研究缺口"
     }
    ],
-   "notes": "把缺口说得具体：是精度、成本还是适用范围的限制。不要在这里评价方法好坏。",
+   "notes": "把缺口说得具体：是精度、成本还是适用范围的限制。不要在这里评价方法好坏。 本页只有一句可用正文，其余段落因字间空格丢失未做引用；被追问时直接翻原文对应页。",
    "visual": null
   },
   {
    "n": 4,
    "kind": "method",
    "title": "方法总览",
-   "claim": "The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers…",
-   "bullets": [],
+   "claim": "The Transformer follows this overall architecture using stacked self-attention and point-wise",
+   "bullets": [
+    "本页其余内容未引用：该段落在 PDF 中字间空格丢失，见原文 p.3"
+   ],
    "evidence": [
     {
      "page": 3,
@@ -86,7 +90,7 @@
      "what": "方法描述"
     }
    ],
-   "notes": "讲清输入、关键步骤和与前法的差别。示意图仅用于说明结构，不是实验结果。",
+   "notes": "讲清输入、关键步骤和与前法的差别。示意图仅用于说明结构，不是实验结果。 本页只有一句可用正文，其余段落因字间空格丢失未做引用；被追问时直接翻原文对应页。",
    "visual": {
     "figure": null,
     "page": 2
@@ -98,8 +102,8 @@
    "title": "6.1 Machine Translation",
    "claim": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2)…",
    "bullets": [
-    "On the WMT 2014 English-to-French translation task, our big model achieves a BLEU score of…",
-    "For the base models, we used a single model obtained by averaging the last 5 checkpoints…"
+    "On the WMT 2014 English-to-French translation task",
+    "For the base models, we used a single model obtained by averaging the last 5 checkpoints"
    ],
    "evidence": [
     {
@@ -134,7 +138,7 @@
    "n": 6,
    "kind": "conclusion",
    "title": "结论与下一步",
-   "claim": "In this work, we presented the Transformer, the first sequence transduction model based entirely on attention…",
+   "claim": "In this work, we presented the Transformer, the first sequence transduction model based entirely on attention",
    "bullets": [
     "We are excited about the future of attention-based models and plan to apply them to other…",
     "Acknowledgements We are grateful to Nal Kalchbrenner and Stephan Gouws for their fruitful…"
