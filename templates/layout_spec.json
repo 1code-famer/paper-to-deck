@@ -1,0 +1,30 @@
+{
+  "name": "clean-lab-16x9",
+  "description": "16:9 学术汇报版式：深色标题、单一强调色、页脚固定放证据定位。数值可按单位/会议模板替换，但保持字号层级与页脚位置不变。",
+  "slide_size": [13.333, 7.5],
+  "margin_in": 0.62,
+  "font": "Microsoft YaHei",
+  "title_pt": 30,
+  "claim_pt": 20,
+  "body_pt": 24,
+  "min_body_pt": 16,
+  "footer_pt": 10,
+  "title_max_chars": 46,
+  "title_height_in": 0.95,
+  "claim_height_in": 0.95,
+  "footer_in": 0.75,
+  "bullet_gap_pt": 8,
+  "colors": {
+    "title": "1F2A44",
+    "claim": "2B5CE6",
+    "body": "333A45",
+    "footer": "8A8F98"
+  },
+  "rules": {
+    "max_bullets_per_slide": 4,
+    "max_bullet_chars": 95,
+    "notes_must_not_repeat_bullets": true,
+    "every_slide_needs_evidence": true,
+    "figure_caption_font_pt": 10
+  }
+}

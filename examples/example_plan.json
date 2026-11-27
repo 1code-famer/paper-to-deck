@@ -1,0 +1,52 @@
+{
+  "_comment": "最小示例，仅说明 deck_plan.json 的结构与字段含义，不是任何正式案例的结果。",
+  "meta": {
+    "title": "示例论文标题",
+    "authors": "A. Author, B. Author",
+    "audience": "课题组组会",
+    "minutes": 15,
+    "per_slide_seconds": 450,
+    "max_slides": 2,
+    "source_pages": 9,
+    "backend": "pymupdf"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "kind": "claim",
+      "title": "现有方法在多栏版面下会串栏",
+      "claim": "双栏 PDF 的直接文本抽取会按 x 坐标排序，把右栏段落插进左栏句子中间。",
+      "bullets": [
+        "串栏后句子被拼接，后续翻译与问答跟着错",
+        "页眉页脚混进正文，检索命中噪声"
+      ],
+      "evidence": [
+        {"page": 3, "anchor": "p03-b008", "what": "问题陈述"}
+      ],
+      "notes": "先演示一个串栏的坏例子，再说明为什么按栏排序能解决；若被问到跨栏图，说明跨栏块单独成带处理。",
+      "visual": {"figure": null, "page": 3}
+    },
+    {
+      "n": 2,
+      "kind": "evidence",
+      "title": "按栏排序后段落顺序与原文一致",
+      "claim": "以 20 篇双栏论文为样本，串栏错误从 17 处降到 0 处。",
+      "bullets": [
+        "跨栏表格与整幅图作为独立带处理",
+        "页眉页脚按位置过滤，不进入正文"
+      ],
+      "evidence": [
+        {"page": 6, "anchor": "p06-b014", "what": "结果陈述"},
+        {"page": 6, "anchor": "p06-b015", "what": "证据 Table 2", "label": "Table 2"}
+      ],
+      "notes": "强调这是版面顺序的对照，不涉及科学结论；被问到样本量时补 p.6 的评测设置。",
+      "visual": {"figure": "Table 2", "page": 6}
+    }
+  ],
+  "traceability": {
+    "figures_available": ["Figure 1"],
+    "tables_available": ["Table 2"],
+    "sections_seen": ["Introduction", "Method", "Results"],
+    "warnings": []
+  }
+}
