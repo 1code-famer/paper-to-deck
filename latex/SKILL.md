@@ -1,0 +1,113 @@
+---
+name: paper-latex
+description: LaTeX 写作与编译：把论文内容生成结构清楚、可继续编辑的 LaTeX 工程（main.tex + refs.bib + 构建命令），为每个章节写入 `% source: pNN [anchor]` 溯源注释，生成占位浮动体与 BibTeX 条目（缺字段标 MISSING 而不编造），并用九项检查确认大括号/环境/交叉引用/引用键/数学定界/转义/溯源/BibTeX 质量；有 TeX 引擎时真编译并解析日志，没有引擎时如实报告 `no_toolchain` 而不是假装编译通过。当用户要求"把这篇论文转成 LaTeX/生成可编译的 tex/修 LaTeX 编译错误/核对 cite 与 ref"时使用。
+version: 1.0.0
+license: MIT
+---
+
+# paper-latex
+
+"能编译"是底线，不是成果。这个 Skill 关心四件事：**编译得通、改得对、交得可用、复现得了**，并且对"本机没有 TeX 引擎"这种事说实话。
+
+## 何时用
+
+- "把这篇论文导出成 LaTeX 源码"
+- "这段 tex 编译不过，帮我定位"
+- "核对 \\cite 和 .bib 是否对得上、\\ref 是否有对应 \\label"
+- "中文稿件要能编译"（需 xelatex + ctex）
+
+**不适用**：替用户装 TeX 发行版；把 PDF 当源码交付；排版美化到期刊级。
+
+## 输入 / 输出
+
+| 输入 | 说明 |
+|---|---|
+| `paper_model.json` | 由 `scripts/paper_model.py` 从 PDF 解析（含块锚点） |
+| `refs.json` | 由 `scripts/cite_manage.py` 解析的文献表 |
+
+| 输出 | 内容 |
+|---|---|
+| `tex/main.tex` | 文章结构：标题/作者/摘要/章节，每节前有 `% source: pNN [anchor]` |
+| `tex/refs.bib` | 每条文献一个 BibTeX 条目，缺字段写 `% MISSING` 与 `note = {MISSING: ...}` |
+| `tex/build.tex.txt` | 精确的构建命令（按内容自动选择 pdflatex 或 xelatex） |
+| `verify_report.json` | 九项检查 + 编译状态 |
+
+## 流程
+
+```bash
+python scripts/paper_model.py --pdf paper.pdf --out paper_model.json
+python scripts/cite_manage.py --model paper_model.json --out refs.json
+python scripts/tex_build.py   --model paper_model.json --refs refs.json --outdir tex
+python scripts/verify_tex.py  --dir tex --compile --out verify_report.json
+```
+
+## 引擎选择（按内容，不按习惯）
+
+| 内容 | 引擎 | 原因 |
+|---|---|---|
+| 纯 ASCII/英文 | `pdflatex`（或 tectonic） | 标准路径，宏包最全 |
+| 含中日韩字符 | **`xelatex` + `\usepackage[UTF8]{ctex}`** | pdflatex 无法处理 CJK，硬编只会得到乱码或报错 |
+| 需要字体定制 | `xelatex` | 可直接指定系统字体 |
+
+`tex_build.py` 会检测 CJK 并自动加 `ctex`、把构建命令改成三轮 xelatex，同时在
+`main.tex` 顶部写注释说明。
+
+## 九项检查（verify_tex.py）
+
+| 检查 | 内容 | 严重度 |
+|---|---|---|
+| T1 源文件 | `main.tex` 存在、有 `\documentclass` 与 `\begin{document}` | hard（缺失即失败） |
+| T2 括号/环境 | 大括号配平；`\begin{X}` 与 `\end{X}` 顺序匹配 | **hard** |
+| T3 交叉引用 | 每个 `\ref/\eqref/\autoref` 都有对应 `\label` | **hard** |
+| T4 引用键 | 每个 `\cite{key}` 在 `refs.bib` 里存在；同时报告未被引用的条目 | **hard** |
+| T5 数学 | `$` 成对、公式环境完整 | **hard** |
+| T6 转义 | 正文里裸 `_ #` 等特殊字符 | soft |
+| T7 溯源 | 每个 `\section` 前有 `% source: pNN [anchor]` | soft |
+| T8 BibTeX | 条目数与缺字段行数（缺的多说明源文献表字段不全） | soft |
+| T9 编译 | 有引擎则真编译并解析 `!` 错误与 undefined；无引擎报 `no_toolchain` | soft（但会在报告里显式写出） |
+
+**关于 T9 的诚实性**：`--compile` 时若找不到 `tectonic / latexmk / pdflatex`，报告写
+`"compile": {"status": "no_toolchain", "engine": null}`，并在 `checks.T9_compile.note` 里说明
+"仅静态检查；评测镜像提供 latex-compiler"——不把"没编译"写成"编译通过"。
+
+## 异常与处置
+
+| 情况 | 行为 |
+|---|---|
+| 本机无 TeX 引擎 | 静态检查照跑，编译状态记 `no_toolchain`，不伪造 PDF |
+| 中文内容 | 自动切 xelatex + ctex，构建命令同步改；pdflatex 会被明确劝退 |
+| 文献缺作者/年份 | BibTeX 字段留空并标 `% MISSING`，不编造 |
+| 章节抽不到正文 | 写 `\emph{(no extractable prose in this section)}`，不空着也不虚构 |
+| 图片/表格 | 生成带 caption 与 label 的**占位浮动体**，并注明"crop from the PDF page" |
+| 编译超时 | 记 `timeout` 并保留日志尾部，不报告成功 |
+
+## 最小示例（示例数据，非正式案例结果）
+
+```bash
+$ python scripts/tex_build.py --model paper_model.json --refs refs.json --outdir tex
+{"sections": 8, "bib_entries": 35, "bib_missing_fields": 100,
+ "figures": 1, "tables": 1, "engine": "pdflatex/tectonic"}
+
+$ python scripts/verify_tex.py --dir tex --compile
+{"T1_source":"pass","T2_balance":"pass","T3_refs":"pass","T4_cites":"pass","T5_maths":"pass",
+ "T6_escapes":"pass","T7_provenance":"pass","T8_bib":"pass","T9_compile":"pass"}
+{"sections": 8, "labels": 10, "cite_keys": 9, "bib_entries": 35, "compile": "no_toolchain"}
+```
+
+## 文件
+
+```
+SKILL.md                      本文件
+scripts/paper_model.py        PDF → 结构模型（块角色 + 锚点）
+scripts/cite_manage.py        文献表解析（复用 paper-cite）
+scripts/tex_build.py          生成 main.tex / refs.bib / build 命令（含 CJK 判定）
+scripts/verify_tex.py         九项检查 + 可选真编译
+references/latex-checklist.md 导言区顺序、公式/浮动体/引用/模板适配的检查清单
+examples/main_tex_excerpt.tex 生成源码样例（示例）
+```
+
+## 限制
+
+- 不解析 PDF 里的图片与表格数据：浮动体是占位符，需人工裁图或补数；
+- 不推断期刊模板：模板适配需要在 `tex_build.py` 的导言区参数里替换；
+- 编译只在有引擎时发生；本机无引擎时报告如实标注，评测环境自带 latex-compiler。

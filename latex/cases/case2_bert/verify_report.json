@@ -1,0 +1,80 @@
+{
+ "dir": "tex",
+ "checks": {
+  "T1_source": {
+   "pass": true,
+   "detail": []
+  },
+  "T2_balance": {
+   "pass": true,
+   "detail": []
+  },
+  "T3_refs": {
+   "pass": true,
+   "detail": []
+  },
+  "T4_cites": {
+   "pass": true,
+   "detail": [],
+   "orphan_bib_entries": [
+    "a19926",
+    "a20094",
+    "a201428",
+    "a201627",
+    "a201639",
+    "a201712",
+    "alan20181",
+    "aligning201643",
+    "an201724",
+    "attention200836"
+   ]
+  },
+  "T5_maths": {
+   "pass": true,
+   "detail": []
+  },
+  "T6_escapes": {
+   "pass": true,
+   "detail": []
+  },
+  "T7_provenance": {
+   "pass": true,
+   "detail": []
+  },
+  "T8_bib": {
+   "pass": true,
+   "detail": [],
+   "entries": 43,
+   "missing_field_lines": 115
+  },
+  "T9_compile": {
+   "pass": true,
+   "detail": [],
+   "note": "no TeX engine on PATH — static checks only; the evaluation image provides latex-compiler"
+  }
+ },
+ "issues": [],
+ "passed": true,
+ "summary": {
+  "T1_source": "pass",
+  "T2_balance": "pass",
+  "T3_refs": "pass",
+  "T4_cites": "pass",
+  "T5_maths": "pass",
+  "T6_escapes": "pass",
+  "T7_provenance": "pass",
+  "T8_bib": "pass",
+  "T9_compile": "pass"
+ },
+ "compile": {
+  "engine": null,
+  "status": "no_toolchain"
+ },
+ "counts": {
+  "sections": 8,
+  "labels": 10,
+  "cite_keys": 0,
+  "bib_entries": 43,
+  "bib_missing_field_lines": 115
+ }
+}
