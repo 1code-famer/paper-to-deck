@@ -1,0 +1,86 @@
+{
+ "slides": [
+  {
+   "n": 1,
+   "title_placeholder": true,
+   "body_placeholder": true,
+   "footer_placeholder": false,
+   "kind": "title",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+   "evidence": 1
+  },
+  {
+   "n": 2,
+   "title_placeholder": true,
+   "body_placeholder": true,
+   "footer_placeholder": false,
+   "kind": "claim",
+   "title": "研究问题",
+   "evidence": 1
+  },
+  {
+   "n": 3,
+   "title_placeholder": true,
+   "body_placeholder": true,
+   "footer_placeholder": false,
+   "kind": "claim",
+   "title": "现有做法的缺口",
+   "evidence": 1
+  },
+  {
+   "n": 4,
+   "title_placeholder": true,
+   "body_placeholder": true,
+   "footer_placeholder": false,
+   "kind": "evidence",
+   "title": "4.1 GLUE",
+   "evidence": 3
+  },
+  {
+   "n": 5,
+   "title_placeholder": true,
+   "body_placeholder": true,
+   "footer_placeholder": false,
+   "kind": "evidence",
+   "title": "4.2 SQuAD v1.1",
+   "evidence": 5
+  }
+ ],
+ "dropped": [],
+ "figures": [
+  {
+   "slide": 4,
+   "path": "figures\\slide04.png",
+   "label": "Figure 2",
+   "page": 5
+  },
+  {
+   "slide": 5,
+   "path": "figures\\slide05.png",
+   "label": "Table2s",
+   "page": 6
+  }
+ ],
+ "template": {
+  "path": "D:\\ppt-work\\organizer-template.pptx",
+  "layout": "Title and Content",
+  "layout_score": 8,
+  "layouts": [
+   "Title Slide",
+   "Title and Content",
+   "Section Header",
+   "Two Content",
+   "Comparison",
+   "Title Only",
+   "Blank",
+   "Content with Caption",
+   "Picture with Caption",
+   "Title and Vertical Text",
+   "Vertical Title and Text"
+  ]
+ },
+ "warnings": [],
+ "mode": "template",
+ "out": "deck.pptx",
+ "slide_count": 5
+}

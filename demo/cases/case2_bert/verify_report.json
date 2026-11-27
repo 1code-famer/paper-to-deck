@@ -1,0 +1,40 @@
+{
+ "deck": "deck.pptx",
+ "slides": 5,
+ "checks": {
+  "C1_coverage": {
+   "pass": true,
+   "detail": []
+  },
+  "C2_locators": {
+   "pass": true,
+   "detail": []
+  },
+  "C3_numbers": {
+   "pass": true,
+   "detail": []
+  },
+  "C4_separation": {
+   "pass": true,
+   "detail": []
+  },
+  "C5_budget": {
+   "pass": true,
+   "detail": []
+  },
+  "C6_rendering": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "issues": [],
+ "passed": true,
+ "summary": {
+  "C1_coverage": "pass",
+  "C2_locators": "pass",
+  "C3_numbers": "pass",
+  "C4_separation": "pass",
+  "C5_budget": "pass",
+  "C6_rendering": "pass"
+ }
+}

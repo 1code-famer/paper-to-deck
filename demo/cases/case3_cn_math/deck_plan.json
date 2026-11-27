@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "title": "双边幂级数 收敛环 有奇点的函数 sum_ n infty infty CnJn",
+  "authors": "计算积分奇点分类 习题4 · 5证明 方法 sum_ n1 infty anzn 收敛半径为R forall left z right R sum left an left cdot right J right n 收敛 x left Rean left cdot right J right n leq left an left cdot right J right n",
+  "audience": "课题组组会",
+  "minutes": 15,
+  "per_slide_seconds": 300,
+  "max_slides": 11,
+  "source_pages": 5,
+  "backend": "pymupdf"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "kind": "title",
+   "title": "双边幂级数 收敛环 有奇点的函数 sum_ n infty infty CnJn",
+   "claim": "计算积分奇点分类 习题4 · 5证明 方法 sum_ n1 infty anzn 收敛半径为R forall left z right R sum left an left cdot right J right n 收敛 x left Rean left cdot right J right n leq left an left cdot right J right n",
+   "bullets": [],
+   "evidence": [
+    {
+     "page": 1,
+     "anchor": "p01-b001",
+     "what": "论文标题与作者"
+    }
+   ],
+   "notes": "开场：这篇论文解决什么问题，为什么值得在课题组组会讲。",
+   "visual": {
+    "figure": null
+   }
+  },
+  {
+   "n": 2,
+   "kind": "claim",
+   "title": "研究问题",
+   "claim": "解析函数 幂级数sum_ n0 infty an cdot 7n 收敛圆 收敛半径",
+   "bullets": [
+    "双边幂级数 收敛环 有奇点的函数 sum_ n infty infty CnJn",
+    "therefore当left 7 right R时 sum Rean left cdot right Jn 收敛"
+   ],
+   "evidence": [
+    {
+     "page": 1,
+     "anchor": "p01-b002",
+     "what": "问题陈述"
+    },
+    {
+     "page": 1,
+     "anchor": "p01-b004",
+     "what": "问题陈述"
+    },
+    {
+     "page": 1,
+     "anchor": "p01-b007",
+     "what": "问题陈述"
+    }
+   ],
+   "notes": "这一页只立问题，不讲方法。强调论文与前人工作的差别；如果听众问「为什么不直接用现有方法」，回到下一页的缺口。",
+   "visual": null
+  },
+  {
+   "n": 3,
+   "kind": "claim",
+   "title": "现有做法的缺口",
+   "claim": "therefore当left 7 right R时 sum Rean left cdot right Jn 收敛",
+   "bullets": [
+    "本页其余内容未引用：该段落在 PDF 中字间空格丢失，见原文 p.1"
+   ],
+   "evidence": [
+    {
+     "page": 1,
+     "anchor": "p01-b007",
+     "what": "研究缺口"
+    }
+   ],
+   "notes": "把缺口说得具体：是精度、成本还是适用范围的限制。不要在这里评价方法好坏。 本页只有一句可用正文，其余段落因字间空格丢失未做引用；被追问时直接翻原文对应页。",
+   "visual": null
+  }
+ ],
+ "traceability": {
+  "figures_available": [],
+  "tables_available": [],
+  "sections_seen": [
+   "Front matter"
+  ],
+  "warnings": [
+   "p01-b006 skipped: word spacing lost in PDF"
+  ]
+ }
+}

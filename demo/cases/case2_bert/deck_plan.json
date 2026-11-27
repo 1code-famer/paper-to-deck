@@ -1,0 +1,220 @@
+{
+ "meta": {
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+  "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+  "audience": "课题组组会",
+  "minutes": 15,
+  "per_slide_seconds": 180,
+  "max_slides": 11,
+  "source_pages": 16,
+  "backend": "pymupdf"
+ },
+ "slides": [
+  {
+   "n": 1,
+   "kind": "title",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+   "claim": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+   "bullets": [],
+   "evidence": [
+    {
+     "page": 1,
+     "anchor": "p01-b001",
+     "what": "论文标题与作者"
+    }
+   ],
+   "notes": "开场：这篇论文解决什么问题，为什么值得在课题组组会讲。",
+   "visual": {
+    "figure": null
+   }
+  },
+  {
+   "n": 2,
+   "kind": "claim",
+   "title": "研究问题",
+   "claim": "Weintroduceanewlanguagerepresenta- tionmodelcalledBERT,whichstandsfor BidirectionalEncoderRepresentationsfrom…",
+   "bullets": [
+    "Itobtainsnewstate-of-the-artre- sultsonelevennaturallanguageprocessing…"
+   ],
+   "evidence": [
+    {
+     "page": 1,
+     "anchor": "p01-b001",
+     "what": "问题陈述"
+    }
+   ],
+   "notes": "这一页只立问题，不讲方法。强调论文与前人工作的差别；如果听众问「为什么不直接用现有方法」，回到下一页的缺口。",
+   "visual": null
+  },
+  {
+   "n": 3,
+   "kind": "claim",
+   "title": "现有做法的缺口",
+   "claim": "There is a long history of pre-training general lan- guagerepresentations,andwebrieﬂyreviewthe most widely-used…",
+   "bullets": [
+    "本页其余内容未引用：该段落在 PDF 中字间空格丢失，见原文 p.2"
+   ],
+   "evidence": [
+    {
+     "page": 2,
+     "anchor": "p02-b006",
+     "what": "研究缺口"
+    }
+   ],
+   "notes": "把缺口说得具体：是精度、成本还是适用范围的限制。不要在这里评价方法好坏。 本页只有一句可用正文，其余段落因字间空格丢失未做引用；被追问时直接翻原文对应页。",
+   "visual": null
+  },
+  {
+   "n": 4,
+   "kind": "evidence",
+   "title": "4.1 GLUE",
+   "claim": "8See (10) in https://gluebenchmark.com/faq.",
+   "bullets": [
+    "Weuseabatchsizeof32andﬁne-tunefor3 epochs over the data for all GLUE tasks.For each task",
+    "Additionally, for BERTLARGEwe found that ﬁne- tuning was sometimes unstable on small datasets"
+   ],
+   "evidence": [
+    {
+     "page": 5,
+     "anchor": "p05-b019",
+     "what": "结果陈述"
+    },
+    {
+     "page": 6,
+     "anchor": "p06-b003",
+     "what": "结果陈述"
+    },
+    {
+     "page": 5,
+     "anchor": "p05-b005",
+     "what": "证据 Figure 2",
+     "label": "Figure 2"
+    }
+   ],
+   "notes": "这页的图/表编号与下一页引用保持一致，不要把示意图当数据。",
+   "visual": {
+    "figure": "Figure 2",
+    "page": 5
+   }
+  },
+  {
+   "n": 5,
+   "kind": "evidence",
+   "title": "4.2 SQuAD v1.1",
+   "claim": "10https://gluebenchmark.com/leaderboard",
+   "bullets": [
+    "System Dev Test EM F1 EM F1",
+    "System Dev Test EM F1 EM F1",
+    "Ours BERTLARGE(Single) 78.781.980.083.1"
+   ],
+   "evidence": [
+    {
+     "page": 6,
+     "anchor": "p06-b008",
+     "what": "结果陈述"
+    },
+    {
+     "page": 7,
+     "anchor": "p07-b001",
+     "what": "结果陈述"
+    },
+    {
+     "page": 7,
+     "anchor": "p07-b006",
+     "what": "结果陈述"
+    },
+    {
+     "page": 7,
+     "anchor": "p07-b009",
+     "what": "结果陈述"
+    },
+    {
+     "page": 6,
+     "anchor": "p06-b013",
+     "what": "证据 Table2s",
+     "label": "Table2s"
+    }
+   ],
+   "notes": "数字与单位按原文照抄，不做换算；表格里没给出的量不要推断。",
+   "visual": {
+    "figure": "Table2s",
+    "page": 6
+   }
+  }
+ ],
+ "traceability": {
+  "figures_available": [
+   "Figure 1",
+   "Figure 2",
+   "Figure 3",
+   "Figure 4",
+   "Figure5p",
+   "Figure 5"
+  ],
+  "tables_available": [
+   "Table 1",
+   "Table2s",
+   "Table2",
+   "Table3",
+   "Table 4",
+   "Table 5",
+   "Table6",
+   "Table7",
+   "Table 8"
+  ],
+  "sections_seen": [
+   "Front matter",
+   "Abstract",
+   "1 Introduction",
+   "2 Related Work",
+   "2.1 Unsupervised Feature-based Approaches",
+   "2.2 Unsupervised Fine-tuning Approaches",
+   "2.3 Transfer Learning from Supervised Data",
+   "3 BERT",
+   "3.1 Pre-training BERT",
+   "3.2 Fine-tuning BERT",
+   "4 Experiments",
+   "4.1 GLUE",
+   "4.2 SQuAD v1.1",
+   "4.3 SQuAD v2.0",
+   "4.4 SWAG",
+   "5 Ablation Studies",
+   "5.1 Effect of Pre-training Tasks",
+   "5.2 Effect of Model Size",
+   "5.3 Feature-based Approach with BERT",
+   "6 Conclusion",
+   "References"
+  ],
+  "warnings": [
+   "p01-b009 skipped: word spacing lost in PDF",
+   "p01-b010 skipped: word spacing lost in PDF",
+   "p01-b011 skipped: word spacing lost in PDF",
+   "p01-b012 skipped: word spacing lost in PDF",
+   "p02-b001 skipped: word spacing lost in PDF",
+   "p02-b002 skipped: word spacing lost in PDF",
+   "p02-b003 skipped: word spacing lost in PDF",
+   "p02-b004 skipped: word spacing lost in PDF",
+   "p05-b014 skipped: word spacing lost in PDF",
+   "p05-b016 skipped: word spacing lost in PDF",
+   "p05-b017 skipped: word spacing lost in PDF",
+   "p05-b018 skipped: word spacing lost in PDF",
+   "p06-b001 skipped: word spacing lost in PDF",
+   "p06-b004 skipped: word spacing lost in PDF",
+   "p06-b006 skipped: word spacing lost in PDF",
+   "p06-b007 skipped: word spacing lost in PDF",
+   "p06-b009 skipped: word spacing lost in PDF",
+   "p06-b010 skipped: word spacing lost in PDF",
+   "p06-b012 skipped: word spacing lost in PDF",
+   "p06-b013 skipped: word spacing lost in PDF",
+   "p06-b014 skipped: word spacing lost in PDF",
+   "p06-b015 skipped: word spacing lost in PDF",
+   "p07-b002 skipped: word spacing lost in PDF",
+   "p07-b003 skipped: word spacing lost in PDF",
+   "p07-b004 skipped: word spacing lost in PDF",
+   "p07-b005 skipped: word spacing lost in PDF",
+   "p07-b007 skipped: word spacing lost in PDF",
+   "p07-b008 skipped: word spacing lost in PDF",
+   "p09-b020 skipped: word spacing lost in PDF"
+  ]
+ }
+}

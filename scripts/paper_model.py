@@ -256,15 +256,34 @@ def main() -> int:
     if backend == "pypdf":
         warn(warnings, "pypdf gives no layout: reading_order unreliable, columns not resolved")
 
-    # title / authors: largest type on page 1, ignoring the arXiv stamp and legal boilerplate
+    # title / authors: largest *textual* type near the top of page 1
     first_page = [b for b in blocks_all if b["page"] == 1]
     NOISE = re.compile(r"^(arXiv:|Provided proper attribution|Permission to make digital|"
                        r"Proceedings of|Published as a conference|Under review)", re.I)
-    candidates = [b for b in first_page
-                  if 6 <= len(b["text"]) <= 250 and not NOISE.match(b["text"].strip())]
-    title_block = max(candidates, key=lambda b: b["size"]) if candidates else \
-        (first_page[0] if first_page else None)
+
+    def title_like(b: dict) -> bool:
+        text = b["text"].strip()
+        if not (6 <= len(text) <= 250) or NOISE.match(text):
+            return False
+        letters = sum(ch.isalpha() for ch in text)
+        cjk = sum("\u4e00" <= ch <= "\u9fff" for ch in text)
+        words = len(text.split())
+        # a displayed equation is not a title: too few letters, no words, or lots of operators
+        if letters / max(1, len(text)) < 0.55 and cjk < 6:
+            return False
+        if words < 2 and cjk < 4:
+            return False
+        if text.count("=") + text.count("\\") + text.count("∫") > 1:
+            return False
+        height = b["bbox"][3] - b["bbox"][1] if b["bbox"][3] else 0
+        return not (height and b["bbox"][1] > 0.45 * 792)      # keep it in the top band
+
+    candidates = [b for b in first_page if title_like(b)]
+    title_block = max(candidates, key=lambda b: b["size"]) if candidates else None
     title = (re.sub(r"\s+", " ", title_block["text"]) if title_block else "")[:300]
+    if not title:
+        title = "（未能识别标题）"
+        warn(warnings, "no title-like block on page 1; used a placeholder")
     authors = ""
     if title_block:
         idx = blocks_all.index(title_block)

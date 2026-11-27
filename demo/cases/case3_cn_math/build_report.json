@@ -1,0 +1,55 @@
+{
+ "slides": [
+  {
+   "n": 1,
+   "title_placeholder": true,
+   "body_placeholder": true,
+   "footer_placeholder": false,
+   "kind": "title",
+   "title": "双边幂级数 收敛环 有奇点的函数 sum_ n infty infty CnJn",
+   "evidence": 1
+  },
+  {
+   "n": 2,
+   "title_placeholder": true,
+   "body_placeholder": true,
+   "footer_placeholder": false,
+   "kind": "claim",
+   "title": "研究问题",
+   "evidence": 3
+  },
+  {
+   "n": 3,
+   "title_placeholder": true,
+   "body_placeholder": true,
+   "footer_placeholder": false,
+   "kind": "claim",
+   "title": "现有做法的缺口",
+   "evidence": 1
+  }
+ ],
+ "dropped": [],
+ "figures": [],
+ "template": {
+  "path": "D:\\ppt-work\\organizer-template.pptx",
+  "layout": "Title and Content",
+  "layout_score": 8,
+  "layouts": [
+   "Title Slide",
+   "Title and Content",
+   "Section Header",
+   "Two Content",
+   "Comparison",
+   "Title Only",
+   "Blank",
+   "Content with Caption",
+   "Picture with Caption",
+   "Title and Vertical Text",
+   "Vertical Title and Text"
+  ]
+ },
+ "warnings": [],
+ "mode": "template",
+ "out": "deck.pptx",
+ "slide_count": 3
+}

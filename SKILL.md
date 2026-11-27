@@ -45,10 +45,10 @@ python scripts/paper_model.py --pdf paper.pdf --out paper_model.json
 python scripts/plan_deck.py --model paper_model.json --out deck_plan.json \
     --audience "课题组组会" --minutes 15 --max-slides 12
 
-# 3. 大纲 → 可编辑 PPTX（可选 --template 套用组织方母版）
+# 3. 大纲 → 可编辑 PPTX（--template 时写入组织方模板的占位符）
 python scripts/build_deck.py --plan deck_plan.json --model paper_model.json \
     --out deck.pptx --spec templates/layout_spec.json \
-    --pdf paper.pdf --figures
+    [--template organizer.pptx] --pdf paper.pdf --figures
 
 # 4. 渲染 + 自检
 python scripts/render_deck.py --deck deck.pptx --outdir render
@@ -57,6 +57,28 @@ python scripts/verify_deck.py --plan deck_plan.json --model paper_model.json \
 ```
 
 **关键设计**：第 2 步的 `deck_plan.json` 是人和 Agent 之间的契约。自动生成的主线只是初稿；改 claim、删页、换图都在这份 JSON 里做，第 3 步只负责渲染。这样"改一页"不需要重新解析 PDF。
+
+## 模板模式（--template）
+
+给了 `--template 组织方.pptx` 时，`build_deck.py` 会：
+
+1. 在该模板的版式里选评分最高的一套（有 title + content 占位符、名字含 content 的优先），记在 `build_report.template.layout`；
+2. **把标题写进 `TITLE` 占位符、正文写进 `BODY/OBJECT` 占位符、证据行写进 `FOOTER` 占位符、页码写进 `SLIDE_NUMBER` 占位符**；
+3. 不覆盖模板的字体与配色（继承母版），因此换机打开不会崩版；
+4. 只有"主张行"和图片是用自建文本框补的（模板没有对应占位符），位置按 16:9 版心计算；
+5. 模板缺失或没有可用版式时，退回自带版式并在 `build_report.warnings` 写明原因。
+
+`build_report.json` 里 `mode`、`title_placeholders`、`body_placeholders` 可以直接核对占位符是否真的被用上。
+
+## 已验证的输入（三份不同类型文档）
+
+| 案例 | 类型 | 页 | 章节 | 图表 | 产出页数 | 占位符 | 嵌入图 | 六项自检 |
+|---|---|---|---|---|---|---|---|---|
+| case1 | 英文双栏论文（arXiv） | 15 | 25 | 5图/5表 | 6 | 6+6 | 0 | 全过 |
+| case2 | 图表密集论文（BERT） | 16 | 21 | 6图/9表 | 5 | 5+5 | 2 | 全过 |
+| case3 | 中文公式型教学材料 | 5 | 1 | 0 | 3 | 3+3 | 0 | 全过 |
+
+三份都在 `--template` 模式下运行，标题与正文全部落在模板占位符里。已知弱项：公式型材料的标题会带上公式片段；承载图注的段落字间空格丢失时不嵌图。原始产物见仓库 `demo/cases/`。
 
 ## 依赖
 

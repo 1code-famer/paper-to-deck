@@ -1,0 +1,82 @@
+[
+ {
+  "case": "case1_attention",
+  "source": "Attention Is All You Need（arXiv，双栏英文论文）",
+  "backend": "pymupdf",
+  "pages": 15,
+  "sections": 25,
+  "figures": 5,
+  "tables": 5,
+  "numbers": 284,
+  "title": "Attention Is All You Need",
+  "slides": 6,
+  "template_mode": "template",
+  "title_placeholders": 6,
+  "body_placeholders": 6,
+  "figures_embedded": 0,
+  "checks": {
+   "C1_coverage": "pass",
+   "C2_locators": "pass",
+   "C3_numbers": "pass",
+   "C4_separation": "pass",
+   "C5_budget": "pass",
+   "C6_rendering": "pass"
+  },
+  "passed": true,
+  "warnings": []
+ },
+ {
+  "case": "case2_bert",
+  "source": "BERT: Pre-training of Deep Bidirectional Transformers（arXiv，双栏，图表密集）",
+  "backend": "pymupdf",
+  "pages": 16,
+  "sections": 21,
+  "figures": 6,
+  "tables": 9,
+  "numbers": 456,
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+  "slides": 5,
+  "template_mode": "template",
+  "title_placeholders": 5,
+  "body_placeholders": 5,
+  "figures_embedded": 2,
+  "checks": {
+   "C1_coverage": "pass",
+   "C2_locators": "pass",
+   "C3_numbers": "pass",
+   "C4_separation": "pass",
+   "C5_budget": "pass",
+   "C6_rendering": "pass"
+  },
+  "passed": true,
+  "warnings": []
+ },
+ {
+  "case": "case3_cn_math",
+  "source": "复变函数与积分变换 作业（中文、单栏、公式密集的教学材料）",
+  "backend": "pymupdf",
+  "pages": 5,
+  "sections": 1,
+  "figures": 0,
+  "tables": 0,
+  "numbers": 22,
+  "title": "双边幂级数 收敛环 有奇点的函数 sum_ n infty infty CnJn",
+  "slides": 3,
+  "template_mode": "template",
+  "title_placeholders": 3,
+  "body_placeholders": 3,
+  "figures_embedded": 0,
+  "checks": {
+   "C1_coverage": "pass",
+   "C2_locators": "pass",
+   "C3_numbers": "pass",
+   "C4_separation": "pass",
+   "C5_budget": "pass",
+   "C6_rendering": "pass"
+  },
+  "passed": true,
+  "warnings": [
+   "no labelled abstract section; used first-page lead text"
+  ]
+ }
+]

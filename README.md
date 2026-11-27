@@ -51,12 +51,19 @@ demo/                        一次真实运行的产物（见下）
 
 ## demo/ 说明
 
-`demo/` 是**在一篇公开论文（arXiv 测试件）上的一次真实运行**，用于说明接口与产物形态，**不是赛题固定案例的结果**：
+`demo/` 是**在公开材料上的一次真实运行**，用于说明接口与产物形态，**不是赛题固定案例的结果**：
 
 - `deck.pptx` — 6 页可编辑演示文件（每页带证据脚注与讲稿备注）
 - `deck_plan.json` — 该次运行的页级大纲
 - `verify_report.json` — 六项自检，全部 pass
 - `render/deck.pdf`、`render/slide-01.png`、`render/slide-05.png` — 真实渲染预览
+- `cases/` — **三份不同类型文档**（英文双栏论文、图表密集论文、中文公式型教学材料）在同一套流程下的产物与自检报告，见 [demo/cases/README.md](demo/cases/README.md)
+
+## 模板模式
+
+`build_deck.py --template organizer.pptx` 时，标题写进 `TITLE` 占位符、正文写进 `BODY` 占位符、
+证据行写进 `FOOTER` 占位符、页码写进 `SLIDE_NUMBER` 占位符，字体与配色继承母版；
+`build_report.json` 的 `mode` / `title_placeholders` / `body_placeholders` 可直接核对。
 
 ## 依赖
 

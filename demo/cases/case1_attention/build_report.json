@@ -1,0 +1,84 @@
+{
+ "slides": [
+  {
+   "n": 1,
+   "title_placeholder": true,
+   "body_placeholder": true,
+   "footer_placeholder": false,
+   "kind": "title",
+   "title": "Attention Is All You Need",
+   "evidence": 1
+  },
+  {
+   "n": 2,
+   "title_placeholder": true,
+   "body_placeholder": true,
+   "footer_placeholder": false,
+   "kind": "claim",
+   "title": "研究问题",
+   "evidence": 3
+  },
+  {
+   "n": 3,
+   "title_placeholder": true,
+   "body_placeholder": true,
+   "footer_placeholder": false,
+   "kind": "claim",
+   "title": "现有做法的缺口",
+   "evidence": 1
+  },
+  {
+   "n": 4,
+   "title_placeholder": true,
+   "body_placeholder": true,
+   "footer_placeholder": false,
+   "kind": "method",
+   "title": "方法总览",
+   "evidence": 1
+  },
+  {
+   "n": 5,
+   "title_placeholder": true,
+   "body_placeholder": true,
+   "footer_placeholder": false,
+   "kind": "evidence",
+   "title": "6.1 Machine Translation",
+   "evidence": 4
+  },
+  {
+   "n": 6,
+   "title_placeholder": true,
+   "body_placeholder": true,
+   "footer_placeholder": false,
+   "kind": "conclusion",
+   "title": "结论与下一步",
+   "evidence": 3
+  }
+ ],
+ "dropped": [],
+ "figures": [],
+ "template": {
+  "path": "D:\\ppt-work\\organizer-template.pptx",
+  "layout": "Title and Content",
+  "layout_score": 8,
+  "layouts": [
+   "Title Slide",
+   "Title and Content",
+   "Section Header",
+   "Two Content",
+   "Comparison",
+   "Title Only",
+   "Blank",
+   "Content with Caption",
+   "Picture with Caption",
+   "Title and Vertical Text",
+   "Vertical Title and Text"
+  ]
+ },
+ "warnings": [
+  "slide 5: no confident figure region above Table 2"
+ ],
+ "mode": "template",
+ "out": "deck.pptx",
+ "slide_count": 6
+}
