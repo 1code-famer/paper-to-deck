@@ -1,0 +1,133 @@
+{
+ "_comment": "示例输出，仅说明 notes.json 的结构与锚点格式；不是任何正式案例的结果。",
+ "paper": {
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+  "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+  "source": "D:\\ppt-work\\candidates\\bert.pdf",
+  "pages": 16,
+  "backend": "pymupdf",
+  "reading_order": "column_aware"
+ },
+ "anchor_format": "pNN-bNNN = 第 NN 页第 NNN 个文本块（按分栏阅读顺序编号）",
+ "card": {
+  "研究问题": {
+   "value": "We introduce a new language representa- tion model called BERT, which stands for Bidirectional Encoder Representations from Transformers. It obtains new state-of-the-art re- sults on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answer- ing Test F1 to",
+   "anchors": [
+    {
+     "page": 1,
+     "anchor": "p01-b005"
+    },
+    {
+     "page": 1,
+     "anchor": "p01-b007"
+    }
+   ],
+   "quote": "We introduce a new language representa- tion model called BERT, which stands for Bidirectional Encoder Representations from Transformers.",
+   "from_sections": [
+    "Abstract"
+   ],
+   "status": "reported"
+  },
+  "主要发现": {
+   "value": "Both BERTBASE and BERTLARGE outperform all sys- tems on all tasks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy im- provement over the prior state of the art. Our best performing system outperforms the top leaderboard system by +1.5 F1 in ensembling and +1.3 F1 as a single system.",
+   "anchors": [
+    {
+     "page": 6,
+     "anchor": "p06-b004"
+    },
+    {
+     "page": 6,
+     "anchor": "p06-b014"
+    }
+   ],
+   "quote": "Both BERTBASE and BERTLARGE outperform all sys- tems on all tasks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy im- provement over the prior state of the art.",
+   "from_sections": [
+    "4 Experiments",
+    "4.1 GLUE",
+    "4.2 SQuAD v1.1"
+   ],
+   "status": "reported"
+  }
+ },
+ "sections": [
+  {
+   "heading": "Abstract",
+   "kind": "abstract",
+   "page": 1,
+   "anchor": "p01-b004",
+   "points": [
+    {
+     "text": "We introduce a new language representa- tion model called BERT, which stands for Bidirectional Encoder Representations from Transformers.",
+     "page": 1,
+     "anchor": "p01-b005"
+    },
+    {
+     "text": "Unlike recent language repre- sentation models (Peters et al., 2018a; Rad- ford et al., 2018), BERT is designed to pre- train deep bidirectional representations from unlabeled text by jointly conditioning on both left an",
+     "page": 1,
+     "anchor": "p01-b005"
+    },
+    {
+     "text": "As a re- sult, the pre-trained BERT model can be ﬁne- tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such as question answering and language inference, without su",
+     "page": 1,
+     "anchor": "p01-b005"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "1 Introduction",
+   "kind": "intro",
+   "page": 1,
+   "anchor": "p01-b008",
+   "points": [
+    {
+     "text": "Language model pre-training has been shown to be effective for improving many natural language processing tasks (Dai and Le, 2015; Peters et al., 2018a; Radford et al., 2018; Howard and Ruder, 2018).",
+     "page": 1,
+     "anchor": "p01-b009"
+    },
+    {
+     "text": "These include sentence-level tasks such as natural language inference (Bowman et al., 2015; Williams et al., 2018) and paraphrasing (Dolan and Brockett, 2005), which aim to predict the re- lationships between sentences b",
+     "page": 1,
+     "anchor": "p01-b009"
+    },
+    {
+     "text": "There are two existing strategies for apply- ing pre-trained language representations to down- stream tasks: feature-based and ﬁne-tuning.",
+     "page": 1,
+     "anchor": "p01-b010"
+    }
+   ],
+   "status": "ok"
+  }
+ ],
+ "knowledge": [
+  {
+   "id": "K001",
+   "type": "metric",
+   "term": "80.5 %",
+   "detail": "ks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), Mult",
+   "page": 1,
+   "anchor": "p01-b007"
+  },
+  {
+   "id": "K002",
+   "type": "metric",
+   "term": "7.7 %",
+   "detail": "luding pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI a",
+   "page": 1,
+   "anchor": "p01-b007"
+  },
+  {
+   "id": "K003",
+   "type": "metric",
+   "term": "86.7 %",
+   "detail": "lute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1",
+   "page": 1,
+   "anchor": "p01-b007"
+  }
+ ],
+ "uncertainty": [
+  "卡片字段「局限与前提」未找到可引用正文：没有命中该字段的关键词，宁可不写也不臆测",
+  "197 个文本块因 PDF 字间空格丢失未被引用（仅保留锚点）"
+ ],
+ "status": "partial"
+}

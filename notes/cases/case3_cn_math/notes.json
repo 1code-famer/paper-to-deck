@@ -1,0 +1,100 @@
+{
+ "paper": {
+  "title": "复数项级数收敛 实部级数 虚部收数都收敛",
+  "authors": "解析 函数 幂级数sum_ n0 infty an cdot 7n 收敛圆 收敛半径 · 洛朗展开",
+  "source": "C:\\Users\\ASUS\\Documents\\WXWork\\1688855264563354\\Cache\\File\\2026-10\\26-27复变函数与积分变换作业第4章2班.pdf",
+  "pages": 5,
+  "backend": "pymupdf",
+  "reading_order": "column_aware"
+ },
+ "anchor_format": "pNN-bNNN = 第 NN 页第 NNN 个文本块（按分栏阅读顺序编号）",
+ "card": {
+  "研究问题": {
+   "value": "未报告",
+   "anchors": [],
+   "quote": "",
+   "from_sections": [],
+   "status": "not_reported",
+   "note": "没有命中该字段的关键词，宁可不写也不臆测"
+  },
+  "方法条件": {
+   "value": "未报告",
+   "anchors": [],
+   "quote": "",
+   "from_sections": [
+    "01 在 1 left J right infty 2 oint_ left J right 3 frac J2J left J1 right dJ"
+   ],
+   "status": "not_reported",
+   "note": "没有命中该字段的关键词，宁可不写也不臆测"
+  },
+  "主要发现": {
+   "value": "未报告",
+   "anchors": [],
+   "quote": "",
+   "from_sections": [],
+   "status": "not_reported",
+   "note": "没有命中该字段的关键词，宁可不写也不臆测"
+  },
+  "研究数据": {
+   "value": "未报告",
+   "anchors": [],
+   "quote": "",
+   "from_sections": [
+    "01 在 1 left J right infty 2 oint_ left J right 3 frac J2J left J1 right dJ"
+   ],
+   "status": "not_reported",
+   "note": "没有命中该字段的关键词，宁可不写也不臆测"
+  },
+  "局限与前提": {
+   "value": "未报告",
+   "anchors": [],
+   "quote": "",
+   "from_sections": [],
+   "status": "not_reported",
+   "note": "没有命中该字段的关键词，宁可不写也不臆测"
+  }
+ },
+ "sections": [
+  {
+   "heading": "01 在 1 left J right infty 2 oint_ left J right 3 frac J2J left J1 right dJ",
+   "kind": "other",
+   "page": 4,
+   "anchor": "p04-b003",
+   "points": [
+    {
+     "text": "frac JZJ left J1 right rangle frac JZJ2 cdot frac 1 frac 1J left frac 1J frac 2J2 right cdot left 1 frac 1J frac 1J2 ldots right frac 1J ldots X C1 I2piiC1 zai",
+     "page": 4,
+     "anchor": "p04-b004"
+    },
+    {
+     "text": "C left J1 right 3 奇点为1 4 oint_ left J1 right 3 sin frac 17d7",
+     "page": 4,
+     "anchor": "p04-b005"
+    },
+    {
+     "text": "法1 left z right 1 sin J frac 13J3 ldots sin frac 1z frac 1z frac 13 left frac 1z right 3 ldots",
+     "page": 4,
+     "anchor": "p04-b006"
+    }
+   ],
+   "status": "ok"
+  }
+ ],
+ "knowledge": [],
+ "uncertainty": [
+  "卡片字段「研究问题」未找到可引用正文：没有命中该字段的关键词，宁可不写也不臆测",
+  "卡片字段「方法条件」未找到可引用正文：没有命中该字段的关键词，宁可不写也不臆测",
+  "卡片字段「主要发现」未找到可引用正文：没有命中该字段的关键词，宁可不写也不臆测",
+  "卡片字段「研究数据」未找到可引用正文：没有命中该字段的关键词，宁可不写也不臆测",
+  "卡片字段「局限与前提」未找到可引用正文：没有命中该字段的关键词，宁可不写也不臆测",
+  "19 个文本块因 PDF 字间空格丢失未被引用（仅保留锚点）",
+  "no labelled abstract section; used first-page lead text"
+ ],
+ "stats": {
+  "sections_total": 1,
+  "sections_with_notes": 1,
+  "knowledge_items": 0,
+  "unusable_blocks": 19
+ },
+ "status": "partial"
+}

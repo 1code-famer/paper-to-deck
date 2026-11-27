@@ -1,0 +1,50 @@
+{
+ "notes": "notes.json",
+ "checks": {
+  "C1_coverage": {
+   "pass": true,
+   "detail": []
+  },
+  "C2_anchors": {
+   "pass": true,
+   "detail": []
+  },
+  "C3_numbers": {
+   "pass": true,
+   "detail": []
+  },
+  "C4_card": {
+   "pass": true,
+   "detail": []
+  },
+  "C5_dedupe": {
+   "pass": true,
+   "detail": []
+  },
+  "C6_coherence": {
+   "pass": true,
+   "detail": []
+  },
+  "C7_quotable": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "issues": [],
+ "passed": true,
+ "summary": {
+  "C1_coverage": "pass",
+  "C2_anchors": "pass",
+  "C3_numbers": "pass",
+  "C4_card": "pass",
+  "C5_dedupe": "pass",
+  "C6_coherence": "pass",
+  "C7_quotable": "pass"
+ },
+ "counts": {
+  "sections": 23,
+  "sections_with_points": 22,
+  "knowledge": 60,
+  "card_reported": 5
+ }
+}

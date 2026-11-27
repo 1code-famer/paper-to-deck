@@ -1,0 +1,1236 @@
+{
+ "paper": {
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+  "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+  "source": "D:\\ppt-work\\candidates\\bert.pdf",
+  "pages": 16,
+  "backend": "pymupdf",
+  "reading_order": "column_aware"
+ },
+ "anchor_format": "pNN-bNNN = 第 NN 页第 NNN 个文本块（按分栏阅读顺序编号）",
+ "card": {
+  "研究问题": {
+   "value": "We introduce a new language representa- tion model called BERT, which stands for Bidirectional Encoder Representations from Transformers. It obtains new state-of-the-art re- sults on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answer- ing Test F1 to",
+   "anchors": [
+    {
+     "page": 1,
+     "anchor": "p01-b005"
+    },
+    {
+     "page": 1,
+     "anchor": "p01-b007"
+    }
+   ],
+   "quote": "We introduce a new language representa- tion model called BERT, which stands for Bidirectional Encoder Representations from Transformers.",
+   "from_sections": [
+    "Abstract"
+   ],
+   "status": "reported"
+  },
+  "方法条件": {
+   "value": "For ﬁne- tuning, the BERT model is ﬁrst initialized with the pre-trained parameters, and all of the param- eters are ﬁne-tuned using labeled data from the downstream tasks. Each downstream task has sep- arate ﬁne-tuned models, even though they are ini- tialized with the same pre-trained parameters.",
+   "anchors": [
+    {
+     "page": 3,
+     "anchor": "p03-b033"
+    },
+    {
+     "page": 3,
+     "anchor": "p03-b033"
+    }
+   ],
+   "quote": "For ﬁne- tuning, the BERT model is ﬁrst initialized with the pre-trained parameters, and all of the param- eters are ﬁne-tuned using labeled data from the downstream tasks.",
+   "from_sections": [
+    "3 BERT",
+    "5 Ablation Studies"
+   ],
+   "status": "reported"
+  },
+  "主要发现": {
+   "value": "Both BERTBASE and BERTLARGE outperform all sys- tems on all tasks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy im- provement over the prior state of the art. Our best performing system outperforms the top leaderboard system by +1.5 F1 in ensembling and +1.3 F1 as a single system.",
+   "anchors": [
+    {
+     "page": 6,
+     "anchor": "p06-b004"
+    },
+    {
+     "page": 6,
+     "anchor": "p06-b014"
+    }
+   ],
+   "quote": "Both BERTBASE and BERTLARGE outperform all sys- tems on all tasks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy im- provement over the prior state of the art.",
+   "from_sections": [
+    "4 Experiments",
+    "4.1 GLUE",
+    "4.2 SQuAD v1.1"
+   ],
+   "status": "reported"
+  },
+  "研究数据": {
+   "value": "Dur- ing pre-training, the model is trained on unlabeled data over different pre-training tasks. Sentence pairs are packed together into a single sequence.",
+   "anchors": [
+    {
+     "page": 3,
+     "anchor": "p03-b033"
+    },
+    {
+     "page": 4,
+     "anchor": "p04-b002"
+    }
+   ],
+   "quote": "Dur- ing pre-training, the model is trained on unlabeled data over different pre-training tasks.",
+   "from_sections": [
+    "3 BERT",
+    "5 Ablation Studies"
+   ],
+   "status": "reported"
+  },
+  "局限与前提": {
+   "value": "未报告",
+   "anchors": [],
+   "quote": "",
+   "from_sections": [
+    "6 Conclusion"
+   ],
+   "status": "not_reported",
+   "note": "没有命中该字段的关键词，宁可不写也不臆测"
+  }
+ },
+ "sections": [
+  {
+   "heading": "Abstract",
+   "kind": "abstract",
+   "page": 1,
+   "anchor": "p01-b004",
+   "points": [
+    {
+     "text": "We introduce a new language representa- tion model called BERT, which stands for Bidirectional Encoder Representations from Transformers.",
+     "page": 1,
+     "anchor": "p01-b005"
+    },
+    {
+     "text": "Unlike recent language repre- sentation models (Peters et al., 2018a; Rad- ford et al., 2018), BERT is designed to pre- train deep bidirectional representations from unlabeled text by jointly conditioning on both left an",
+     "page": 1,
+     "anchor": "p01-b005"
+    },
+    {
+     "text": "As a re- sult, the pre-trained BERT model can be ﬁne- tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such as question answering and language inference, without su",
+     "page": 1,
+     "anchor": "p01-b005"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "1 Introduction",
+   "kind": "intro",
+   "page": 1,
+   "anchor": "p01-b008",
+   "points": [
+    {
+     "text": "Language model pre-training has been shown to be effective for improving many natural language processing tasks (Dai and Le, 2015; Peters et al., 2018a; Radford et al., 2018; Howard and Ruder, 2018).",
+     "page": 1,
+     "anchor": "p01-b009"
+    },
+    {
+     "text": "These include sentence-level tasks such as natural language inference (Bowman et al., 2015; Williams et al., 2018) and paraphrasing (Dolan and Brockett, 2005), which aim to predict the re- lationships between sentences b",
+     "page": 1,
+     "anchor": "p01-b009"
+    },
+    {
+     "text": "There are two existing strategies for apply- ing pre-trained language representations to down- stream tasks: feature-based and ﬁne-tuning.",
+     "page": 1,
+     "anchor": "p01-b010"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "2 Related Work",
+   "kind": "related",
+   "page": 2,
+   "anchor": "p02-b005",
+   "points": [
+    {
+     "text": "There is a long history of pre-training general lan- guage representations, and we brieﬂy review the most widely-used approaches in this section.",
+     "page": 2,
+     "anchor": "p02-b006"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "2.1 Unsupervised Feature-based Approaches",
+   "kind": "related",
+   "page": 2,
+   "anchor": "p02-b007",
+   "points": [
+    {
+     "text": "Learning widely applicable representations of words has been an active area of research for decades, including non-neural (Brown et al., 1992; Ando and Zhang, 2005; Blitzer et al., 2006) and neural (Mikolov et al., 2013;",
+     "page": 2,
+     "anchor": "p02-b008"
+    },
+    {
+     "text": "Pre-trained word embeddings are an integral part of modern NLP systems, of- fering signiﬁcant improvements over embeddings learned from scratch (Turian et al., 2010).",
+     "page": 2,
+     "anchor": "p02-b008"
+    },
+    {
+     "text": "To pre- train word embedding vectors, left-to-right lan- guage modeling objectives have been used (Mnih and Hinton, 2009), as well as objectives to dis- criminate correct from incorrect words in left and right context (M",
+     "page": 2,
+     "anchor": "p02-b008"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "2.2 Unsupervised Fine-tuning Approaches",
+   "kind": "related",
+   "page": 2,
+   "anchor": "p02-b011",
+   "points": [
+    {
+     "text": "As with the feature-based approaches, the ﬁrst works in this direction only pre-trained word em- bedding parameters from unlabeled text (Col- lobert and Weston, 2008).",
+     "page": 2,
+     "anchor": "p02-b012"
+    },
+    {
+     "text": "More recently, sentence or document encoders which produce contextual token representations have been pre-trained from unlabeled text and ﬁne-tuned for a supervised downstream task (Dai and Le, 2015; Howard and Ruder, 20",
+     "page": 2,
+     "anchor": "p02-b013"
+    },
+    {
+     "text": "The advantage of these approaches is that few parameters need to be learned from scratch.",
+     "page": 2,
+     "anchor": "p02-b013"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "2.3 Transfer Learning from Supervised Data",
+   "kind": "related",
+   "page": 3,
+   "anchor": "p03-b030",
+   "points": [
+    {
+     "text": "There has also been work showing effective trans- fer from supervised tasks with large datasets, such as natural language inference (Conneau et al., 2017) and machine translation (McCann et al., 2017).",
+     "page": 3,
+     "anchor": "p03-b031"
+    },
+    {
+     "text": "Computer vision research has also demon- strated the importance of transfer learning from large pre-trained models, where an effective recipe is to ﬁne-tune models pre-trained with Ima- geNet (Deng et al., 2009; Yosinski",
+     "page": 3,
+     "anchor": "p03-b031"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "3 BERT",
+   "kind": "other",
+   "page": 3,
+   "anchor": "p03-b032",
+   "points": [
+    {
+     "text": "We introduce BERT and its detailed implementa- tion in this section.",
+     "page": 3,
+     "anchor": "p03-b033"
+    },
+    {
+     "text": "There are two steps in our framework: pre-training and ﬁne-tuning.",
+     "page": 3,
+     "anchor": "p03-b033"
+    },
+    {
+     "text": "Dur- ing pre-training, the model is trained on unlabeled data over different pre-training tasks.",
+     "page": 3,
+     "anchor": "p03-b033"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "3.1 Pre-training BERT",
+   "kind": "related",
+   "page": 4,
+   "anchor": "p04-b004",
+   "points": [
+    {
+     "text": "Unlike Peters et al. (2018a) and Radford et al. (2018), we do not use traditional left-to-right or right-to-left language models to pre-train BERT.",
+     "page": 4,
+     "anchor": "p04-b005"
+    },
+    {
+     "text": "Instead, we pre-train BERT using two unsuper- vised tasks, described in this section.",
+     "page": 4,
+     "anchor": "p04-b005"
+    },
+    {
+     "text": "This step is presented in the left part of Figure 1.",
+     "page": 4,
+     "anchor": "p04-b005"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "3.2 Fine-tuning BERT",
+   "kind": "related",
+   "page": 5,
+   "anchor": "p05-b008",
+   "points": [
+    {
+     "text": "Fine-tuning is straightforward since the self- attention mechanism in the Transformer al- lows BERT to model many downstream tasks— whether they involve single text or text pairs—by swapping out the appropriate inputs an",
+     "page": 5,
+     "anchor": "p05-b009"
+    },
+    {
+     "text": "For applications involving text pairs, a common pattern is to independently encode text pairs be- fore applying bidirectional cross attention, such as Parikh et al. (2016); Seo et al. (2017).",
+     "page": 5,
+     "anchor": "p05-b009"
+    },
+    {
+     "text": "BERT instead uses the self-attention mechanism to unify these two stages, as encoding a concatenated text pair with self-attention effectively includes bidi- rectional cross attention between two sentences.",
+     "page": 5,
+     "anchor": "p05-b009"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "4 Experiments",
+   "kind": "result",
+   "page": 5,
+   "anchor": "p05-b013",
+   "points": [
+    {
+     "text": "In this section, we present BERT ﬁne-tuning re- sults on 11 NLP tasks.",
+     "page": 5,
+     "anchor": "p05-b014"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "4.1 GLUE",
+   "kind": "result",
+   "page": 5,
+   "anchor": "p05-b015",
+   "points": [
+    {
+     "text": "The General Language Understanding Evaluation (GLUE) benchmark (Wang et al., 2018a) is a col- lection of diverse natural language understanding tasks.",
+     "page": 5,
+     "anchor": "p05-b016"
+    },
+    {
+     "text": "Detailed descriptions of GLUE datasets are included in Appendix B.1.",
+     "page": 5,
+     "anchor": "p05-b016"
+    },
+    {
+     "text": "To ﬁne-tune on GLUE, we represent the input sequence (for single sentence or sentence pairs) as described in Section 3, and use the ﬁnal hid- den vector C ∈ RH corresponding to the ﬁrst input token ([CLS]) as the aggrega",
+     "page": 5,
+     "anchor": "p05-b017"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "4.2 SQuAD v1.1",
+   "kind": "result",
+   "page": 6,
+   "anchor": "p06-b005",
+   "points": [
+    {
+     "text": "The Stanford Question Answering Dataset (SQuAD v1.1) is a collection of 100k crowd- sourced question/answer pairs (Rajpurkar et al., 2016).",
+     "page": 6,
+     "anchor": "p06-b006"
+    },
+    {
+     "text": "Given a question and a passage from",
+     "page": 6,
+     "anchor": "p06-b006"
+    },
+    {
+     "text": "Wikipedia containing the answer, the task is to predict the answer text span in the passage.",
+     "page": 6,
+     "anchor": "p06-b009"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "4.3 SQuAD v2.0",
+   "kind": "result",
+   "page": 7,
+   "anchor": "p07-b012",
+   "points": [
+    {
+     "text": "The SQuAD 2.0 task extends the SQuAD 1.1 problem deﬁnition by allowing for the possibility that no short answer exists in the provided para- graph, making the problem more realistic.",
+     "page": 7,
+     "anchor": "p07-b013"
+    },
+    {
+     "text": "We use a simple approach to extend the SQuAD v1.1 BERT model for this task.",
+     "page": 7,
+     "anchor": "p07-b014"
+    },
+    {
+     "text": "We treat ques- tions that do not have an answer as having an an- swer span with start and end at the [CLS] to- ken.",
+     "page": 7,
+     "anchor": "p07-b014"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "4.4 SWAG",
+   "kind": "result",
+   "page": 7,
+   "anchor": "p07-b023",
+   "points": [
+    {
+     "text": "The Situations With Adversarial Generations (SWAG) dataset contains 113k sentence-pair com- pletion examples that evaluate grounded common- sense inference (Zellers et al., 2018).",
+     "page": 7,
+     "anchor": "p07-b024"
+    },
+    {
+     "text": "Given a sen- tence, the task is to choose the most plausible con- tinuation among four choices.",
+     "page": 7,
+     "anchor": "p07-b024"
+    },
+    {
+     "text": "When ﬁne-tuning on the SWAG dataset, we construct four input sequences, each containing the concatenation of the given sentence (sentence A) and a possible continuation (sentence B).",
+     "page": 7,
+     "anchor": "p07-b025"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "5 Ablation Studies",
+   "kind": "other",
+   "page": 7,
+   "anchor": "p07-b027",
+   "points": [
+    {
+     "text": "In this section, we perform ablation experiments over a number of facets of BERT in order to better understand their relative importance.",
+     "page": 7,
+     "anchor": "p07-b028"
+    },
+    {
+     "text": "BERTBASE 84.4 88.4 86.7 92.7 88.5 No NSP 83.9 84.9 86.5 92.6 87.9 LTR & No NSP 82.1 84.3 77.5 92.1 77.8 + BiLSTM 82.1 84.1 75.7 91.6 84.9",
+     "page": 8,
+     "anchor": "p08-b003"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "5.1 Effect of Pre-training Tasks",
+   "kind": "result",
+   "page": 8,
+   "anchor": "p08-b006",
+   "points": [
+    {
+     "text": "We demonstrate the importance of the deep bidi- rectionality of BERT by evaluating two pre- training objectives using exactly the same pre- training data, ﬁne-tuning scheme, and hyperpa- rameters as BERTBASE:",
+     "page": 8,
+     "anchor": "p08-b007"
+    },
+    {
+     "text": "No NSP: A bidirectional model which is trained using the “masked LM” (MLM) but without the “next sentence prediction” (NSP) task.",
+     "page": 8,
+     "anchor": "p08-b008"
+    },
+    {
+     "text": "LTR & No NSP: A left-context-only model which is trained using a standard Left-to-Right (LTR) LM, rather than an MLM.",
+     "page": 8,
+     "anchor": "p08-b008"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "5.2 Effect of Model Size",
+   "kind": "result",
+   "page": 8,
+   "anchor": "p08-b013",
+   "points": [
+    {
+     "text": "In this section, we explore the effect of model size on ﬁne-tuning task accuracy.",
+     "page": 8,
+     "anchor": "p08-b014"
+    },
+    {
+     "text": "We trained a number of BERT models with a differing number of layers, hidden units, and attention heads, while otherwise using the same hyperparameters and training pro- cedure as described previously.",
+     "page": 8,
+     "anchor": "p08-b014"
+    },
+    {
+     "text": "Results on selected GLUE tasks are shown in Table 6.",
+     "page": 8,
+     "anchor": "p08-b015"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "5.3 Feature-based Approach with BERT",
+   "kind": "result",
+   "page": 9,
+   "anchor": "p09-b002",
+   "points": [
+    {
+     "text": "All of the BERT results presented so far have used the ﬁne-tuning approach, where a simple classiﬁ- cation layer is added to the pre-trained model, and all parameters are jointly ﬁne-tuned on a down- stream task.",
+     "page": 9,
+     "anchor": "p09-b003"
+    },
+    {
+     "text": "However, the feature-based approach, where ﬁxed features are extracted from the pre- trained model, has certain advantages.",
+     "page": 9,
+     "anchor": "p09-b003"
+    },
+    {
+     "text": "First, not all tasks can be easily represented by a Trans- former encoder architecture, and therefore require a task-speciﬁc model architecture to be added.",
+     "page": 9,
+     "anchor": "p09-b003"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "heading": "6 Conclusion",
+   "kind": "conclusion",
+   "page": 9,
+   "anchor": "p09-b019",
+   "points": [
+    {
+     "text": "Recent empirical improvements due to transfer learning with language models have demonstrated that rich, unsupervised pre-training is an integral part of many language understanding systems.",
+     "page": 9,
+     "anchor": "p09-b020"
+    },
+    {
+     "text": "In particular, these results enable even low-resource tasks to beneﬁt from deep unidirectional architec- tures.",
+     "page": 9,
+     "anchor": "p09-b020"
+    },
+    {
+     "text": "Our major contribution is further general- izing these ﬁndings to deep bidirectional architec- tures, allowing the same pre-trained model to suc- cessfully tackle a broad set of NLP tasks.",
+     "page": 9,
+     "anchor": "p09-b020"
+    }
+   ],
+   "status": "ok"
+  }
+ ],
+ "knowledge": [
+  {
+   "id": "K001",
+   "type": "metric",
+   "term": "80.5 %",
+   "detail": "ks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), Mult",
+   "page": 1,
+   "anchor": "p01-b007"
+  },
+  {
+   "id": "K002",
+   "type": "metric",
+   "term": "7.7 %",
+   "detail": "luding pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI a",
+   "page": 1,
+   "anchor": "p01-b007"
+  },
+  {
+   "id": "K003",
+   "type": "metric",
+   "term": "86.7 %",
+   "detail": "lute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1",
+   "page": 1,
+   "anchor": "p01-b007"
+  },
+  {
+   "id": "K004",
+   "type": "metric",
+   "term": "4.6 %",
+   "detail": "provement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 quest",
+   "page": 1,
+   "anchor": "p01-b007"
+  },
+  {
+   "id": "K005",
+   "type": "metric",
+   "term": "15 %",
+   "detail": "LM. In all of our experiments, we mask 15% of all WordPiece to- kens in each seque",
+   "page": 4,
+   "anchor": "p04-b008"
+  },
+  {
+   "id": "K006",
+   "type": "metric",
+   "term": "80 %",
+   "detail": "he i-th token with (1) the [MASK] token 80% of the time (2) a random token 10% of t",
+   "page": 4,
+   "anchor": "p04-b009"
+  },
+  {
+   "id": "K007",
+   "type": "metric",
+   "term": "10 %",
+   "detail": "oken 80% of the time (2) a random token 10% of the time (3) the unchanged i-th toke",
+   "page": 4,
+   "anchor": "p04-b009"
+  },
+  {
+   "id": "K008",
+   "type": "metric",
+   "term": "50 %",
+   "detail": "A and B for each pre- training example, 50% of the time B is the actual next senten",
+   "page": 4,
+   "anchor": "p04-b010"
+  },
+  {
+   "id": "K009",
+   "type": "metric",
+   "term": "4.5 %",
+   "detail": "asks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy im",
+   "page": 6,
+   "anchor": "p06-b004"
+  },
+  {
+   "id": "K010",
+   "type": "metric",
+   "term": "7.0 %",
+   "detail": "substantial margin, obtaining 4.5% and 7.0% respective average accuracy im- proveme",
+   "page": 6,
+   "anchor": "p06-b004"
+  },
+  {
+   "id": "K011",
+   "type": "metric",
+   "term": "4.6 %",
+   "detail": "eported GLUE task, MNLI, BERT obtains a 4.6% absolute accuracy improvement. On the o",
+   "page": 6,
+   "anchor": "p06-b004"
+  },
+  {
+   "id": "K012",
+   "type": "metric",
+   "term": "+1.5 F1",
+   "detail": "tperforms the top leaderboard system by +1.5 F1 in ensembling and +1.3 F1 as a single s",
+   "page": 6,
+   "anchor": "p06-b014"
+  },
+  {
+   "id": "K013",
+   "type": "metric",
+   "term": "+1.3 F1",
+   "detail": "ard system by +1.5 F1 in ensembling and +1.3 F1 as a single system. In fact, our single",
+   "page": 6,
+   "anchor": "p06-b014"
+  },
+  {
+   "id": "K014",
+   "type": "metric",
+   "term": "0.4 F1",
+   "detail": "tuning data, we only lose 0.1-0.4 F1, still outper- forming all existing sys",
+   "page": 7,
+   "anchor": "p07-b011"
+  },
+  {
+   "id": "K015",
+   "type": "metric",
+   "term": "+5.1 F1",
+   "detail": "one of their com- ponents. We observe a +5.1 F1 improvement over the previous best syst",
+   "page": 7,
+   "anchor": "p07-b022"
+  },
+  {
+   "id": "K016",
+   "type": "metric",
+   "term": "+27.1 %",
+   "detail": "authors’ baseline ESIM+ELMo sys- tem by +27.1% and OpenAI GPT by 8.3%.",
+   "page": 7,
+   "anchor": "p07-b026"
+  },
+  {
+   "id": "K017",
+   "type": "metric",
+   "term": "8.3 %",
+   "detail": "Mo sys- tem by +27.1% and OpenAI GPT by 8.3%.",
+   "page": 7,
+   "anchor": "p07-b026"
+  },
+  {
+   "id": "K018",
+   "type": "metric",
+   "term": "0.3 F1",
+   "detail": "pre-trained Transformer, which is only 0.3 F1 behind ﬁne-tuning the entire model. Thi",
+   "page": 9,
+   "anchor": "p09-b018"
+  },
+  {
+   "id": "K019",
+   "type": "metric",
+   "term": "80 %",
+   "detail": "• 80% of the time: Replace the word with the",
+   "page": 12,
+   "anchor": "p12-b034"
+  },
+  {
+   "id": "K020",
+   "type": "metric",
+   "term": "10 %",
+   "detail": "• 10% of the time: Replace the word with a ra",
+   "page": 12,
+   "anchor": "p12-b036"
+  },
+  {
+   "id": "K021",
+   "type": "metric",
+   "term": "1.5 %",
+   "detail": "ause random replacement only occurs for 1.5% of all tokens (i.e., 10% of 15%), this",
+   "page": 12,
+   "anchor": "p12-b040"
+  },
+  {
+   "id": "K022",
+   "type": "metric",
+   "term": "15 %",
+   "detail": "rs for 1.5% of all tokens (i.e., 10% of 15%), this does not seem to harm the model’",
+   "page": 12,
+   "anchor": "p12-b040"
+  },
+  {
+   "id": "K023",
+   "type": "metric",
+   "term": "50 %",
+   "detail": "the second receives the B embed- ding. 50% of the time B is the actual next senten",
+   "page": 13,
+   "anchor": "p13-b037"
+  },
+  {
+   "id": "K024",
+   "type": "metric",
+   "term": "15 %",
+   "detail": "zation with a uni- form masking rate of 15%, and no special consid- eration given t",
+   "page": 13,
+   "anchor": "p13-b037"
+  },
+  {
+   "id": "K025",
+   "type": "metric",
+   "term": "4 days",
+   "detail": "U chips total). Each pre- training took 4 days to complete.",
+   "page": 13,
+   "anchor": "p13-b040"
+  },
+  {
+   "id": "K026",
+   "type": "metric",
+   "term": "90 %",
+   "detail": "e model with sequence length of 128 for 90% of the steps. Then, we train the rest 1",
+   "page": 13,
+   "anchor": "p13-b041"
+  },
+  {
+   "id": "K027",
+   "type": "metric",
+   "term": "10 %",
+   "detail": "% of the steps. Then, we train the rest 10% of the steps of sequence of 512 to lear",
+   "page": 13,
+   "anchor": "p13-b041"
+  },
+  {
+   "id": "K028",
+   "type": "metric",
+   "term": "1.0 %",
+   "detail": "? Answer: Yes, BERTBASE achieves almost 1.0% additional accuracy on MNLI when traine",
+   "page": 16,
+   "anchor": "p16-b005"
+  },
+  {
+   "id": "K029",
+   "type": "metric",
+   "term": "15 %",
+   "detail": "lower than LTR pre-training, since only 15% of words are predicted in each batch ra",
+   "page": 16,
+   "anchor": "p16-b006"
+  },
+  {
+   "id": "K030",
+   "type": "metric",
+   "term": "80 %",
+   "detail": "80% 10% 10% 84.2 95.4 94.9 100% 0% 0% 84.3",
+   "page": 16,
+   "anchor": "p16-b022"
+  },
+  {
+   "id": "K031",
+   "type": "metric",
+   "term": "10 %",
+   "detail": "80% 10% 10% 84.2 95.4 94.9 100% 0% 0% 84.3 94.9",
+   "page": 16,
+   "anchor": "p16-b022"
+  },
+  {
+   "id": "K032",
+   "type": "metric",
+   "term": "100 %",
+   "detail": "80% 10% 10% 84.2 95.4 94.9 100% 0% 0% 84.3 94.9 94.0 80% 0% 20% 84.1 95",
+   "page": 16,
+   "anchor": "p16-b022"
+  },
+  {
+   "id": "K033",
+   "type": "metric",
+   "term": "0 %",
+   "detail": "80% 10% 10% 84.2 95.4 94.9 100% 0% 0% 84.3 94.9 94.0 80% 0% 20% 84.1 95.2",
+   "page": 16,
+   "anchor": "p16-b022"
+  },
+  {
+   "id": "K034",
+   "type": "metric",
+   "term": "20 %",
+   "detail": "4 94.9 100% 0% 0% 84.3 94.9 94.0 80% 0% 20% 84.1 95.2 94.6 80% 20% 0% 84.4 95.2 94.",
+   "page": 16,
+   "anchor": "p16-b022"
+  },
+  {
+   "id": "K035",
+   "type": "figure",
+   "term": "Figure 1",
+   "detail": "Overall pre-training and ﬁne-tuning procedures for BERT. Apart from output layers, the same architec- tures are used in both pre-training and ﬁne-tuning. The same pre-trained model parameters are used to initialize model",
+   "page": 3,
+   "anchor": "p03-b028"
+  },
+  {
+   "id": "K036",
+   "type": "figure",
+   "term": "Figure 2",
+   "detail": "BERT input representation. The input embeddings are the sum of the token embeddings, the segmenta- tion embeddings and the position embeddings.",
+   "page": 5,
+   "anchor": "p05-b005"
+  },
+  {
+   "id": "K037",
+   "type": "figure",
+   "term": "Figure 3",
+   "detail": "Differences in pre-training model architectures. BERT uses a bidirectional Transformer. OpenAI GPT uses a left-to-right Transformer. ELMo uses the concatenation of independently trained left-to-right and right-to- left L",
+   "page": 13,
+   "anchor": "p13-b027"
+  },
+  {
+   "id": "K038",
+   "type": "figure",
+   "term": "Figure 4",
+   "detail": "Illustrations of Fine-tuning BERT on Different Tasks.",
+   "page": 15,
+   "anchor": "p15-b060"
+  },
+  {
+   "id": "K039",
+   "type": "figure",
+   "term": "Figure 5",
+   "detail": "presents MNLI Dev accuracy after ﬁne- tuning from a checkpoint that has been pre-trained for k steps. This allows us to answer the following questions:",
+   "page": 16,
+   "anchor": "p16-b004"
+  },
+  {
+   "id": "K040",
+   "type": "table",
+   "term": "Table 1",
+   "detail": "GLUE Test results, scored by the evaluation server (https://gluebenchmark.com/leaderboard). The number below each task denotes the number of training examples. The “Average” column is slightly different than the ofﬁcial ",
+   "page": 6,
+   "anchor": "p06-b002"
+  },
+  {
+   "id": "K041",
+   "type": "table",
+   "term": "Table 2",
+   "detail": "shows top leaderboard entries as well as results from top published systems (Seo et al., 2017; Clark and Gardner, 2018; Peters et al., 2018a; Hu et al., 2018). The top results from the SQuAD leaderboard do not have up-to",
+   "page": 6,
+   "anchor": "p06-b013"
+  },
+  {
+   "id": "K042",
+   "type": "table",
+   "term": "Table 3",
+   "detail": "SQuAD 2.0 results. We exclude entries that use BERT as one of their components.",
+   "page": 7,
+   "anchor": "p07-b010"
+  },
+  {
+   "id": "K043",
+   "type": "table",
+   "term": "Table 4",
+   "detail": "SWAG Dev and Test accuracies. †Human per- formance is measured with 100 samples, as reported in the SWAG paper.",
+   "page": 7,
+   "anchor": "p07-b020"
+  },
+  {
+   "id": "K044",
+   "type": "table",
+   "term": "Table 5",
+   "detail": "Ablation over the pre-training tasks using the BERTBASE architecture. “No NSP” is trained without the next sentence prediction task. “LTR & No NSP” is trained as a left-to-right LM without the next sentence prediction, l",
+   "page": 8,
+   "anchor": "p08-b004"
+  },
+  {
+   "id": "K045",
+   "type": "table",
+   "term": "Table 6",
+   "detail": "Ablation over BERT model size. #L = the number of layers; #H = hidden size; #A = number of at- tention heads. “LM (ppl)” is the masked LM perplexity of held-out training data.",
+   "page": 9,
+   "anchor": "p09-b008"
+  },
+  {
+   "id": "K046",
+   "type": "table",
+   "term": "Table 7",
+   "detail": "CoNLL-2003 Named Entity Recognition re- sults. Hyperparameters were selected using the Dev set. The reported Dev and Test scores are averaged over 5 random restarts using those hyperparameters.",
+   "page": 9,
+   "anchor": "p09-b015"
+  },
+  {
+   "id": "K047",
+   "type": "table",
+   "term": "Table 8",
+   "detail": "Ablation over different masking strategies.",
+   "page": 16,
+   "anchor": "p16-b023"
+  },
+  {
+   "id": "K048",
+   "type": "term",
+   "term": "OpenAI GPT",
+   "detail": "在论文中出现 15 次",
+   "page": 1,
+   "anchor": "p01-b010"
+  },
+  {
+   "id": "K049",
+   "type": "term",
+   "term": "BERTLARGE",
+   "detail": "在论文中出现 14 次",
+   "page": 3,
+   "anchor": "p03-b038"
+  },
+  {
+   "id": "K050",
+   "type": "term",
+   "term": "Proceedings",
+   "detail": "在论文中出现 14 次",
+   "page": 10,
+   "anchor": "p10-b003"
+  },
+  {
+   "id": "K051",
+   "type": "term",
+   "term": "Transformer",
+   "detail": "在论文中出现 12 次",
+   "page": 1,
+   "anchor": "p01-b011"
+  },
+  {
+   "id": "K052",
+   "type": "term",
+   "term": "BERTBASE",
+   "detail": "在论文中出现 12 次",
+   "page": 3,
+   "anchor": "p03-b038"
+  },
+  {
+   "id": "K053",
+   "type": "term",
+   "term": "Section",
+   "detail": "在论文中出现 10 次",
+   "page": 4,
+   "anchor": "p04-b010"
+  },
+  {
+   "id": "K054",
+   "type": "term",
+   "term": "SQuAD",
+   "detail": "在论文中出现 9 次",
+   "page": 1,
+   "anchor": "p01-b007"
+  },
+  {
+   "id": "K055",
+   "type": "term",
+   "term": "Association",
+   "detail": "在论文中出现 9 次",
+   "page": 10,
+   "anchor": "p10-b010"
+  },
+  {
+   "id": "K056",
+   "type": "term",
+   "term": "Peters",
+   "detail": "在论文中出现 8 次",
+   "page": 1,
+   "anchor": "p01-b005"
+  },
+  {
+   "id": "K057",
+   "type": "term",
+   "term": "Figure",
+   "detail": "在论文中出现 8 次",
+   "page": 3,
+   "anchor": "p03-b033"
+  },
+  {
+   "id": "K058",
+   "type": "term",
+   "term": "Table",
+   "detail": "在论文中出现 8 次",
+   "page": 6,
+   "anchor": "p06-b004"
+  },
+  {
+   "id": "K059",
+   "type": "term",
+   "term": "Radford",
+   "detail": "在论文中出现 7 次",
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "id": "K060",
+   "type": "term",
+   "term": "Conference",
+   "detail": "在论文中出现 7 次",
+   "page": 10,
+   "anchor": "p10-b023"
+  },
+  {
+   "id": "K061",
+   "type": "term",
+   "term": "Appendix",
+   "detail": "在论文中出现 6 次",
+   "page": 4,
+   "anchor": "p04-b009"
+  },
+  {
+   "id": "K062",
+   "type": "term",
+   "term": "Single",
+   "detail": "在论文中出现 6 次",
+   "page": 7,
+   "anchor": "p07-b003"
+  },
+  {
+   "id": "K063",
+   "type": "term",
+   "term": "Advances",
+   "detail": "在论文中出现 6 次",
+   "page": 10,
+   "anchor": "p10-b029"
+  },
+  {
+   "id": "K064",
+   "type": "term",
+   "term": "There",
+   "detail": "在论文中出现 5 次",
+   "page": 1,
+   "anchor": "p01-b010"
+  },
+  {
+   "id": "K065",
+   "type": "term",
+   "term": "However",
+   "detail": "在论文中出现 5 次",
+   "page": 5,
+   "anchor": "p05-b006"
+  },
+  {
+   "id": "K066",
+   "type": "term",
+   "term": "Ensemble",
+   "detail": "在论文中出现 5 次",
+   "page": 7,
+   "anchor": "p07-b002"
+  },
+  {
+   "id": "K067",
+   "type": "term",
+   "term": "Computational Linguistics",
+   "detail": "在论文中出现 5 次",
+   "page": 10,
+   "anchor": "p10-b003"
+  },
+  {
+   "id": "K068",
+   "type": "term",
+   "term": "Tjong Kim Sang",
+   "detail": "在论文中出现 4 次",
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "id": "K069",
+   "type": "term",
+   "term": "Meulder",
+   "detail": "在论文中出现 4 次",
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "id": "K070",
+   "type": "term",
+   "term": "Rajpurkar",
+   "detail": "在论文中出现 4 次",
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "id": "K071",
+   "type": "term",
+   "term": "Vaswani",
+   "detail": "在论文中出现 4 次",
+   "page": 1,
+   "anchor": "p01-b011"
+  },
+  {
+   "id": "K072",
+   "type": "term",
+   "term": "Learning",
+   "detail": "在论文中出现 4 次",
+   "page": 2,
+   "anchor": "p02-b008"
+  },
+  {
+   "id": "K073",
+   "type": "term",
+   "term": "Input",
+   "detail": "在论文中出现 4 次",
+   "page": 4,
+   "anchor": "p04-b001"
+  },
+  {
+   "id": "K074",
+   "type": "term",
+   "term": "WordPiece",
+   "detail": "在论文中出现 4 次",
+   "page": 4,
+   "anchor": "p04-b002"
+  },
+  {
+   "id": "K075",
+   "type": "term",
+   "term": "BiLSTM",
+   "detail": "在论文中出现 4 次",
+   "page": 6,
+   "anchor": "p06-b001"
+  },
+  {
+   "id": "K076",
+   "type": "term",
+   "term": "Human",
+   "detail": "在论文中出现 4 次",
+   "page": 7,
+   "anchor": "p07-b002"
+  },
+  {
+   "id": "K077",
+   "type": "term",
+   "term": "TriviaQA",
+   "detail": "在论文中出现 4 次",
+   "page": 7,
+   "anchor": "p07-b004"
+  },
+  {
+   "id": "K078",
+   "type": "term",
+   "term": "Additional",
+   "detail": "在论文中出现 4 次",
+   "page": 7,
+   "anchor": "p07-b028"
+  },
+  {
+   "id": "K079",
+   "type": "term",
+   "term": "Samuel",
+   "detail": "在论文中出现 4 次",
+   "page": 10,
+   "anchor": "p10-b011"
+  },
+  {
+   "id": "K080",
+   "type": "term",
+   "term": "EMNLP",
+   "detail": "在论文中出现 4 次",
+   "page": 10,
+   "anchor": "p10-b012"
+  },
+  {
+   "id": "K081",
+   "type": "term",
+   "term": "Empirical Methods",
+   "detail": "在论文中出现 4 次",
+   "page": 10,
+   "anchor": "p10-b027"
+  },
+  {
+   "id": "K082",
+   "type": "term",
+   "term": "Transformers",
+   "detail": "在论文中出现 3 次",
+   "page": 1,
+   "anchor": "p01-b005"
+  },
+  {
+   "id": "K083",
+   "type": "term",
+   "term": "Howard",
+   "detail": "在论文中出现 3 次",
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "id": "K084",
+   "type": "term",
+   "term": "Ruder",
+   "detail": "在论文中出现 3 次",
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "id": "K085",
+   "type": "term",
+   "term": "Bowman",
+   "detail": "在论文中出现 3 次",
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "id": "K086",
+   "type": "term",
+   "term": "Dolan",
+   "detail": "在论文中出现 3 次",
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "id": "K087",
+   "type": "term",
+   "term": "Cloze",
+   "detail": "在论文中出现 3 次",
+   "page": 1,
+   "anchor": "p01-b012"
+  }
+ ],
+ "uncertainty": [
+  "卡片字段「局限与前提」未找到可引用正文：没有命中该字段的关键词，宁可不写也不臆测",
+  "197 个文本块因 PDF 字间空格丢失未被引用（仅保留锚点）"
+ ],
+ "stats": {
+  "sections_total": 19,
+  "sections_with_notes": 19,
+  "knowledge_items": 87,
+  "unusable_blocks": 197
+ },
+ "status": "partial"
+}

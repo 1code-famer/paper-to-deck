@@ -1,5 +1,17 @@
 # paper-to-deck
 
+## 本仓库包含两份参赛作品
+
+| 作品 | 目录 | 赛题 |
+|---|---|---|
+| **paper-to-deck**：论文 PDF → 可编辑学术 PPT | 仓库根目录（SKILL.md） | [ppt-c7b80f0d](https://play.bohrium.com/challenge/ppt-c7b80f0d) |
+| **paper-notes**：论文 PDF → 结构化可核验笔记 | [
+otes/](notes/) | [product-arena-06-6d8cf72b](https://play.bohrium.com/challenge/product-arena-06-6d8cf72b) |
+
+两份作品共用同一套 PDF 结构解析层（分栏阅读顺序 + 字符间隙重建空格 + 页级锚点 pNN-bNNN），
+各自有不同的产出与自检：PPT 侧查"越界/证据/渲染"，笔记侧查"覆盖/锚点/数值/可引用"。
+# 作品一：paper-to-deck（论文转学术 PPT）
+
 把一篇研究论文的 PDF 转成**可编辑、可核验**的学术汇报 PPT。
 
 > 玻尔产品周赛 · 北化分站赛第一期 · **文献文档解析**（论文转学术 PPT）参赛作品
