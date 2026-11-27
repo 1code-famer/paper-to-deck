@@ -1,0 +1,387 @@
+@prefix ex: <https://example.org/nanopub/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+ex:assertion_A001 {
+  ex:A001 a ex:Assertion ;
+    ex:subject "the big transformer model (Transformer (big) in Table 2)" ;
+    ex:Outperforms "2.0"^^<http://www.w3.org/2001/XMLSchema#decimal> ; ex:unit "BLEU" ;
+    ex:quote """On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p8-p08-b016> .
+}
+
+ex:assertion_A002 {
+  ex:A002 a ex:Assertion ;
+    ex:subject "Our model" ;
+    ex:Achieves "28.4"^^<http://www.w3.org/2001/XMLSchema#decimal> ; ex:unit "BLEU" ;
+    ex:quote """Our model achieves 28.4 BLEU on the WMT 2014 Englishto-German translation task, improving over the existing best results, including ensembles, by over 2 BLEU""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p1-p01-b017> .
+}
+
+ex:assertion_A003 {
+  ex:A003 a ex:Assertion ;
+    ex:subject "the best models from the literature" ;
+    ex:Reports "3.5"^^<http://www.w3.org/2001/XMLSchema#decimal> ; ex:unit "days" ;
+    ex:quote """On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p1-p01-b017> .
+}
+
+ex:assertion_A004 {
+  ex:A004 a ex:Assertion ;
+    ex:subject "Self-attention has been" ;
+    ex:Uses "Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarizati" ;
+    ex:quote """Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarization, textual entailment and learning task-independent sentence representations [4, 27, 28, 22]""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p2-p02-b008> .
+}
+
+ex:assertion_A005 {
+  ex:A005 a ex:Assertion ;
+    ex:subject "End-to-end memory networks are" ;
+    ex:Uses "End-to-end memory networks are based on a recurrent attention mechanism instead of sequencealigned recurrence and have b" ;
+    ex:quote """End-to-end memory networks are based on a recurrent attention mechanism instead of sequencealigned recurrence and have been shown to perform well on simple-language question answering and language modeling tasks [34]""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p2-p02-b009> .
+}
+
+ex:assertion_A006 {
+  ex:A006 a ex:Assertion ;
+    ex:subject "The Transformer follows this overall architecture" ;
+    ex:Uses "The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers fo" ;
+    ex:quote """The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p3-p03-b002> .
+}
+
+ex:assertion_A007 {
+  ex:A007 a ex:Assertion ;
+    ex:subject "order for the model to make" ;
+    ex:Uses "Since our model contains no recurrence and no convolution, in order for the model to make use of the order of the sequen" ;
+    ex:quote """Since our model contains no recurrence and no convolution, in order for the model to make use of the order of the sequence, we must inject some information about the relative or absolute position of the tokens in the sequence""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p6-p06-b003> .
+}
+
+ex:assertion_A008 {
+  ex:A008 a ex:Assertion ;
+    ex:subject "Our" ;
+    ex:Causes "Our results in Table 4 show that despite the lack of task-specific tuning our model performs surprisingly well, yielding" ;
+    ex:quote """Our results in Table 4 show that despite the lack of task-specific tuning our model performs surprisingly well, yielding better results than all previously reported models with the exception of the Recurrent Neural Network Grammar [8]""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p10-p10-b003> .
+}
+
+ex:assertion_A009 {
+  ex:A009 a ex:Assertion ;
+    ex:subject "replacing the recurrent layers most commonly" ;
+    ex:Uses "In this work, we presented the Transformer, the first sequence transduction model based entirely on attention, replacing" ;
+    ex:quote """In this work, we presented the Transformer, the first sequence transduction model based entirely on attention, replacing the recurrent layers most commonly used in encoder-decoder architectures with multi-headed self-attention""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p10-p10-b006> .
+}
+
+ex:assertion_A010 {
+  ex:A010 a ex:Assertion ;
+    ex:subject "many appear to exhibit behavior" ;
+    ex:CorrelatesWith "Not only do individual attention heads clearly learn to perform different tasks, many appear to exhibit behavior related" ;
+    ex:quote """Not only do individual attention heads clearly learn to perform different tasks, many appear to exhibit behavior related to the syntactic and semantic structure of the sentences""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p7-p07-b003> .
+}
+
+ex:assertion_A011 {
+  ex:A011 a ex:Assertion ;
+    ex:subject "Attention Is All" ;
+    ex:Uses "For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and spl" ;
+    ex:quote """For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and split tokens into a 32000 word-piece vocabulary [38]""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p7-p07-b007> .
+}
+
+ex:assertion_A012 {
+  ex:A012 a ex:Assertion ;
+    ex:subject "We also experimented with" ;
+    ex:Uses "We also experimented with using learned positional embeddings [9] instead, and found that the two versions produced near" ;
+    ex:quote """We also experimented with using learned positional embeddings [9] instead, and found that the two versions produced nearly identical results (see Table 3 row (E))""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p6-p06-b006> .
+}
+
+ex:assertion_A013 {
+  ex:A013 a ex:Assertion ;
+    ex:subject "We also trained it in a semi-supervised setting" ;
+    ex:Uses "We also trained it in a semi-supervised setting, using the larger high-confidence and BerkleyParser corpora from with ap" ;
+    ex:quote """We also trained it in a semi-supervised setting, using the larger high-confidence and BerkleyParser corpora from with approximately 17M sentences [37]""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p9-p09-b013> .
+}
+
+ex:assertion_A014 {
+  ex:A014 a ex:Assertion ;
+    ex:subject "Even our base model" ;
+    ex:Outperforms "Even our base model surpasses all previously published models and ensembles, at a fraction of the training cost of any o" ;
+    ex:quote """Even our base model surpasses all previously published models and ensembles, at a fraction of the training cost of any of the competitive models""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p8-p08-b016> .
+}
+
+ex:assertion_A015 {
+  ex:A015 a ex:Assertion ;
+    ex:subject "The dominant sequence transduction models are" ;
+    ex:Uses "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include a" ;
+    ex:quote """The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p1-p01-b017> .
+}
+
+ex:assertion_A016 {
+  ex:A016 a ex:Assertion ;
+    ex:subject "We also" ;
+    ex:Uses "We also use the usual learned linear transformation and softmax function to convert the decoder output to predicted next" ;
+    ex:quote """We also use the usual learned linear transformation and softmax function to convert the decoder output to predicted next-token probabilities""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p5-p05-b023> .
+}
+
+ex:assertion_A017 {
+  ex:A017 a ex:Assertion ;
+    ex:subject "be trained significantly faster than architectures" ;
+    ex:Uses "For translation tasks, the Transformer can be trained significantly faster than architectures based on recurrent or conv" ;
+    ex:quote """For translation tasks, the Transformer can be trained significantly faster than architectures based on recurrent or convolutional layers""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p10-p10-b007> .
+}
+
+ex:assertion_A018 {
+  ex:A018 a ex:Assertion ;
+    ex:subject "Attention Is All" ;
+    ex:Uses "We used a vocabulary of 16K tokens for the WSJ only setting and a vocabulary of 32K tokens for the semi-supervised setti" ;
+    ex:quote """We used a vocabulary of 16K tokens for the WSJ only setting and a vocabulary of 32K tokens for the semi-supervised setting""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p9-p09-b013> .
+}
+
+ex:assertion_A019 {
+  ex:A019 a ex:Assertion ;
+    ex:subject "our base models" ;
+    ex:Uses "For our base models using the hyperparameters described throughout the paper, each training step took about 0.4 seconds" ;
+    ex:quote """For our base models using the hyperparameters described throughout the paper, each training step took about 0.4 seconds""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p7-p07-b009> .
+}
+
+ex:assertion_A020 {
+  ex:A020 a ex:Assertion ;
+    ex:subject "Attention Is All" ;
+    ex:Uses "Similar to the encoder, we employ residual connections around each of the sub-layers, followed by layer normalization" ;
+    ex:quote """Similar to the encoder, we employ residual connections around each of the sub-layers, followed by layer normalization""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p3-p03-b005> .
+}
+
+ex:assertion_A021 {
+  ex:A021 a ex:Assertion ;
+    ex:subject "The two most commonly" ;
+    ex:Uses "The two most commonly used attention functions are additive attention [2], and dot-product (multiplicative) attention" ;
+    ex:quote """The two most commonly used attention functions are additive attention [2], and dot-product (multiplicative) attention""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p4-p04-b011> .
+}
+
+ex:assertion_A022 {
+  ex:A022 a ex:Assertion ;
+    ex:subject "Additive attention computes the compatibility function" ;
+    ex:Uses "Additive attention computes the compatibility function using a feed-forward network with a single hidden layer" ;
+    ex:quote """Additive attention computes the compatibility function using a feed-forward network with a single hidden layer""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p4-p04-b011> .
+}
+
+ex:assertion_A023 {
+  ex:A023 a ex:Assertion ;
+    ex:subject "The code we" ;
+    ex:Uses "The code we used to train and evaluate our models is available at https://github.com/ tensorflow/tensor2tensor" ;
+    ex:quote """The code we used to train and evaluate our models is available at https://github.com/ tensorflow/tensor2tensor""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p10-p10-b009> .
+}
+
+ex:assertion_A024 {
+  ex:A024 a ex:Assertion ;
+    ex:subject "Attention Is All" ;
+    ex:Uses "We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1]" ;
+    ex:quote """We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1]""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p3-p03-b004> .
+}
+
+ex:assertion_A025 {
+  ex:A025 a ex:Assertion ;
+    ex:subject "Attention Is All" ;
+    ex:Uses "We trained on the standard WMT 2014 English-German dataset consisting of about 4.5 million sentence pairs" ;
+    ex:quote """We trained on the standard WMT 2014 English-German dataset consisting of about 4.5 million sentence pairs""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p7-p07-b007> .
+}
+
+ex:assertion_A026 {
+  ex:A026 a ex:Assertion ;
+    ex:subject "The Transformer (big) model trained for English-to-French" ;
+    ex:Uses "The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0.1, instead of 0.3" ;
+    ex:quote """The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0.1, instead of 0.3""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p8-p08-b017> .
+}
+
+ex:assertion_A027 {
+  ex:A027 a ex:Assertion ;
+    ex:subject "Attention Is All" ;
+    ex:Uses "For the base models, we used a single model obtained by averaging the last 5 checkpoints" ;
+    ex:quote """For the base models, we used a single model obtained by averaging the last 5 checkpoints""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p8-p08-b018> .
+}
+
+ex:assertion_A028 {
+  ex:A028 a ex:Assertion ;
+    ex:subject "attention mechanisms are" ;
+    ex:Uses "however, such attention mechanisms are used in conjunction with a recurrent network" ;
+    ex:quote """however, such attention mechanisms are used in conjunction with a recurrent network""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p2-p02-b004> .
+}
+
+ex:assertion_A029 {
+  ex:A029 a ex:Assertion ;
+    ex:subject "Attention Is All" ;
+    ex:Uses "In this work, we use sine and cosine functions of different frequencies:" ;
+    ex:quote """In this work, we use sine and cosine functions of different frequencies:""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p6-p06-b004> .
+}
+
+ex:assertion_A030 {
+  ex:A030 a ex:Assertion ;
+    ex:subject "The Transformer" ;
+    ex:Uses "The Transformer uses multi-head attention in three different ways:" ;
+    ex:quote """The Transformer uses multi-head attention in three different ways:""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p5-p05-b014> .
+}
+
+ex:assertion_A031 {
+  ex:A031 a ex:Assertion ;
+    ex:subject "Motivating our" ;
+    ex:Uses "Motivating our use of self-attention we consider three desiderata" ;
+    ex:quote """Motivating our use of self-attention we consider three desiderata""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p6-p06-b009> .
+}
+
+ex:assertion_A032 {
+  ex:A032 a ex:Assertion ;
+    ex:subject "Attention Is All" ;
+    ex:Uses "In this work we employ h = 8 parallel attention layers, or heads" ;
+    ex:quote """In this work we employ h = 8 parallel attention layers, or heads""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p5-p05-b012> .
+}
+
+ex:assertion_A033 {
+  ex:A033 a ex:Assertion ;
+    ex:subject "Attention Is All" ;
+    ex:Uses "We used beam search as described in the previous section" ;
+    ex:quote """We used beam search as described in the previous section""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p9-p09-b008> .
+}
+
+ex:assertion_A034 {
+  ex:A034 a ex:Assertion ;
+    ex:subject "Attention Is All" ;
+    ex:Uses "Using the output embedding to improve language models" ;
+    ex:quote """Using the output embedding to improve language models""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p12-p12-b011> .
+}
+
+ex:assertion_A035 {
+  ex:A035 a ex:Assertion ;
+    ex:subject "each of these we" ;
+    ex:Uses "For each of these we use dk = dv = dmodel/h = 64" ;
+    ex:quote """For each of these we use dk = dv = dmodel/h = 64""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p5-p05-b012> .
+}
+
+ex:assertion_A036 {
+  ex:A036 a ex:Assertion ;
+    ex:subject "Attention Is All" ;
+    ex:Reports "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been " ;
+    ex:quote """Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and transduction problems such as language modeling and machine translation [35, 2, 5]""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p2-p02-b002> .
+}
+
+ex:assertion_A037 {
+  ex:A037 a ex:Assertion ;
+    ex:subject "respectively" ;
+    ex:Reports "Instead of performing a single attention function with dmodel-dimensional keys, values and queries, we found it benefici" ;
+    ex:quote """Instead of performing a single attention function with dmodel-dimensional keys, values and queries, we found it beneficial to linearly project the queries, keys and values h times with different, learned linear projections to dk, dk and dv dimensions, respectively""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p4-p04-b014> .
+}
+
+ex:assertion_A038 {
+  ex:A038 a ex:Assertion ;
+    ex:subject "from the English-to-German base translation model" ;
+    ex:Reports "We performed only a small number of experiments to select the dropout, both attention and residual (section 5.4), learni" ;
+    ex:quote """We performed only a small number of experiments to select the dropout, both attention and residual (section 5.4), learning rates and beam size on the Section 22 development set, all other parameters remained unchanged from the English-to-German base translation model""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p9-p09-b014> .
+}
+
+ex:assertion_A039 {
+  ex:A039 a ex:Assertion ;
+    ex:subject "outputs at positions less than i" ;
+    ex:Reports "This masking, combined with fact that the output embeddings are offset by one position, ensures that the predictions for" ;
+    ex:quote """This masking, combined with fact that the output embeddings are offset by one position, ensures that the predictions for position i can depend only on the known outputs at positions less than i""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p3-p03-b005> .
+}
+
+ex:assertion_A040 {
+  ex:A040 a ex:Assertion ;
+    ex:subject "multi-head attention and the parameter-free position" ;
+    ex:Reports "Noam proposed scaled dot-product attention, multi-head attention and the parameter-free position representation and beca" ;
+    ex:quote """Noam proposed scaled dot-product attention, multi-head attention and the parameter-free position representation and became the other person involved in nearly every detail""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p1-p01-b018> .
+}
+
+ex:assertion_A041 {
+  ex:A041 a ex:Assertion ;
+    ex:subject "it has extremely small gradients 4" ;
+    ex:Reports "We suspect that for large values of dk, the dot products grow large in magnitude, pushing the softmax function into regi" ;
+    ex:quote """We suspect that for large values of dk, the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small gradients 4""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p4-p04-b012> .
+}
+
+ex:assertion_A042 {
+  ex:A042 a ex:Assertion ;
+    ex:subject "pages 433–440" ;
+    ex:Reports "In Proceedings of the 21st International Conference on Computational Linguistics and 44th Annual Meeting of the ACL, pag" ;
+    ex:quote """In Proceedings of the 21st International Conference on Computational Linguistics and 44th Annual Meeting of the ACL, pages 433–440""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p12-p12-b010> .
+}
+
+ex:assertion_A043 {
+  ex:A043 a ex:Assertion ;
+    ex:subject "pages 832–841" ;
+    ex:Reports "In Proceedings of the 2009 Conference on Empirical Methods in Natural Language Processing, pages 832–841" ;
+    ex:quote """In Proceedings of the 2009 Conference on Empirical Methods in Natural Language Processing, pages 832–841""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p11-p11-b019> .
+}
+
+ex:assertion_A044 {
+  ex:A044 a ex:Assertion ;
+    ex:subject "2016" ;
+    ex:Reports "In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, pages 770–778, 2016" ;
+    ex:quote """In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, pages 770–778, 2016""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p11-p11-b013> .
+}
+
+ex:assertion_A045 {
+  ex:A045 a ex:Assertion ;
+    ex:subject "Ruslan Salakhutdi-" ;
+    ex:Reports "[33] Nitish Srivastava, Geoffrey E Hinton, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdi-" ;
+    ex:quote """[33] Nitish Srivastava, Geoffrey E Hinton, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdi-""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p12-p12-b017> .
+}
+
+ex:assertion_A046 {
+  ex:A046 a ex:Assertion ;
+    ex:subject "gap between human and machine translation" ;
+    ex:Reports "Google’s neural machine translation system: Bridging the gap between human and machine translation" ;
+    ex:quote """Google’s neural machine translation system: Bridging the gap between human and machine translation""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p12-p12-b027> .
+}
+
+ex:assertion_A047 {
+  ex:A047 a ex:Assertion ;
+    ex:subject "Ko-" ;
+    ex:Reports "[18] Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, Aaron van den Oord, Alex Graves, and Ko-" ;
+    ex:quote """[18] Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, Aaron van den Oord, Alex Graves, and Ko-""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p11-p11-b026> .
+}
+
+ex:assertion_A048 {
+  ex:A048 a ex:Assertion ;
+    ex:subject "Learning phrase" ;
+    ex:Reports "Learning phrase representations using rnn encoder-decoder for statistical machine translation" ;
+    ex:quote """Learning phrase representations using rnn encoder-decoder for statistical machine translation""" ;
+    prov:wasDerivedFrom <urn:pdf:attention#p11-p11-b002> .
+}

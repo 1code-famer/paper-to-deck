@@ -1,0 +1,62 @@
+{
+ "nanopubs": "nanopubs.json",
+ "checks": {
+  "C1_atomicity": {
+   "pass": true,
+   "detail": []
+  },
+  "C2_evidence": {
+   "pass": true,
+   "detail": []
+  },
+  "C3_numbers": {
+   "pass": true,
+   "detail": []
+  },
+  "C4_metadata": {
+   "pass": true,
+   "detail": []
+  },
+  "C5_vocabulary": {
+   "pass": true,
+   "detail": []
+  },
+  "C6_export": {
+   "pass": true,
+   "detail": []
+  },
+  "C7_subject": {
+   "pass": true,
+   "detail": []
+  },
+  "C8_dedupe": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "issues": [],
+ "passed": true,
+ "summary": {
+  "C1_atomicity": "pass",
+  "C2_evidence": "pass",
+  "C3_numbers": "pass",
+  "C4_metadata": "pass",
+  "C5_vocabulary": "pass",
+  "C6_export": "pass",
+  "C7_subject": "pass",
+  "C8_dedupe": "pass"
+ },
+ "counts": {
+  "assertions": 18,
+  "numeric": 0,
+  "relations": {
+   "correlates": 0,
+   "uses": 0,
+   "outperforms": 0,
+   "achieves": 0,
+   "reports": 18,
+   "improves": 0,
+   "causes": 0
+  }
+ }
+}

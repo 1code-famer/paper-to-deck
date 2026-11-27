@@ -1,0 +1,745 @@
+{
+ "_comment": "20 条断言样例，取自一次真实运行，仅用于说明字段与粒度；不是任何正式案例的结果。",
+ "schema": "nanopub-assertions/v1",
+ "source": {
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+  "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+  "year": 2018,
+  "doi": null,
+  "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+  "pages": 16,
+  "source_id": "pdf:bert"
+ },
+ "relations": {
+  "achieves": "ex:Achieves",
+  "outperforms": "ex:Outperforms",
+  "improves": "ex:Improves",
+  "uses": "ex:Uses",
+  "causes": "ex:Causes",
+  "correlates": "ex:CorrelatesWith",
+  "reports": "ex:Reports"
+ },
+ "counts": {
+  "assertions": 20,
+  "rejected_sample": 5
+ },
+ "assertions": [
+  {
+   "id": "A001",
+   "subject": "BERT",
+   "subject_source": "pronoun_resolved",
+   "relation": "achieves",
+   "relation_iri": "ex:Achieves",
+   "object": {
+    "value": 80.5,
+    "unit": "%"
+   },
+   "qualifiers": [
+    "on eleven natural language processing tasks"
+   ],
+   "statement": "It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement)",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 1,
+    "anchor": "p01-b007",
+    "quote": "It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement)",
+    "block_text": "BERT is conceptually simple and empirically powerful. It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolut"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 1
+   },
+   "confidence": {
+    "basis": "verbatim numeric quote",
+    "level": "high"
+   }
+  },
+  {
+   "id": "A002",
+   "subject": "Both BERTBASE and BERTLARGE",
+   "subject_source": "clause",
+   "relation": "outperforms",
+   "relation_iri": "ex:Outperforms",
+   "object": {
+    "value": 4.5,
+    "unit": "%"
+   },
+   "qualifiers": [
+    "on all tasks by a substantial margin"
+   ],
+   "statement": "Both BERTBASE and BERTLARGE outperform all systems on all tasks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy improvement over the prior state of the art",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 6,
+    "anchor": "p06-b004",
+    "quote": "Both BERTBASE and BERTLARGE outperform all systems on all tasks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy improvement over the prior state of the art",
+    "block_text": "Results are presented in Table 1. Both BERTBASE and BERTLARGE outperform all systems on all tasks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy improvement over the prior state of the art. Note that BERTBASE and OpenAI GPT are nearly identical in terms of model architecture apart from the attention masking. For the largest and most widely reported GLUE task, MNLI, BE"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 6
+   },
+   "confidence": {
+    "basis": "verbatim numeric quote",
+    "level": "high"
+   }
+  },
+  {
+   "id": "A003",
+   "subject": "BERT",
+   "subject_source": "clause",
+   "relation": "achieves",
+   "relation_iri": "ex:Achieves",
+   "object": {
+    "value": 4.6,
+    "unit": "%"
+   },
+   "qualifiers": [
+    "For the largest"
+   ],
+   "statement": "For the largest and most widely reported GLUE task, MNLI, BERT obtains a 4.6% absolute accuracy improvement",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 6,
+    "anchor": "p06-b004",
+    "quote": "For the largest and most widely reported GLUE task, MNLI, BERT obtains a 4.6% absolute accuracy improvement",
+    "block_text": "Results are presented in Table 1. Both BERTBASE and BERTLARGE outperform all systems on all tasks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy improvement over the prior state of the art. Note that BERTBASE and OpenAI GPT are nearly identical in terms of model architecture apart from the attention masking. For the largest and most widely reported GLUE task, MNLI, BE"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 6
+   },
+   "confidence": {
+    "basis": "verbatim numeric quote",
+    "level": "high"
+   }
+  },
+  {
+   "id": "A004",
+   "subject": "Our best performing system",
+   "subject_source": "clause",
+   "relation": "outperforms",
+   "relation_iri": "ex:Outperforms",
+   "object": {
+    "value": 1.5,
+    "unit": "F1"
+   },
+   "qualifiers": [],
+   "statement": "Our best performing system outperforms the top leaderboard system by +1.5 F1 in ensembling",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 6,
+    "anchor": "p06-b014",
+    "quote": "Our best performing system outperforms the top leaderboard system by +1.5 F1 in ensembling",
+    "block_text": "Our best performing system outperforms the top leaderboard system by +1.5 F1 in ensembling and +1.3 F1 as a single system. In fact, our single BERT model outperforms the top ensemble system in terms of F1 score. Without TriviaQA ﬁne-"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 6
+   },
+   "confidence": {
+    "basis": "verbatim numeric quote",
+    "level": "high"
+   }
+  },
+  {
+   "id": "A005",
+   "subject": "BERTLARGE",
+   "subject_source": "clause",
+   "relation": "outperforms",
+   "relation_iri": "ex:Outperforms",
+   "object": {
+    "value": 27.1,
+    "unit": "%"
+   },
+   "qualifiers": [],
+   "statement": "BERTLARGE outperforms the authors’ baseline ESIM+ELMo system by +27.1%",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 7,
+    "anchor": "p07-b026",
+    "quote": "BERTLARGE outperforms the authors’ baseline ESIM+ELMo system by +27.1%",
+    "block_text": "We ﬁne-tune the model for 3 epochs with a learning rate of 2e-5 and a batch size of 16. Results are presented in Table 4. BERTLARGE outperforms the authors’ baseline ESIM+ELMo system by +27.1% and OpenAI GPT by 8.3%."
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 7
+   },
+   "confidence": {
+    "basis": "verbatim numeric quote",
+    "level": "high"
+   }
+  },
+  {
+   "id": "A006",
+   "subject": "We observe a +5.1 F1",
+   "subject_source": "clause",
+   "relation": "improves",
+   "relation_iri": "ex:Improves",
+   "object": {
+    "value": 5.1,
+    "unit": "F1"
+   },
+   "qualifiers": [],
+   "statement": "We observe a +5.1 F1 improvement over the previous best system",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 7,
+    "anchor": "p07-b022",
+    "quote": "We observe a +5.1 F1 improvement over the previous best system",
+    "block_text": "The results compared to prior leaderboard entries and top published work (Sun et al., 2018; Wang et al., 2018b) are shown in Table 3, excluding systems that use BERT as one of their components. We observe a +5.1 F1 improvement over the previous best system."
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 7
+   },
+   "confidence": {
+    "basis": "verbatim numeric quote",
+    "level": "high"
+   }
+  },
+  {
+   "id": "A007",
+   "subject": "SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute",
+   "subject_source": "clause",
+   "relation": "improves",
+   "relation_iri": "ex:Improves",
+   "object": {
+    "value": 5.1,
+    "unit": "point"
+   },
+   "qualifiers": [],
+   "statement": "SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement)",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 1,
+    "anchor": "p01-b007",
+    "quote": "SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement)",
+    "block_text": "BERT is conceptually simple and empirically powerful. It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolut"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 1
+   },
+   "confidence": {
+    "basis": "verbatim numeric quote",
+    "level": "high"
+   }
+  },
+  {
+   "id": "A008",
+   "subject": "BERT",
+   "subject_source": "paper_subject",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "The ﬁne-tuning approach, such as the Generative Pre-trained Transformer (OpenAI GPT) (Radford et al., 2018), introduces "
+   },
+   "qualifiers": [],
+   "statement": "The ﬁne-tuning approach, such as the Generative Pre-trained Transformer (OpenAI GPT) (Radford et al., 2018), introduces minimal task-speciﬁc parameters, and is trained on the downstream tasks by simply ﬁne-tuning all pretrained parameters",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 1,
+    "anchor": "p01-b010",
+    "quote": "The ﬁne-tuning approach, such as the Generative Pre-trained Transformer (OpenAI GPT) (Radford et al., 2018), introduces minimal task-speciﬁc parameters, and is trained on the downstream tasks by simply ﬁne-tuning all pretrained parameters",
+    "block_text": "There are two existing strategies for applying pre-trained language representations to downstream tasks: feature-based and ﬁne-tuning. The feature-based approach, such as ELMo (Peters et al., 2018a), uses task-speciﬁc architectures that include the pre-trained representations as additional features. The ﬁne-tuning approach, such as the Generative Pre-trained Transformer (OpenAI GPT) (Radford et al"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 1
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A009",
+   "subject": "left-to-right language modeling objectives have been",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "To pretrain word embedding vectors, left-to-right language modeling objectives have been used (Mnih and Hinton, 2009), a"
+   },
+   "qualifiers": [],
+   "statement": "To pretrain word embedding vectors, left-to-right language modeling objectives have been used (Mnih and Hinton, 2009), as well as objectives to discriminate correct from incorrect words in left and right context (Mikolov et al., 2013)",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 2,
+    "anchor": "p02-b008",
+    "quote": "To pretrain word embedding vectors, left-to-right language modeling objectives have been used (Mnih and Hinton, 2009), as well as objectives to discriminate correct from incorrect words in left and right context (Mikolov et al., 2013)",
+    "block_text": "Learning widely applicable representations of words has been an active area of research for decades, including non-neural (Brown et al., 1992; Ando and Zhang, 2005; Blitzer et al., 2006) and neural (Mikolov et al., 2013; Pennington et al., 2014) methods. Pre-trained word embeddings are an integral part of modern NLP systems, offering signiﬁcant improvements over embeddings learned from scratch (Tu"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 2
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A010",
+   "subject": "and Natural Language Inference (NLI) are",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "Task #2: Next Sentence Prediction (NSP) Many important downstream tasks such as Question Answering (QA) and Natural Lang"
+   },
+   "qualifiers": [],
+   "statement": "Task #2: Next Sentence Prediction (NSP) Many important downstream tasks such as Question Answering (QA) and Natural Language Inference (NLI) are based on understanding the relationship between two sentences",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 4,
+    "anchor": "p04-b010",
+    "quote": "Task #2: Next Sentence Prediction (NSP) Many important downstream tasks such as Question Answering (QA) and Natural Language Inference (NLI) are based on understanding the relationship between two sentences",
+    "block_text": "Task #2: Next Sentence Prediction (NSP) Many important downstream tasks such as Question Answering (QA) and Natural Language Inference (NLI) are based on understanding the relationship between two sentences, which is not directly captured by language modeling. In order to train a model that understands sentence relationships, we pre-train for a binarized next sentence prediction task that can be t"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 4
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A011",
+   "subject": "from the corpus (labeled as NotNext)",
+   "subject_source": "clause",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "value": 50.0,
+    "unit": "%"
+   },
+   "qualifiers": [
+    "for each pretraining example"
+   ],
+   "statement": "Speciﬁcally, when choosing the sentences A and B for each pretraining example, 50% of the time B is the actual next sentence that follows A (labeled as IsNext), and 50% of the time it is a random sentence from the corpus (labeled as NotNext)",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 4,
+    "anchor": "p04-b010",
+    "quote": "Speciﬁcally, when choosing the sentences A and B for each pretraining example, 50% of the time B is the actual next sentence that follows A (labeled as IsNext), and 50% of the time it is a random sentence from the corpus (labeled as NotNext)",
+    "block_text": "Task #2: Next Sentence Prediction (NSP) Many important downstream tasks such as Question Answering (QA) and Natural Language Inference (NLI) are based on understanding the relationship between two sentences, which is not directly captured by language modeling. In order to train a model that understands sentence relationships, we pre-train for a binarized next sentence prediction task that can be t"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 4
+   },
+   "confidence": {
+    "basis": "verbatim numeric quote",
+    "level": "high"
+   }
+  },
+  {
+   "id": "A012",
+   "subject": "BERT instead",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "BERT instead uses the self-attention mechanism to unify these two stages, as encoding a concatenated text pair with self"
+   },
+   "qualifiers": [],
+   "statement": "BERT instead uses the self-attention mechanism to unify these two stages, as encoding a concatenated text pair with self-attention effectively includes bidirectional cross attention between two sentences",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 5,
+    "anchor": "p05-b009",
+    "quote": "BERT instead uses the self-attention mechanism to unify these two stages, as encoding a concatenated text pair with self-attention effectively includes bidirectional cross attention between two sentences",
+    "block_text": "Fine-tuning is straightforward since the selfattention mechanism in the Transformer allows BERT to model many downstream tasks— whether they involve single text or text pairs—by swapping out the appropriate inputs and outputs. For applications involving text pairs, a common pattern is to independently encode text pairs before applying bidirectional cross attention, such as Parikh et al. (2016); Se"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 5
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A013",
+   "subject": "All of the",
+   "subject_source": "clause",
+   "relation": "causes",
+   "relation_iri": "ex:Causes",
+   "object": {
+    "label": "All of the results in the paper can be replicated in at most 1 hour on a single Cloud TPU, or a few hours on a GPU, star"
+   },
+   "qualifiers": [
+    "at most 1 hour on a single Cloud TPU",
+    "on a GPU"
+   ],
+   "statement": "All of the results in the paper can be replicated in at most 1 hour on a single Cloud TPU, or a few hours on a GPU, starting from the exact same pre-trained model.7 We describe the task-speciﬁc details in the corresponding subsections of Section 4",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 5,
+    "anchor": "p05-b012",
+    "quote": "All of the results in the paper can be replicated in at most 1 hour on a single Cloud TPU, or a few hours on a GPU, starting from the exact same pre-trained model.7 We describe the task-speciﬁc details in the corresponding subsections of Section 4",
+    "block_text": "Compared to pre-training, ﬁne-tuning is relatively inexpensive. All of the results in the paper can be replicated in at most 1 hour on a single Cloud TPU, or a few hours on a GPU, starting from the exact same pre-trained model.7 We describe the task-speciﬁc details in the corresponding subsections of Section 4. More details can be found in Appendix A.5."
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 5
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A014",
+   "subject": "BERT by evaluating two pretraining objectives",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "We demonstrate the importance of the deep bidirectionality of BERT by evaluating two pretraining objectives using exactl"
+   },
+   "qualifiers": [
+    "using exactly the same pretraining data"
+   ],
+   "statement": "We demonstrate the importance of the deep bidirectionality of BERT by evaluating two pretraining objectives using exactly the same pretraining data, ﬁne-tuning scheme, and hyperparameters as BERTBASE:",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 8,
+    "anchor": "p08-b007",
+    "quote": "We demonstrate the importance of the deep bidirectionality of BERT by evaluating two pretraining objectives using exactly the same pretraining data, ﬁne-tuning scheme, and hyperparameters as BERTBASE:",
+    "block_text": "We demonstrate the importance of the deep bidirectionality of BERT by evaluating two pretraining objectives using exactly the same pretraining data, ﬁne-tuning scheme, and hyperparameters as BERTBASE:"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 8
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A015",
+   "subject": "larger models",
+   "subject_source": "clause",
+   "relation": "causes",
+   "relation_iri": "ex:Causes",
+   "object": {
+    "label": "We can see that larger models lead to a strict accuracy improvement across all four datasets, even for MRPC which only h"
+   },
+   "qualifiers": [
+    "across all four datasets",
+    "for MRPC"
+   ],
+   "statement": "We can see that larger models lead to a strict accuracy improvement across all four datasets, even for MRPC which only has 3,600 labeled training examples, and is substantially different from the pre-training tasks",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 8,
+    "anchor": "p08-b015",
+    "quote": "We can see that larger models lead to a strict accuracy improvement across all four datasets, even for MRPC which only has 3,600 labeled training examples, and is substantially different from the pre-training tasks",
+    "block_text": "Results on selected GLUE tasks are shown in Table 6. In this table, we report the average Dev Set accuracy from 5 random restarts of ﬁne-tuning. We can see that larger models lead to a strict accuracy improvement across all four datasets, even for MRPC which only has 3,600 labeled training examples, and is substantially different from the pre-training tasks. It is also perhaps surprising that we a"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 8
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A016",
+   "subject": "scaling to extreme model sizes also",
+   "subject_source": "clause",
+   "relation": "causes",
+   "relation_iri": "ex:Causes",
+   "object": {
+    "label": "However, we believe that this is the ﬁrst work to demonstrate convincingly that scaling to extreme model sizes also lead"
+   },
+   "qualifiers": [
+    "on very small scale tasks"
+   ],
+   "statement": "However, we believe that this is the ﬁrst work to demonstrate convincingly that scaling to extreme model sizes also leads to large improvements on very small scale tasks, provided that the model has been sufﬁ- ciently pre-trained",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 8,
+    "anchor": "p08-b016",
+    "quote": "However, we believe that this is the ﬁrst work to demonstrate convincingly that scaling to extreme model sizes also leads to large improvements on very small scale tasks, provided that the model has been sufﬁ- ciently pre-trained",
+    "block_text": "It has long been known that increasing the model size will lead to continual improvements on large-scale tasks such as machine translation and language modeling, which is demonstrated by the LM perplexity of held-out training data shown in Table 6. However, we believe that this is the ﬁrst work to demonstrate convincingly that scaling to extreme model sizes also leads to large improvements on very"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 8
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A017",
+   "subject": "Both of these prior works",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "Both of these prior works used a featurebased approach — we hypothesize that when the model is ﬁne-tuned directly on the"
+   },
+   "qualifiers": [
+    "on the downstream tasks"
+   ],
+   "statement": "Both of these prior works used a featurebased approach — we hypothesize that when the model is ﬁne-tuned directly on the downstream tasks and uses only a very small number of randomly initialized additional parameters, the taskspeciﬁc models can beneﬁt from the larger, more expressive pre-trained representations even when downstream task data is very small",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 9,
+    "anchor": "p09-b001",
+    "quote": "Both of these prior works used a featurebased approach — we hypothesize that when the model is ﬁne-tuned directly on the downstream tasks and uses only a very small number of randomly initialized additional parameters, the taskspeciﬁc models can beneﬁt from the larger, more expressive pre-trained representations even when downstream task data is very small",
+    "block_text": "mixed results on the downstream task impact of increasing the pre-trained bi-LM size from two to four layers and Melamud et al. (2016) mentioned in passing that increasing hidden dimension size from 200 to 600 helped, but increasing further to 1,000 did not bring further improvements. Both of these prior works used a featurebased approach — we hypothesize that when the model is ﬁne-tuned directly "
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 9
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A018",
+   "subject": "All of the BERT results presented so far have",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "All of the BERT results presented so far have used the ﬁne-tuning approach, where a simple classiﬁ- cation layer is adde"
+   },
+   "qualifiers": [
+    "on a downstream task"
+   ],
+   "statement": "All of the BERT results presented so far have used the ﬁne-tuning approach, where a simple classiﬁ- cation layer is added to the pre-trained model, and all parameters are jointly ﬁne-tuned on a downstream task",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 9,
+    "anchor": "p09-b003",
+    "quote": "All of the BERT results presented so far have used the ﬁne-tuning approach, where a simple classiﬁ- cation layer is added to the pre-trained model, and all parameters are jointly ﬁne-tuned on a downstream task",
+    "block_text": "All of the BERT results presented so far have used the ﬁne-tuning approach, where a simple classiﬁ- cation layer is added to the pre-trained model, and all parameters are jointly ﬁne-tuned on a downstream task. However, the feature-based approach, where ﬁxed features are extracted from the pretrained model, has certain advantages. First, not all tasks can be easily represented by a Transformer enc"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 9
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A019",
+   "subject": "BERT",
+   "subject_source": "pronoun_resolved",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "It is critical to use a document-level corpus rather than a shufﬂed sentence-level corpus such as the Billion Word Bench"
+   },
+   "qualifiers": [],
+   "statement": "It is critical to use a document-level corpus rather than a shufﬂed sentence-level corpus such as the Billion Word Benchmark (Chelba et al., 2013) in order to extract long contiguous sequences",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 5,
+    "anchor": "p05-b007",
+    "quote": "It is critical to use a document-level corpus rather than a shufﬂed sentence-level corpus such as the Billion Word Benchmark (Chelba et al., 2013) in order to extract long contiguous sequences",
+    "block_text": "Pre-training data The pre-training procedure largely follows the existing literature on language model pre-training. For the pre-training corpus we use the BooksCorpus (800M words) (Zhu et al., 2015) and English Wikipedia (2,500M words). For Wikipedia we extract only the text passages and ignore lists, tables, and headers. It is critical to use a document-level corpus rather than a shufﬂed sentenc"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 5
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A020",
+   "subject": "the previously mentioned unidirectionality constraint by",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "BERT alleviates the previously mentioned unidirectionality constraint by using a “masked language model” (MLM) pre-train"
+   },
+   "qualifiers": [],
+   "statement": "BERT alleviates the previously mentioned unidirectionality constraint by using a “masked language model” (MLM) pre-training objective, inspired by the Cloze task (Taylor, 1953)",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 1,
+    "anchor": "p01-b012",
+    "quote": "BERT alleviates the previously mentioned unidirectionality constraint by using a “masked language model” (MLM) pre-training objective, inspired by the Cloze task (Taylor, 1953)",
+    "block_text": "In this paper, we improve the ﬁne-tuning based approaches by proposing BERT: Bidirectional Encoder Representations from Transformers. BERT alleviates the previously mentioned unidirectionality constraint by using a “masked language model” (MLM) pre-training objective, inspired by the Cloze task (Taylor, 1953). The masked language model randomly masks some of the tokens from the input, and the obje"
+   },
+   "source": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+    "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+    "year": 2018,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\candidates\\bert.pdf",
+    "pages": 16,
+    "source_id": "pdf:bert",
+    "section_page": 1
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  }
+ ],
+ "rejected_sample": [
+  {
+   "text": "Unlike recent language representation models (Peters et al., 2018a",
+   "anchor": "p01-b005",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "As a result, the pre-trained BERT model can be ﬁnetuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such ",
+   "anchor": "p01-b005",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "These include sentence-level tasks such as natural language inference (Bowman et al., 2015",
+   "anchor": "p01-b009",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "For example, in OpenAI GPT, the authors use a left-toright architecture, where every token can only attend to previous tokens in the self-attention layers of th",
+   "anchor": "p01-b011",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "Such restrictions are sub-optimal for sentence-level tasks, and could be very harmful when applying ﬁnetuning based approaches to token-level tasks such as ques",
+   "anchor": "p01-b011",
+   "reason": "subordinate_fragment"
+  }
+ ]
+}

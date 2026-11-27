@@ -1,0 +1,1842 @@
+{
+ "schema": "nanopub-assertions/v1",
+ "uncertainty": [
+  "未识别 DOI：论文未给出或不在首页"
+ ],
+ "source": {
+  "title": "Attention Is All You Need",
+  "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+  "year": 2023,
+  "doi": null,
+  "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+  "pages": 15,
+  "source_id": "pdf:attention"
+ },
+ "relations": {
+  "achieves": "ex:Achieves",
+  "outperforms": "ex:Outperforms",
+  "improves": "ex:Improves",
+  "uses": "ex:Uses",
+  "causes": "ex:Causes",
+  "correlates": "ex:CorrelatesWith",
+  "reports": "ex:Reports"
+ },
+ "counts": {
+  "assertions": 48,
+  "rejected": 36
+ },
+ "assertions": [
+  {
+   "id": "A001",
+   "subject": "the big transformer model (Transformer (big) in Table 2)",
+   "subject_source": "clause",
+   "relation": "outperforms",
+   "relation_iri": "ex:Outperforms",
+   "object": {
+    "value": 2.0,
+    "unit": "BLEU"
+   },
+   "qualifiers": [],
+   "statement": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 8,
+    "anchor": "p08-b016",
+    "quote": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4",
+    "block_text": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4. The configuration of this model is listed in the bottom line of Table 3. Training took 3.5 days on 8 P100 GPUs. Even our base model surpasses "
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 8
+   },
+   "confidence": {
+    "basis": "verbatim numeric quote",
+    "level": "high"
+   }
+  },
+  {
+   "id": "A002",
+   "subject": "Our model",
+   "subject_source": "clause",
+   "relation": "achieves",
+   "relation_iri": "ex:Achieves",
+   "object": {
+    "value": 28.4,
+    "unit": "BLEU"
+   },
+   "qualifiers": [],
+   "statement": "Our model achieves 28.4 BLEU on the WMT 2014 Englishto-German translation task, improving over the existing best results, including ensembles, by over 2 BLEU",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 1,
+    "anchor": "p01-b017",
+    "quote": "Our model achieves 28.4 BLEU on the WMT 2014 Englishto-German translation task, improving over the existing best results, including ensembles, by over 2 BLEU",
+    "block_text": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Expe"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 1
+   },
+   "confidence": {
+    "basis": "verbatim numeric quote",
+    "level": "high"
+   }
+  },
+  {
+   "id": "A003",
+   "subject": "the best models from the literature",
+   "subject_source": "clause",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "value": 3.5,
+    "unit": "days"
+   },
+   "qualifiers": [
+    "for 3.5 days on eight GPUs"
+   ],
+   "statement": "On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 1,
+    "anchor": "p01-b017",
+    "quote": "On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature",
+    "block_text": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Expe"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 1
+   },
+   "confidence": {
+    "basis": "verbatim numeric quote",
+    "level": "high"
+   }
+  },
+  {
+   "id": "A004",
+   "subject": "Self-attention has been",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarizati"
+   },
+   "qualifiers": [],
+   "statement": "Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarization, textual entailment and learning task-independent sentence representations [4, 27, 28, 22]",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 2,
+    "anchor": "p02-b008",
+    "quote": "Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarization, textual entailment and learning task-independent sentence representations [4, 27, 28, 22]",
+    "block_text": "Self-attention, sometimes called intra-attention is an attention mechanism relating different positions of a single sequence in order to compute a representation of the sequence. Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarization, textual entailment and learning task-independent sentence representations [4, 27, 28, 22]."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 2
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A005",
+   "subject": "End-to-end memory networks are",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "End-to-end memory networks are based on a recurrent attention mechanism instead of sequencealigned recurrence and have b"
+   },
+   "qualifiers": [
+    "on simple-language question answering"
+   ],
+   "statement": "End-to-end memory networks are based on a recurrent attention mechanism instead of sequencealigned recurrence and have been shown to perform well on simple-language question answering and language modeling tasks [34]",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 2,
+    "anchor": "p02-b009",
+    "quote": "End-to-end memory networks are based on a recurrent attention mechanism instead of sequencealigned recurrence and have been shown to perform well on simple-language question answering and language modeling tasks [34]",
+    "block_text": "End-to-end memory networks are based on a recurrent attention mechanism instead of sequencealigned recurrence and have been shown to perform well on simple-language question answering and language modeling tasks [34]."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 2
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A006",
+   "subject": "The Transformer follows this overall architecture",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers fo"
+   },
+   "qualifiers": [
+    "using stacked self-attention",
+    "for both the encoder"
+   ],
+   "statement": "The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 3,
+    "anchor": "p03-b002",
+    "quote": "The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively",
+    "block_text": "The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 3
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A007",
+   "subject": "order for the model to make",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "Since our model contains no recurrence and no convolution, in order for the model to make use of the order of the sequen"
+   },
+   "qualifiers": [],
+   "statement": "Since our model contains no recurrence and no convolution, in order for the model to make use of the order of the sequence, we must inject some information about the relative or absolute position of the tokens in the sequence",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 6,
+    "anchor": "p06-b003",
+    "quote": "Since our model contains no recurrence and no convolution, in order for the model to make use of the order of the sequence, we must inject some information about the relative or absolute position of the tokens in the sequence",
+    "block_text": "Since our model contains no recurrence and no convolution, in order for the model to make use of the order of the sequence, we must inject some information about the relative or absolute position of the tokens in the sequence. To this end, we add \"positional encodings\" to the input embeddings at the bottoms of the encoder and decoder stacks. The positional encodings have the same dimension dmodel "
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 6
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A008",
+   "subject": "Our",
+   "subject_source": "clause",
+   "relation": "causes",
+   "relation_iri": "ex:Causes",
+   "object": {
+    "label": "Our results in Table 4 show that despite the lack of task-specific tuning our model performs surprisingly well, yielding"
+   },
+   "qualifiers": [],
+   "statement": "Our results in Table 4 show that despite the lack of task-specific tuning our model performs surprisingly well, yielding better results than all previously reported models with the exception of the Recurrent Neural Network Grammar [8]",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 10,
+    "anchor": "p10-b003",
+    "quote": "Our results in Table 4 show that despite the lack of task-specific tuning our model performs surprisingly well, yielding better results than all previously reported models with the exception of the Recurrent Neural Network Grammar [8]",
+    "block_text": "Our results in Table 4 show that despite the lack of task-specific tuning our model performs surprisingly well, yielding better results than all previously reported models with the exception of the Recurrent Neural Network Grammar [8]."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 10
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A009",
+   "subject": "replacing the recurrent layers most commonly",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "In this work, we presented the Transformer, the first sequence transduction model based entirely on attention, replacing"
+   },
+   "qualifiers": [
+    "on attention",
+    "with multi-headed self-attention"
+   ],
+   "statement": "In this work, we presented the Transformer, the first sequence transduction model based entirely on attention, replacing the recurrent layers most commonly used in encoder-decoder architectures with multi-headed self-attention",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 10,
+    "anchor": "p10-b006",
+    "quote": "In this work, we presented the Transformer, the first sequence transduction model based entirely on attention, replacing the recurrent layers most commonly used in encoder-decoder architectures with multi-headed self-attention",
+    "block_text": "In this work, we presented the Transformer, the first sequence transduction model based entirely on attention, replacing the recurrent layers most commonly used in encoder-decoder architectures with multi-headed self-attention."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 10
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A010",
+   "subject": "many appear to exhibit behavior",
+   "subject_source": "clause",
+   "relation": "correlates",
+   "relation_iri": "ex:CorrelatesWith",
+   "object": {
+    "label": "Not only do individual attention heads clearly learn to perform different tasks, many appear to exhibit behavior related"
+   },
+   "qualifiers": [],
+   "statement": "Not only do individual attention heads clearly learn to perform different tasks, many appear to exhibit behavior related to the syntactic and semantic structure of the sentences",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 7,
+    "anchor": "p07-b003",
+    "quote": "Not only do individual attention heads clearly learn to perform different tasks, many appear to exhibit behavior related to the syntactic and semantic structure of the sentences",
+    "block_text": "As side benefit, self-attention could yield more interpretable models. We inspect attention distributions from our models and present and discuss examples in the appendix. Not only do individual attention heads clearly learn to perform different tasks, many appear to exhibit behavior related to the syntactic and semantic structure of the sentences."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 7
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A011",
+   "subject": "Attention Is All",
+   "subject_source": "paper_subject",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and spl"
+   },
+   "qualifiers": [
+    "For English-French"
+   ],
+   "statement": "For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and split tokens into a 32000 word-piece vocabulary [38]",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 7,
+    "anchor": "p07-b007",
+    "quote": "For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and split tokens into a 32000 word-piece vocabulary [38]",
+    "block_text": "We trained on the standard WMT 2014 English-German dataset consisting of about 4.5 million sentence pairs. Sentences were encoded using byte-pair encoding [3], which has a shared sourcetarget vocabulary of about 37000 tokens. For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and split tokens into a 32000 word-piece vocabulary [38]. Sen"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 7
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A012",
+   "subject": "We also experimented with",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "We also experimented with using learned positional embeddings [9] instead, and found that the two versions produced near"
+   },
+   "qualifiers": [],
+   "statement": "We also experimented with using learned positional embeddings [9] instead, and found that the two versions produced nearly identical results (see Table 3 row (E))",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 6,
+    "anchor": "p06-b006",
+    "quote": "We also experimented with using learned positional embeddings [9] instead, and found that the two versions produced nearly identical results (see Table 3 row (E))",
+    "block_text": "We also experimented with using learned positional embeddings [9] instead, and found that the two versions produced nearly identical results (see Table 3 row (E)). We chose the sinusoidal version because it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 6
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A013",
+   "subject": "We also trained it in a semi-supervised setting",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "We also trained it in a semi-supervised setting, using the larger high-confidence and BerkleyParser corpora from with ap"
+   },
+   "qualifiers": [
+    "using the larger high-confidence"
+   ],
+   "statement": "We also trained it in a semi-supervised setting, using the larger high-confidence and BerkleyParser corpora from with approximately 17M sentences [37]",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 9,
+    "anchor": "p09-b013",
+    "quote": "We also trained it in a semi-supervised setting, using the larger high-confidence and BerkleyParser corpora from with approximately 17M sentences [37]",
+    "block_text": "We trained a 4-layer transformer with dmodel = 1024 on the Wall Street Journal (WSJ) portion of the Penn Treebank [25], about 40K training sentences. We also trained it in a semi-supervised setting, using the larger high-confidence and BerkleyParser corpora from with approximately 17M sentences [37]. We used a vocabulary of 16K tokens for the WSJ only setting and a vocabulary of 32K tokens for the"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 9
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A014",
+   "subject": "Even our base model",
+   "subject_source": "clause",
+   "relation": "outperforms",
+   "relation_iri": "ex:Outperforms",
+   "object": {
+    "label": "Even our base model surpasses all previously published models and ensembles, at a fraction of the training cost of any o"
+   },
+   "qualifiers": [],
+   "statement": "Even our base model surpasses all previously published models and ensembles, at a fraction of the training cost of any of the competitive models",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 8,
+    "anchor": "p08-b016",
+    "quote": "Even our base model surpasses all previously published models and ensembles, at a fraction of the training cost of any of the competitive models",
+    "block_text": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4. The configuration of this model is listed in the bottom line of Table 3. Training took 3.5 days on 8 P100 GPUs. Even our base model surpasses "
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 8
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A015",
+   "subject": "The dominant sequence transduction models are",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include a"
+   },
+   "qualifiers": [],
+   "statement": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 1,
+    "anchor": "p01-b017",
+    "quote": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder",
+    "block_text": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Expe"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 1
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A016",
+   "subject": "We also",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "We also use the usual learned linear transformation and softmax function to convert the decoder output to predicted next"
+   },
+   "qualifiers": [],
+   "statement": "We also use the usual learned linear transformation and softmax function to convert the decoder output to predicted next-token probabilities",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 5,
+    "anchor": "p05-b023",
+    "quote": "We also use the usual learned linear transformation and softmax function to convert the decoder output to predicted next-token probabilities",
+    "block_text": "Similarly to other sequence transduction models, we use learned embeddings to convert the input tokens and output tokens to vectors of dimension dmodel. We also use the usual learned linear transformation and softmax function to convert the decoder output to predicted next-token probabilities. In our model, we share the same weight matrix between the two embedding layers and the pre-softmax linear"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 5
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A017",
+   "subject": "be trained significantly faster than architectures",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "For translation tasks, the Transformer can be trained significantly faster than architectures based on recurrent or conv"
+   },
+   "qualifiers": [
+    "For translation tasks",
+    "on recurrent or convolutional layers"
+   ],
+   "statement": "For translation tasks, the Transformer can be trained significantly faster than architectures based on recurrent or convolutional layers",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 10,
+    "anchor": "p10-b007",
+    "quote": "For translation tasks, the Transformer can be trained significantly faster than architectures based on recurrent or convolutional layers",
+    "block_text": "For translation tasks, the Transformer can be trained significantly faster than architectures based on recurrent or convolutional layers. On both WMT 2014 English-to-German and WMT 2014 English-to-French translation tasks, we achieve a new state of the art. In the former task our best model outperforms even all previously reported ensembles."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 10
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A018",
+   "subject": "Attention Is All",
+   "subject_source": "paper_subject",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "We used a vocabulary of 16K tokens for the WSJ only setting and a vocabulary of 32K tokens for the semi-supervised setti"
+   },
+   "qualifiers": [
+    "for the WSJ only setting",
+    "for the semi-supervised setting"
+   ],
+   "statement": "We used a vocabulary of 16K tokens for the WSJ only setting and a vocabulary of 32K tokens for the semi-supervised setting",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 9,
+    "anchor": "p09-b013",
+    "quote": "We used a vocabulary of 16K tokens for the WSJ only setting and a vocabulary of 32K tokens for the semi-supervised setting",
+    "block_text": "We trained a 4-layer transformer with dmodel = 1024 on the Wall Street Journal (WSJ) portion of the Penn Treebank [25], about 40K training sentences. We also trained it in a semi-supervised setting, using the larger high-confidence and BerkleyParser corpora from with approximately 17M sentences [37]. We used a vocabulary of 16K tokens for the WSJ only setting and a vocabulary of 32K tokens for the"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 9
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A019",
+   "subject": "our base models",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "For our base models using the hyperparameters described throughout the paper, each training step took about 0.4 seconds"
+   },
+   "qualifiers": [],
+   "statement": "For our base models using the hyperparameters described throughout the paper, each training step took about 0.4 seconds",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 7,
+    "anchor": "p07-b009",
+    "quote": "For our base models using the hyperparameters described throughout the paper, each training step took about 0.4 seconds",
+    "block_text": "We trained our models on one machine with 8 NVIDIA P100 GPUs. For our base models using the hyperparameters described throughout the paper, each training step took about 0.4 seconds. We trained the base models for a total of 100,000 steps or 12 hours. For our big models,(described on the bottom line of table 3), step time was 1.0 seconds. The big models were trained for 300,000 steps (3.5 days)."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 7
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A020",
+   "subject": "Attention Is All",
+   "subject_source": "paper_subject",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "Similar to the encoder, we employ residual connections around each of the sub-layers, followed by layer normalization"
+   },
+   "qualifiers": [],
+   "statement": "Similar to the encoder, we employ residual connections around each of the sub-layers, followed by layer normalization",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 3,
+    "anchor": "p03-b005",
+    "quote": "Similar to the encoder, we employ residual connections around each of the sub-layers, followed by layer normalization",
+    "block_text": "Decoder: The decoder is also composed of a stack of N = 6 identical layers. In addition to the two sub-layers in each encoder layer, the decoder inserts a third sub-layer, which performs multi-head attention over the output of the encoder stack. Similar to the encoder, we employ residual connections around each of the sub-layers, followed by layer normalization. We also modify the self-attention s"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 3
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A021",
+   "subject": "The two most commonly",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "The two most commonly used attention functions are additive attention [2], and dot-product (multiplicative) attention"
+   },
+   "qualifiers": [],
+   "statement": "The two most commonly used attention functions are additive attention [2], and dot-product (multiplicative) attention",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 4,
+    "anchor": "p04-b011",
+    "quote": "The two most commonly used attention functions are additive attention [2], and dot-product (multiplicative) attention",
+    "block_text": "The two most commonly used attention functions are additive attention [2], and dot-product (multiplicative) attention. Dot-product attention is identical to our algorithm, except for the scaling factor of 1 √dk . Additive attention computes the compatibility function using a feed-forward network with a single hidden layer. While the two are similar in theoretical complexity, dot-product attention "
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 4
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A022",
+   "subject": "Additive attention computes the compatibility function",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "Additive attention computes the compatibility function using a feed-forward network with a single hidden layer"
+   },
+   "qualifiers": [
+    "with a single hidden layer"
+   ],
+   "statement": "Additive attention computes the compatibility function using a feed-forward network with a single hidden layer",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 4,
+    "anchor": "p04-b011",
+    "quote": "Additive attention computes the compatibility function using a feed-forward network with a single hidden layer",
+    "block_text": "The two most commonly used attention functions are additive attention [2], and dot-product (multiplicative) attention. Dot-product attention is identical to our algorithm, except for the scaling factor of 1 √dk . Additive attention computes the compatibility function using a feed-forward network with a single hidden layer. While the two are similar in theoretical complexity, dot-product attention "
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 4
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A023",
+   "subject": "The code we",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "The code we used to train and evaluate our models is available at https://github.com/ tensorflow/tensor2tensor"
+   },
+   "qualifiers": [],
+   "statement": "The code we used to train and evaluate our models is available at https://github.com/ tensorflow/tensor2tensor",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 10,
+    "anchor": "p10-b009",
+    "quote": "The code we used to train and evaluate our models is available at https://github.com/ tensorflow/tensor2tensor",
+    "block_text": "The code we used to train and evaluate our models is available at https://github.com/ tensorflow/tensor2tensor."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 10
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A024",
+   "subject": "Attention Is All",
+   "subject_source": "paper_subject",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1]"
+   },
+   "qualifiers": [],
+   "statement": "We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1]",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 3,
+    "anchor": "p03-b004",
+    "quote": "We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1]",
+    "block_text": "Encoder: The encoder is composed of a stack of N = 6 identical layers. Each layer has two sub-layers. The first is a multi-head self-attention mechanism, and the second is a simple, positionwise fully connected feed-forward network. We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1]. That is, the output of each sub-layer is LayerNorm(x + Sub"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 3
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A025",
+   "subject": "Attention Is All",
+   "subject_source": "paper_subject",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "We trained on the standard WMT 2014 English-German dataset consisting of about 4.5 million sentence pairs"
+   },
+   "qualifiers": [],
+   "statement": "We trained on the standard WMT 2014 English-German dataset consisting of about 4.5 million sentence pairs",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 7,
+    "anchor": "p07-b007",
+    "quote": "We trained on the standard WMT 2014 English-German dataset consisting of about 4.5 million sentence pairs",
+    "block_text": "We trained on the standard WMT 2014 English-German dataset consisting of about 4.5 million sentence pairs. Sentences were encoded using byte-pair encoding [3], which has a shared sourcetarget vocabulary of about 37000 tokens. For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and split tokens into a 32000 word-piece vocabulary [38]. Sen"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 7
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A026",
+   "subject": "The Transformer (big) model trained for English-to-French",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0.1, instead of 0.3"
+   },
+   "qualifiers": [],
+   "statement": "The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0.1, instead of 0.3",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 8,
+    "anchor": "p08-b017",
+    "quote": "The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0.1, instead of 0.3",
+    "block_text": "On the WMT 2014 English-to-French translation task, our big model achieves a BLEU score of 41.0, outperforming all of the previously published single models, at less than 1/4 the training cost of the previous state-of-the-art model. The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0.1, instead of 0.3."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 8
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A027",
+   "subject": "Attention Is All",
+   "subject_source": "paper_subject",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "For the base models, we used a single model obtained by averaging the last 5 checkpoints"
+   },
+   "qualifiers": [
+    "For the base models"
+   ],
+   "statement": "For the base models, we used a single model obtained by averaging the last 5 checkpoints",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 8,
+    "anchor": "p08-b018",
+    "quote": "For the base models, we used a single model obtained by averaging the last 5 checkpoints",
+    "block_text": "For the base models, we used a single model obtained by averaging the last 5 checkpoints, which were written at 10-minute intervals. For the big models, we averaged the last 20 checkpoints. We used beam search with a beam size of 4 and length penalty α = 0.6 [38]. These hyperparameters were chosen after experimentation on the development set. We set the maximum output length during inference to in"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 8
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A028",
+   "subject": "attention mechanisms are",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "however, such attention mechanisms are used in conjunction with a recurrent network"
+   },
+   "qualifiers": [
+    "with a recurrent network"
+   ],
+   "statement": "however, such attention mechanisms are used in conjunction with a recurrent network",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 2,
+    "anchor": "p02-b004",
+    "quote": "however, such attention mechanisms are used in conjunction with a recurrent network",
+    "block_text": "Attention mechanisms have become an integral part of compelling sequence modeling and transduction models in various tasks, allowing modeling of dependencies without regard to their distance in the input or output sequences [2, 19]. In all but a few cases [27], however, such attention mechanisms are used in conjunction with a recurrent network."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 2
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A029",
+   "subject": "Attention Is All",
+   "subject_source": "paper_subject",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "In this work, we use sine and cosine functions of different frequencies:"
+   },
+   "qualifiers": [],
+   "statement": "In this work, we use sine and cosine functions of different frequencies:",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 6,
+    "anchor": "p06-b004",
+    "quote": "In this work, we use sine and cosine functions of different frequencies:",
+    "block_text": "In this work, we use sine and cosine functions of different frequencies:"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 6
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A030",
+   "subject": "The Transformer",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "The Transformer uses multi-head attention in three different ways:"
+   },
+   "qualifiers": [],
+   "statement": "The Transformer uses multi-head attention in three different ways:",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 5,
+    "anchor": "p05-b014",
+    "quote": "The Transformer uses multi-head attention in three different ways:",
+    "block_text": "The Transformer uses multi-head attention in three different ways:"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 5
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A031",
+   "subject": "Motivating our",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "Motivating our use of self-attention we consider three desiderata"
+   },
+   "qualifiers": [],
+   "statement": "Motivating our use of self-attention we consider three desiderata",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 6,
+    "anchor": "p06-b009",
+    "quote": "Motivating our use of self-attention we consider three desiderata",
+    "block_text": "layer in a typical sequence transduction encoder or decoder. Motivating our use of self-attention we consider three desiderata."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 6
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A032",
+   "subject": "Attention Is All",
+   "subject_source": "pronoun_resolved",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "In this work we employ h = 8 parallel attention layers, or heads"
+   },
+   "qualifiers": [],
+   "statement": "In this work we employ h = 8 parallel attention layers, or heads",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 5,
+    "anchor": "p05-b012",
+    "quote": "In this work we employ h = 8 parallel attention layers, or heads",
+    "block_text": "In this work we employ h = 8 parallel attention layers, or heads. For each of these we use dk = dv = dmodel/h = 64. Due to the reduced dimension of each head, the total computational cost is similar to that of single-head attention with full dimensionality."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 5
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A033",
+   "subject": "Attention Is All",
+   "subject_source": "paper_subject",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "We used beam search as described in the previous section"
+   },
+   "qualifiers": [],
+   "statement": "We used beam search as described in the previous section",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 9,
+    "anchor": "p09-b008",
+    "quote": "We used beam search as described in the previous section",
+    "block_text": "development set, newstest2013. We used beam search as described in the previous section, but no checkpoint averaging. We present these results in Table 3."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 9
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A034",
+   "subject": "Attention Is All",
+   "subject_source": "paper_subject",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "Using the output embedding to improve language models"
+   },
+   "qualifiers": [],
+   "statement": "Using the output embedding to improve language models",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 12,
+    "anchor": "p12-b011",
+    "quote": "Using the output embedding to improve language models",
+    "block_text": "[30] Ofir Press and Lior Wolf. Using the output embedding to improve language models. arXiv"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 12
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A035",
+   "subject": "each of these we",
+   "subject_source": "clause",
+   "relation": "uses",
+   "relation_iri": "ex:Uses",
+   "object": {
+    "label": "For each of these we use dk = dv = dmodel/h = 64"
+   },
+   "qualifiers": [],
+   "statement": "For each of these we use dk = dv = dmodel/h = 64",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 5,
+    "anchor": "p05-b012",
+    "quote": "For each of these we use dk = dv = dmodel/h = 64",
+    "block_text": "In this work we employ h = 8 parallel attention layers, or heads. For each of these we use dk = dv = dmodel/h = 64. Due to the reduced dimension of each head, the total computational cost is similar to that of single-head attention with full dimensionality."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 5
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A036",
+   "subject": "Attention Is All",
+   "subject_source": "paper_subject",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "label": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been "
+   },
+   "qualifiers": [],
+   "statement": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and transduction problems such as language modeling and machine translation [35, 2, 5]",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 2,
+    "anchor": "p02-b002",
+    "quote": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and transduction problems such as language modeling and machine translation [35, 2, 5]",
+    "block_text": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and transduction problems such as language modeling and machine translation [35, 2, 5]. Numerous efforts have since continued to push the boundaries of recurrent language models and encoder-decoder architectur"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 2
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A037",
+   "subject": "respectively",
+   "subject_source": "clause",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "label": "Instead of performing a single attention function with dmodel-dimensional keys, values and queries, we found it benefici"
+   },
+   "qualifiers": [
+    "with dmodel-dimensional keys",
+    "with different"
+   ],
+   "statement": "Instead of performing a single attention function with dmodel-dimensional keys, values and queries, we found it beneficial to linearly project the queries, keys and values h times with different, learned linear projections to dk, dk and dv dimensions, respectively",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 4,
+    "anchor": "p04-b014",
+    "quote": "Instead of performing a single attention function with dmodel-dimensional keys, values and queries, we found it beneficial to linearly project the queries, keys and values h times with different, learned linear projections to dk, dk and dv dimensions, respectively",
+    "block_text": "Instead of performing a single attention function with dmodel-dimensional keys, values and queries, we found it beneficial to linearly project the queries, keys and values h times with different, learned linear projections to dk, dk and dv dimensions, respectively. On each of these projected versions of queries, keys and values we then perform the attention function in parallel, yielding dv-dimens"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 4
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A038",
+   "subject": "from the English-to-German base translation model",
+   "subject_source": "clause",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "label": "We performed only a small number of experiments to select the dropout, both attention and residual (section 5.4), learni"
+   },
+   "qualifiers": [
+    "on the Section 22 development set"
+   ],
+   "statement": "We performed only a small number of experiments to select the dropout, both attention and residual (section 5.4), learning rates and beam size on the Section 22 development set, all other parameters remained unchanged from the English-to-German base translation model",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 9,
+    "anchor": "p09-b014",
+    "quote": "We performed only a small number of experiments to select the dropout, both attention and residual (section 5.4), learning rates and beam size on the Section 22 development set, all other parameters remained unchanged from the English-to-German base translation model",
+    "block_text": "We performed only a small number of experiments to select the dropout, both attention and residual (section 5.4), learning rates and beam size on the Section 22 development set, all other parameters remained unchanged from the English-to-German base translation model. During inference, we"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 9
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A039",
+   "subject": "outputs at positions less than i",
+   "subject_source": "clause",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "label": "This masking, combined with fact that the output embeddings are offset by one position, ensures that the predictions for"
+   },
+   "qualifiers": [
+    "with fact",
+    "on the known outputs at positions less than i"
+   ],
+   "statement": "This masking, combined with fact that the output embeddings are offset by one position, ensures that the predictions for position i can depend only on the known outputs at positions less than i",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 3,
+    "anchor": "p03-b005",
+    "quote": "This masking, combined with fact that the output embeddings are offset by one position, ensures that the predictions for position i can depend only on the known outputs at positions less than i",
+    "block_text": "Decoder: The decoder is also composed of a stack of N = 6 identical layers. In addition to the two sub-layers in each encoder layer, the decoder inserts a third sub-layer, which performs multi-head attention over the output of the encoder stack. Similar to the encoder, we employ residual connections around each of the sub-layers, followed by layer normalization. We also modify the self-attention s"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 3
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A040",
+   "subject": "multi-head attention and the parameter-free position",
+   "subject_source": "clause",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "label": "Noam proposed scaled dot-product attention, multi-head attention and the parameter-free position representation and beca"
+   },
+   "qualifiers": [],
+   "statement": "Noam proposed scaled dot-product attention, multi-head attention and the parameter-free position representation and became the other person involved in nearly every detail",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 1,
+    "anchor": "p01-b018",
+    "quote": "Noam proposed scaled dot-product attention, multi-head attention and the parameter-free position representation and became the other person involved in nearly every detail",
+    "block_text": "∗Equal contribution. Listing order is random. Jakob proposed replacing RNNs with self-attention and started the effort to evaluate this idea. Ashish, with Illia, designed and implemented the first Transformer models and has been crucially involved in every aspect of this work. Noam proposed scaled dot-product attention, multi-head attention and the parameter-free position representation and became"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 1
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A041",
+   "subject": "it has extremely small gradients 4",
+   "subject_source": "clause",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "label": "We suspect that for large values of dk, the dot products grow large in magnitude, pushing the softmax function into regi"
+   },
+   "qualifiers": [
+    "for large values of dk"
+   ],
+   "statement": "We suspect that for large values of dk, the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small gradients 4",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 4,
+    "anchor": "p04-b012",
+    "quote": "We suspect that for large values of dk, the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small gradients 4",
+    "block_text": "While for small values of dk the two mechanisms perform similarly, additive attention outperforms dot product attention without scaling for larger values of dk [3]. We suspect that for large values of dk, the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small gradients 4. To counteract this effect, we scale the dot products by 1 √dk ."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 4
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A042",
+   "subject": "pages 433–440",
+   "subject_source": "clause",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "label": "In Proceedings of the 21st International Conference on Computational Linguistics and 44th Annual Meeting of the ACL, pag"
+   },
+   "qualifiers": [
+    "on Computational Linguistics"
+   ],
+   "statement": "In Proceedings of the 21st International Conference on Computational Linguistics and 44th Annual Meeting of the ACL, pages 433–440",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 12,
+    "anchor": "p12-b010",
+    "quote": "In Proceedings of the 21st International Conference on Computational Linguistics and 44th Annual Meeting of the ACL, pages 433–440",
+    "block_text": "and interpretable tree annotation. In Proceedings of the 21st International Conference on Computational Linguistics and 44th Annual Meeting of the ACL, pages 433–440. ACL, July 2006."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 12
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A043",
+   "subject": "pages 832–841",
+   "subject_source": "clause",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "label": "In Proceedings of the 2009 Conference on Empirical Methods in Natural Language Processing, pages 832–841"
+   },
+   "qualifiers": [],
+   "statement": "In Proceedings of the 2009 Conference on Empirical Methods in Natural Language Processing, pages 832–841",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 11,
+    "anchor": "p11-b019",
+    "quote": "In Proceedings of the 2009 Conference on Empirical Methods in Natural Language Processing, pages 832–841",
+    "block_text": "across languages. In Proceedings of the 2009 Conference on Empirical Methods in Natural Language Processing, pages 832–841. ACL, August 2009."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 11
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A044",
+   "subject": "2016",
+   "subject_source": "clause",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "label": "In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, pages 770–778, 2016"
+   },
+   "qualifiers": [
+    "on Computer Vision"
+   ],
+   "statement": "In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, pages 770–778, 2016",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 11,
+    "anchor": "p11-b013",
+    "quote": "In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, pages 770–778, 2016",
+    "block_text": "age recognition. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, pages 770–778, 2016."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 11
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A045",
+   "subject": "Ruslan Salakhutdi-",
+   "subject_source": "clause",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "label": "[33] Nitish Srivastava, Geoffrey E Hinton, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdi-"
+   },
+   "qualifiers": [],
+   "statement": "[33] Nitish Srivastava, Geoffrey E Hinton, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdi-",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 12,
+    "anchor": "p12-b017",
+    "quote": "[33] Nitish Srivastava, Geoffrey E Hinton, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdi-",
+    "block_text": "[33] Nitish Srivastava, Geoffrey E Hinton, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdi-"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 12
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A046",
+   "subject": "gap between human and machine translation",
+   "subject_source": "clause",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "label": "Google’s neural machine translation system: Bridging the gap between human and machine translation"
+   },
+   "qualifiers": [],
+   "statement": "Google’s neural machine translation system: Bridging the gap between human and machine translation",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 12,
+    "anchor": "p12-b027",
+    "quote": "Google’s neural machine translation system: Bridging the gap between human and machine translation",
+    "block_text": "Macherey, Maxim Krikun, Yuan Cao, Qin Gao, Klaus Macherey, et al. Google’s neural machine translation system: Bridging the gap between human and machine translation. arXiv preprint arXiv:1609.08144, 2016."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 12
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A047",
+   "subject": "Ko-",
+   "subject_source": "clause",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "label": "[18] Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, Aaron van den Oord, Alex Graves, and Ko-"
+   },
+   "qualifiers": [],
+   "statement": "[18] Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, Aaron van den Oord, Alex Graves, and Ko-",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 11,
+    "anchor": "p11-b026",
+    "quote": "[18] Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, Aaron van den Oord, Alex Graves, and Ko-",
+    "block_text": "[18] Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, Aaron van den Oord, Alex Graves, and Ko-"
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 11
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  },
+  {
+   "id": "A048",
+   "subject": "Learning phrase",
+   "subject_source": "clause",
+   "relation": "reports",
+   "relation_iri": "ex:Reports",
+   "object": {
+    "label": "Learning phrase representations using rnn encoder-decoder for statistical machine translation"
+   },
+   "qualifiers": [
+    "for statistical machine translation"
+   ],
+   "statement": "Learning phrase representations using rnn encoder-decoder for statistical machine translation",
+   "evidence": {
+    "type": "direct_quote",
+    "page": 11,
+    "anchor": "p11-b002",
+    "quote": "Learning phrase representations using rnn encoder-decoder for statistical machine translation",
+    "block_text": "and Yoshua Bengio. Learning phrase representations using rnn encoder-decoder for statistical machine translation. CoRR, abs/1406.1078, 2014."
+   },
+   "source": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+    "year": 2023,
+    "doi": null,
+    "pdf": "D:\\ppt-work\\testdata\\attention.pdf",
+    "pages": 15,
+    "source_id": "pdf:attention",
+    "section_page": 11
+   },
+   "confidence": {
+    "basis": "verbatim sentence",
+    "level": "medium"
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "text": "Lukasz and Aidan spent countless long days designing various parts of and implementing tensor2tensor, replacing our earlier codebase, greatly improving results ",
+   "anchor": "p01-b018",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "Recent work has achieved significant improvements in computational efficiency through factorization tricks [21] and conditional computation [32]",
+   "anchor": "p02-b003",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "while also improving model performance in case of the latter",
+   "anchor": "p02-b003",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "The Transformer allows for significantly more parallelization and can reach a new state of the art in translation quality after being trained for as little as t",
+   "anchor": "p02-b005",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "The goal of reducing sequential computation also forms the foundation of the Extended Neural GPU [16], ByteNet [18] and ConvS2S [9], all of which use convolutio",
+   "anchor": "p02-b007",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "In the Transformer this is reduced to a constant number of operations, albeit at the cost of reduced effective resolution",
+   "anchor": "p02-b007",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "due to averaging attention-weighted positions, an effect we counteract with Multi-Head Attention as described in section 3.2",
+   "anchor": "p02-b007",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "We compute the dot products of the query with all keys, divide each by √dk, and apply a softmax function to obtain the weights on the values",
+   "anchor": "p04-b006",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "While the two are similar in theoretical complexity, dot-product attention is much faster and more space-efficient in practice, since it can be implemented usin",
+   "anchor": "p04-b011",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "While for small values of dk the two mechanisms perform similarly, additive attention outperforms dot product attention without scaling for larger values of dk ",
+   "anchor": "p04-b012",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "These are concatenated and once again projected, resulting in the final values, as depicted in Figure 2",
+   "anchor": "p05-b001",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "Where the projections are parameter matrices W Q",
+   "anchor": "p05-b005",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "Due to the reduced dimension of each head, the total computational cost is similar to that of single-head attention with full dimensionality",
+   "anchor": "p05-b012",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "While the linear transformations are the same across different positions, they use different parameters from layer to layer",
+   "anchor": "p05-b021",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "Similarly to other sequence transduction models, we use learned embeddings to convert the input tokens and output tokens to vectors of dimension dmodel",
+   "anchor": "p05-b023",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "where pos is the position and i is the dimension",
+   "anchor": "p06-b005",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "because we hypothesized it would allow the model to easily learn to attend by relative positions, since for any fixed offset k, PEpos+k can be represented as a ",
+   "anchor": "p06-b005",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "because it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training",
+   "anchor": "p06-b006",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "As noted in Table 1, a self-attention layer connects all positions with a constant number of sequentially executed operations",
+   "anchor": "p06-b012",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "whereas a recurrent layer requires O(n) sequential operations",
+   "anchor": "p06-b012",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "To improve computational performance for tasks involving very long sequences, self-attention could be restricted to considering only a neighborhood of size r in",
+   "anchor": "p07-b001",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "This would increase the maximum path length to O(n/r)",
+   "anchor": "p07-b001",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "Doing so requires a stack of O(n/k) convolutional layers in the case of contiguous kernels, or O(logk(n)) in the case of dilated convolutions [18], increasing t",
+   "anchor": "p07-b002",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "however, decrease the complexity considerably, to O(k · n · d + n · d2)",
+   "anchor": "p07-b002",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "As side benefit, self-attention could yield more interpretable models",
+   "anchor": "p07-b003",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "This corresponds to increasing the learning rate linearly for the first warmup_steps training steps, and decreasing it thereafter proportionally to the inverse ",
+   "anchor": "p07-b014",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "but improves accuracy and BLEU score",
+   "anchor": "p08-b013",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "On the WMT 2014 English-to-French translation task, our big model achieves a BLEU score of 41.0, outperforming all of the previously published single models, at",
+   "anchor": "p08-b017",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "These hyperparameters were chosen after experimentation on the development set",
+   "anchor": "p08-b018",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "While single-head attention is 0.9 BLEU worse than the best setting, quality also drops off with too many heads",
+   "anchor": "p09-b009",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "In Table 3 rows (B), we observe that reducing the attention key size dk hurts model quality",
+   "anchor": "p09-b010",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "Furthermore, RNN sequence-to-sequence models have not been able to attain state-of-the-art results in small-data regimes [37]",
+   "anchor": "p09-b012",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "increased the maximum output length to input length + 300",
+   "anchor": "p10-b002",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "In contrast to RNN sequence-to-sequence models [37], the Transformer outperforms the Berkeley- Parser [29] even when training only on the WSJ training set of 40",
+   "anchor": "p10-b004",
+   "reason": "subordinate_fragment"
+  },
+  {
+   "text": "On both WMT 2014 English-to-German and WMT 2014 English-to-French translation tasks, we achieve a new state of the art",
+   "anchor": "p10-b007",
+   "reason": "relation_needs_numeric_object"
+  },
+  {
+   "text": "shift-reduce constituent parsing",
+   "anchor": "p12-b031",
+   "reason": "relation_needs_numeric_object"
+  }
+ ],
+ "status": "ok"
+}
