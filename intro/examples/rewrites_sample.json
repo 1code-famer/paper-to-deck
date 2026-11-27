@@ -1,0 +1,21 @@
+{
+ "_comment": "改写样例：必须声明 source_anchor，指向被改写的原句所在块；纯过渡句要么带引用，要么标 author_judgement。",
+ "rewrites": [
+  {
+   "slot": "gap",
+   "anchor": "p02-b003",
+   "text": "现有序列模型依赖循环结构，难以并行化，这一点在长序列上尤其明显。",
+   "source_anchor": "p02-b003",
+   "citations": [
+    "[21]",
+    "[32]"
+   ]
+  },
+  {
+   "slot": "background",
+   "anchor": "p01-b017",
+   "text": "序列建模的主流做法长期受限于顺序计算。",
+   "author_judgement": true
+  }
+ ]
+}

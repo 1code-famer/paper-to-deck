@@ -1,0 +1,159 @@
+{
+ "draft": "draft.md",
+ "paper": {
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+  "authors": "Language Understanding · Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+  "pages": 16,
+  "pdf": "D:\\ppt-work\\candidates\\bert.pdf"
+ },
+ "claims": [
+  {
+   "slot": "background",
+   "provenance": "extractive",
+   "text": "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers.",
+   "anchor": "p01-b005",
+   "page": 1,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "background",
+   "provenance": "extractive",
+   "text": "Unlike recent language representation models (Peters et al., 2018a; Radford et al., 2018), BERT is designed to pretrain deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers.",
+   "anchor": "p01-b005",
+   "page": 1,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "background",
+   "provenance": "extractive",
+   "text": "BERT is conceptually simple and empirically powerful.",
+   "anchor": "p01-b007",
+   "page": 1,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "background",
+   "provenance": "extractive",
+   "text": "It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement).",
+   "anchor": "p01-b007",
+   "page": 1,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "related",
+   "provenance": "extractive",
+   "text": "There is a long history of pre-training general language representations, and we brieﬂy review the most widely-used approaches in this section.",
+   "anchor": "p02-b006",
+   "page": 2,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "related",
+   "provenance": "extractive",
+   "text": "Learning widely applicable representations of words has been an active area of research for decades, including non-neural (Brown et al., 1992; Ando and Zhang, 2005; Blitzer et al., 2006) and neural (Mikolov et al., 2013; Pennington et al., 2014) methods.",
+   "anchor": "p02-b008",
+   "page": 2,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "related",
+   "provenance": "extractive",
+   "text": "Pre-trained word embeddings are an integral part of modern NLP systems, offering signiﬁcant improvements over embeddings learned from scratch (Turian et al., 2010).",
+   "anchor": "p02-b008",
+   "page": 2,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "related",
+   "provenance": "extractive",
+   "text": "These approaches have been generalized to coarser granularities, such as sentence embeddings (Kiros et al., 2015; Logeswaran and Lee, 2018) or paragraph embeddings (Le and Mikolov, 2014).",
+   "anchor": "p02-b009",
+   "page": 2,
+   "citations": [
+    "The winograd schema "
+   ],
+   "author_judgement": false
+  },
+  {
+   "slot": "related",
+   "provenance": "extractive",
+   "text": "To train sentence representations, prior work has used objectives to rank candidate next sentences (Jernite et al., 2017; Logeswaran and Lee, 2018), left-to-right generation of next sentence words given a representation of the previous sentence (Kiros et al., 2015), or denoising autoencoder derived objectives (Hill et al., 2016).",
+   "anchor": "p02-b009",
+   "page": 2,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "related",
+   "provenance": "extractive",
+   "text": "ELMo and its predecessor (Peters et al., 2017, 2018a) generalize traditional word embedding research along a different dimension.",
+   "anchor": "p02-b010",
+   "page": 2,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "gap",
+   "provenance": "extractive",
+   "text": "The major limitation is that standard language models are unidirectional, and this limits the choice of architectures that can be used during pre-training.",
+   "anchor": "p01-b011",
+   "page": 1,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "contributions",
+   "provenance": "extractive",
+   "text": "We argue that current techniques restrict the power of the pre-trained representations, especially for the ﬁne-tuning approaches.",
+   "anchor": "p01-b011",
+   "page": 1,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "contributions",
+   "provenance": "extractive",
+   "text": "In this paper, we improve the ﬁne-tuning based approaches by proposing BERT: Bidirectional Encoder Representations from Transformers.",
+   "anchor": "p01-b012",
+   "page": 1,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "contributions",
+   "provenance": "extractive",
+   "text": "• We demonstrate the importance of bidirectional pre-training for language representations.",
+   "anchor": "p02-b002",
+   "page": 2,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "contributions",
+   "provenance": "extractive",
+   "text": "• We show that pre-trained representations reduce the need for many heavily-engineered taskspeciﬁc architectures.",
+   "anchor": "p02-b003",
+   "page": 2,
+   "citations": [],
+   "author_judgement": false
+  }
+ ],
+ "counts": {
+  "claims": 15,
+  "rewrites_applied": 0,
+  "connectives": 0,
+  "by_slot": {
+   "background": 4,
+   "related": 6,
+   "gap": 1,
+   "contributions": 4
+  }
+ }
+}

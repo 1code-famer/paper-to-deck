@@ -1,0 +1,21 @@
+{
+ "draft": "draft.md",
+ "paper": {
+  "title": "复数项级数收敛 实部级数 虚部收数都收敛",
+  "authors": "解析 函数 幂级数sum_ n0 infty an cdot 7n 收敛圆 收敛半径 · 洛朗展开",
+  "pages": 5,
+  "pdf": "C:\\Users\\ASUS\\Documents\\WXWork\\1688855264563354\\Cache\\File\\2026-10\\26-27复变函数与积分变换作业第4章2班.pdf"
+ },
+ "claims": [],
+ "counts": {
+  "claims": 0,
+  "rewrites_applied": 0,
+  "connectives": 0,
+  "by_slot": {
+   "background": 0,
+   "related": 0,
+   "gap": 0,
+   "contributions": 0
+  }
+ }
+}

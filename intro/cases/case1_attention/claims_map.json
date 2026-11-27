@@ -1,0 +1,174 @@
+{
+ "draft": "draft.md",
+ "paper": {
+  "title": "Attention Is All You Need",
+  "authors": "Ashish Vaswani∗ · Noam Shazeer∗",
+  "pages": 15,
+  "pdf": "D:\\ppt-work\\testdata\\attention.pdf"
+ },
+ "claims": [
+  {
+   "slot": "background",
+   "provenance": "rewrite",
+   "text": "序列建模的主流做法长期受限于顺序计算。",
+   "anchor": "p01-b017",
+   "page": 1,
+   "citations": [],
+   "author_judgement": true
+  },
+  {
+   "slot": "background",
+   "provenance": "rewrite",
+   "text": "序列建模的主流做法长期受限于顺序计算。",
+   "anchor": "p01-b017",
+   "page": 1,
+   "citations": [],
+   "author_judgement": true
+  },
+  {
+   "slot": "background",
+   "provenance": "extractive",
+   "text": "Jakob proposed replacing RNNs with self-attention and started the effort to evaluate this idea.",
+   "anchor": "p01-b018",
+   "page": 1,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "background",
+   "provenance": "extractive",
+   "text": "Ashish, with Illia, designed and implemented the first Transformer models and has been crucially involved in every aspect of this work.",
+   "anchor": "p01-b018",
+   "page": 1,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "background",
+   "provenance": "extractive",
+   "text": "†Work performed while at Google Brain.",
+   "anchor": "p01-b019",
+   "page": 1,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "background",
+   "provenance": "extractive",
+   "text": "‡Work performed while at Google Research.",
+   "anchor": "p01-b019",
+   "page": 1,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "related",
+   "provenance": "extractive",
+   "text": "Recurrent models typically factor computation along the symbol positions of the input and output sequences.",
+   "anchor": "p02-b003",
+   "page": 2,
+   "citations": [
+    "[21]",
+    "[32]"
+   ],
+   "author_judgement": false
+  },
+  {
+   "slot": "related",
+   "provenance": "extractive",
+   "text": "Aligning the positions to steps in computation time, they generate a sequence of hidden states ht, as a function of the previous hidden state ht−1 and the input for position t.",
+   "anchor": "p02-b003",
+   "page": 2,
+   "citations": [
+    "[21]",
+    "[32]"
+   ],
+   "author_judgement": false
+  },
+  {
+   "slot": "related",
+   "provenance": "extractive",
+   "text": "Attention mechanisms have become an integral part of compelling sequence modeling and transduction models in various tasks, allowing modeling of dependencies without regard to their distance in the input or output sequences [2, 19].",
+   "anchor": "p02-b004",
+   "page": 2,
+   "citations": [
+    "[27]"
+   ],
+   "author_judgement": false
+  },
+  {
+   "slot": "related",
+   "provenance": "extractive",
+   "text": "In all but a few cases [27], however, such attention mechanisms are used in conjunction with a recurrent network.",
+   "anchor": "p02-b004",
+   "page": 2,
+   "citations": [
+    "[27]"
+   ],
+   "author_judgement": false
+  },
+  {
+   "slot": "gap",
+   "provenance": "rewrite",
+   "text": "现有序列模型依赖循环结构，难以并行化，这一点在长序列上尤其明显。",
+   "anchor": "p02-b003",
+   "page": 2,
+   "citations": [
+    "[21]",
+    "[32]"
+   ],
+   "author_judgement": false
+  },
+  {
+   "slot": "gap",
+   "provenance": "extractive",
+   "text": "In all but a few cases [27], however, such attention mechanisms are used in conjunction with a recurrent network.",
+   "anchor": "p02-b004",
+   "page": 2,
+   "citations": [
+    "[27]"
+   ],
+   "author_judgement": false
+  },
+  {
+   "slot": "gap",
+   "provenance": "extractive",
+   "text": "To the best of our knowledge, however, the Transformer is the first transduction model relying entirely on self-attention to compute representations of its input and output without using sequencealigned RNNs or convolution.",
+   "anchor": "p02-b010",
+   "page": 2,
+   "citations": [
+    "[9]"
+   ],
+   "author_judgement": false
+  },
+  {
+   "slot": "contributions",
+   "provenance": "extractive",
+   "text": "In this work we propose the Transformer, a model architecture eschewing recurrence and instead relying entirely on an attention mechanism to draw global dependencies between input and output.",
+   "anchor": "p02-b005",
+   "page": 2,
+   "citations": [],
+   "author_judgement": false
+  },
+  {
+   "slot": "contributions",
+   "provenance": "extractive",
+   "text": "In this work, we presented the Transformer, the first sequence transduction model based entirely on attention, replacing the recurrent layers most commonly used in encoder-decoder architectures with multi-headed self-attention.",
+   "anchor": "p10-b006",
+   "page": 10,
+   "citations": [],
+   "author_judgement": false
+  }
+ ],
+ "counts": {
+  "claims": 15,
+  "rewrites_applied": 3,
+  "connectives": 0,
+  "by_slot": {
+   "background": 6,
+   "related": 4,
+   "gap": 3,
+   "contributions": 2
+  }
+ }
+}

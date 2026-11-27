@@ -1,0 +1,60 @@
+{
+ "draft": "draft.md",
+ "checks": {
+  "S1_structure": {
+   "pass": true,
+   "detail": []
+  },
+  "S2_provenance": {
+   "pass": true,
+   "detail": []
+  },
+  "S3_citations": {
+   "pass": true,
+   "detail": []
+  },
+  "S4_numbers": {
+   "pass": true,
+   "detail": []
+  },
+  "S5_gap_logic": {
+   "pass": true,
+   "detail": []
+  },
+  "S6_contributions": {
+   "pass": true,
+   "detail": []
+  },
+  "S7_not_boilerplate": {
+   "pass": true,
+   "detail": []
+  },
+  "S8_counts": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "issues": [],
+ "passed": true,
+ "summary": {
+  "S1_structure": "pass",
+  "S2_provenance": "pass",
+  "S3_citations": "pass",
+  "S4_numbers": "pass",
+  "S5_gap_logic": "pass",
+  "S6_contributions": "pass",
+  "S7_not_boilerplate": "pass",
+  "S8_counts": "pass"
+ },
+ "counts": {
+  "claims": 15,
+  "by_slot": {
+   "background": 6,
+   "related": 4,
+   "gap": 3,
+   "contributions": 2
+  },
+  "distinct_works_cited": 4,
+  "reference_entries": 35
+ }
+}
