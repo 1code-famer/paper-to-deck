@@ -1,0 +1,53 @@
+{
+ "status": "no_citations",
+ "checks": {
+  "C1_resolve": {
+   "pass": true,
+   "detail": []
+  },
+  "C2_identifiers": {
+   "pass": true,
+   "detail": []
+  },
+  "C3_duplicates": {
+   "pass": true,
+   "detail": []
+  },
+  "C4_uncited": {
+   "pass": true,
+   "detail": []
+  },
+  "C5_numbering": {
+   "pass": true,
+   "detail": []
+  },
+  "C6_styles": {
+   "pass": true,
+   "detail": []
+  },
+  "C7_anchors": {
+   "pass": true,
+   "detail": []
+  },
+  "C8_counts": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "issues": [],
+ "passed": true,
+ "summary": {
+  "C1_resolve": "pass",
+  "C2_identifiers": "pass",
+  "C3_duplicates": "pass",
+  "C4_uncited": "pass",
+  "C5_numbering": "pass",
+  "C6_styles": "pass",
+  "C7_anchors": "pass",
+  "C8_counts": "pass"
+ },
+ "counts": {
+  "entries": 0,
+  "citations": 0
+ }
+}

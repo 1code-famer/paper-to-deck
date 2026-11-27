@@ -1,0 +1,2144 @@
+{
+ "paper": "Attention Is All You Need",
+ "source": "D:\\ppt-work\\testdata\\attention.pdf",
+ "style": "numeric",
+ "entries": [
+  {
+   "label": "[1]",
+   "number": 1,
+   "raw": "Jimmy Lei Ba, Jamie Ryan Kiros, and Geoffrey E Hinton. Layer normalization. arXiv preprint arXiv:1607.06450, 2016.",
+   "doi": null,
+   "year": 2016,
+   "pages": null,
+   "title": "",
+   "authors": "Jimmy Lei Ba, Jamie Ryan Kiros, and Geoffrey E Hinton. Layer normalization. arXiv preprint arXiv:1607.06450",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[2]",
+   "number": 2,
+   "raw": "Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Bengio. Neural machine translation by jointly learning to align and translate. CoRR, abs/1409.0473, 2014.",
+   "doi": null,
+   "year": 2014,
+   "pages": null,
+   "title": "",
+   "authors": "Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Bengio. Neural machine translation by jointly learning to align and translate. CoRR, abs/1409.0473",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[3]",
+   "number": 3,
+   "raw": "Denny Britz, Anna Goldie, Minh-Thang Luong, and Quoc V. Le. Massive exploration of neural machine translation architectures. CoRR, abs/1703.03906, 2017.",
+   "doi": null,
+   "year": 2017,
+   "pages": null,
+   "title": "",
+   "authors": "Denny Britz, Anna Goldie, Minh-Thang Luong, and Quoc V. Le. Massive exploration of neural machine translation architectures. CoRR, abs/1703.03906",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[4]",
+   "number": 4,
+   "raw": "Jianpeng Cheng, Li Dong, and Mirella Lapata. Long short-term memory-networks for machine reading. arXiv preprint arXiv:1601.06733, 2016. Parser Training WSJ 23 F1 Vinyals & Kaiser el al. (2014)",
+   "doi": null,
+   "year": 2016,
+   "pages": null,
+   "title": "Parser Training WSJ 23 F1 Vinyals & Kaiser el al",
+   "authors": "Jianpeng Cheng, Li Dong, and Mirella Lapata. Long short-term memory-networks for machine reading. arXiv preprint arXiv:1601.06733",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[37]",
+   "number": 37,
+   "raw": "WSJ only, discriminative 88.3 Petrov et al. (2006) semi-supervised 92.1 Transformer (4 layers) semi-supervised 92.7 Luong et al. (2015) Vinyals & Kaiser, Koo, Petrov, Sutskever, and Hinton. Grammar as a foreign language. In Advances in Neural Information Processing Systems, 2015.",
+   "doi": null,
+   "year": 2006,
+   "pages": null,
+   "title": "semi-supervised 92.1 Transformer (4 layers) semi-supervised 92.7 Luong et al.",
+   "authors": "WSJ only, discriminative 88.3 Petrov et al",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[29]",
+   "number": 29,
+   "raw": "WSJ only, discriminative 90.4 Zhu et al. (2013) Slav Petrov, Leon Barrett, Romain Thibaux, and Dan Klein. Learning accurate, compact, and interpretable tree annotation. In Proceedings of the 21st International Conference on Computational Linguistics and 44th Annual Meeting of the ACL, pages 433–440. ACL, July 2006.",
+   "doi": null,
+   "year": 2013,
+   "pages": "433-440",
+   "title": "Slav Petrov, Leon Barrett, Romain Thibaux, and Dan Klein.",
+   "authors": "WSJ only, discriminative 90.4 Zhu et al",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "doi"
+   ]
+  },
+  {
+   "label": "[40]",
+   "number": 40,
+   "raw": "WSJ only, discriminative 90.4 Dyer et al. (2016) semi-supervised 91.3 Huang & Harper (2009) Muhua Zhu, Yue Zhang, Wenliang Chen, Min Zhang, and Jingbo Zhu. Fast and accurate shift-reduce constituent parsing. In Proceedings of the 51st Annual Meeting of the ACL (Volume 1: Long Papers), pages 434–443. ACL, August 2013. networks. In Advances in Neural Information Processing Systems, pages 3104–3112, ",
+   "doi": null,
+   "year": 2016,
+   "pages": "434-443",
+   "title": "semi-supervised 91.3 Huang & Harper (2009) Muhua Zhu, Yue Zhang, Wenliang Chen, Min Zhang, and Jingbo Zhu.",
+   "authors": "WSJ only, discriminative 90.4 Dyer et al",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "doi"
+   ]
+  },
+  {
+   "label": "[8]",
+   "number": 8,
+   "raw": "WSJ only, discriminative 91.7 Transformer (4 layers) WSJ only, discriminative 91.3 Zhu et al. (2013) generative 93.3 10 Chris Dyer, Adhiguna Kuncoro, Miguel Ballesteros, and Noah A. Smith. Recurrent neural network grammars. In Proc. of NAACL, 2016. semi-supervised 91.3 McClosky et al. (2006) Zhongqiang Huang and Mary Harper. Self-training PCFG grammars with latent annotations across languages. In Proceedings of the 2009 Conference on Empirical Methods in Natural Language Processing, pages 832–841. ACL, August 2009. semi-supervised 92.1 Vinyals & Kaiser el al. (2014) David McClosky, Eugene Char",
+   "doi": null,
+   "year": 2013,
+   "pages": "832-841",
+   "title": "generative 93.3 10 Chris Dyer, Adhiguna Kuncoro, Miguel Ballesteros, and Noah A.",
+   "authors": "WSJ only, discriminative 91.7 Transformer (4 layers) WSJ only, discriminative 91.3 Zhu et al",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "doi"
+   ]
+  },
+  {
+   "label": "[5]",
+   "number": 5,
+   "raw": "Kyunghyun Cho, Bart van Merrienboer, Caglar Gulcehre, Fethi Bougares, Holger Schwenk, and Yoshua Bengio. Learning phrase representations using rnn encoder-decoder for statistical machine translation. CoRR, abs/1406.1078, 2014. Francois Chollet. Xception: Deep learning with depthwise separable convolutions. arXiv preprint arXiv:1610.02357, 2016.",
+   "doi": null,
+   "year": 2014,
+   "pages": null,
+   "title": "",
+   "authors": "Kyunghyun Cho, Bart van Merrienboer, Caglar Gulcehre, Fethi Bougares, Holger Schwenk, and Yoshua Bengio. Learning phrase representations using rnn encoder-decoder for statistical machine translation. ",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[7]",
+   "number": 7,
+   "raw": "Junyoung Chung, Çaglar Gülçehre, Kyunghyun Cho, and Yoshua Bengio. Empirical evaluation of gated recurrent neural networks on sequence modeling. CoRR, abs/1412.3555, 2014.",
+   "doi": null,
+   "year": 2014,
+   "pages": null,
+   "title": "",
+   "authors": "Junyoung Chung, Çaglar Gülçehre, Kyunghyun Cho, and Yoshua Bengio. Empirical evaluation of gated recurrent neural networks on sequence modeling. CoRR, abs/1412.3555",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[9]",
+   "number": 9,
+   "raw": "Jonas Gehring, Michael Auli, David Grangier, Denis Yarats, and Yann N. Dauphin. Convolu- tional sequence to sequence learning. arXiv preprint arXiv:1705.03122v2, 2017. Alex Graves. Generating sequences with recurrent neural networks. arXiv preprint arXiv:1308.0850, 2013.",
+   "doi": null,
+   "year": 2017,
+   "pages": null,
+   "title": "",
+   "authors": "Jonas Gehring, Michael Auli, David Grangier, Denis Yarats, and Yann N. Dauphin. Convolu- tional sequence to sequence learning. arXiv preprint arXiv:1705.03122v2",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[11]",
+   "number": 11,
+   "raw": "Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun. Deep residual learning for im- age recognition. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, pages 770–778, 2016.",
+   "doi": null,
+   "year": 2016,
+   "pages": "770-778",
+   "title": "",
+   "authors": "Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun. Deep residual learning for im- age recognition. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, pages 770–778",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi"
+   ]
+  },
+  {
+   "label": "[12]",
+   "number": 12,
+   "raw": "Sepp Hochreiter, Yoshua Bengio, Paolo Frasconi, and Jürgen Schmidhuber. Gradient flow in recurrent nets: the difficulty of learning long-term dependencies, 2001.",
+   "doi": null,
+   "year": 2001,
+   "pages": null,
+   "title": "",
+   "authors": "Sepp Hochreiter, Yoshua Bengio, Paolo Frasconi, and Jürgen Schmidhuber. Gradient flow in recurrent nets: the difficulty of learning long-term dependencies",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[13]",
+   "number": 13,
+   "raw": "Sepp Hochreiter and Jürgen Schmidhuber. Long short-term memory. Neural computation, 9(8):1735–1780, 1997.",
+   "doi": null,
+   "year": 1997,
+   "pages": "1735-1780",
+   "title": "",
+   "authors": "Sepp Hochreiter and Jürgen Schmidhuber. Long short-term memory. Neural computation, 9(8):1735–1780",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi"
+   ]
+  },
+  {
+   "label": "[15]",
+   "number": 15,
+   "raw": "Rafal Jozefowicz, Oriol Vinyals, Mike Schuster, Noam Shazeer, and Yonghui Wu. Exploring the limits of language modeling. arXiv preprint arXiv:1602.02410, 2016.",
+   "doi": null,
+   "year": 2016,
+   "pages": null,
+   "title": "",
+   "authors": "Rafal Jozefowicz, Oriol Vinyals, Mike Schuster, Noam Shazeer, and Yonghui Wu. Exploring the limits of language modeling. arXiv preprint arXiv:1602.02410",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[16]",
+   "number": 16,
+   "raw": "Łukasz Kaiser and Samy Bengio. Can active memory replace attention? In Advances in Neural Information Processing Systems, (NIPS), 2016.",
+   "doi": null,
+   "year": 2016,
+   "pages": null,
+   "title": "",
+   "authors": "Łukasz Kaiser and Samy Bengio. Can active memory replace attention? In Advances in Neural Information Processing Systems, (NIPS)",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[17]",
+   "number": 17,
+   "raw": "Łukasz Kaiser and Ilya Sutskever. Neural GPUs learn algorithms. In International Conference on Learning Representations (ICLR), 2016.",
+   "doi": null,
+   "year": 2016,
+   "pages": null,
+   "title": "",
+   "authors": "Łukasz Kaiser and Ilya Sutskever. Neural GPUs learn algorithms. In International Conference on Learning Representations (ICLR)",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[18]",
+   "number": 18,
+   "raw": "Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, Aaron van den Oord, Alex Graves, and Ko- ray Kavukcuoglu. Neural machine translation in linear time. arXiv preprint arXiv:1610.10099v2, 2017.",
+   "doi": null,
+   "year": 2017,
+   "pages": null,
+   "title": "",
+   "authors": "Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, Aaron van den Oord, Alex Graves, and Ko- ray Kavukcuoglu. Neural machine translation in linear time. arXiv preprint arXiv:1610.10099v2",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[19]",
+   "number": 19,
+   "raw": "Yoon Kim, Carl Denton, Luong Hoang, and Alexander M. Rush. Structured attention networks. In International Conference on Learning Representations, 2017.",
+   "doi": null,
+   "year": 2017,
+   "pages": null,
+   "title": "",
+   "authors": "Yoon Kim, Carl Denton, Luong Hoang, and Alexander M. Rush. Structured attention networks. In International Conference on Learning Representations",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[20]",
+   "number": 20,
+   "raw": "Diederik Kingma and Jimmy Ba. Adam: A method for stochastic optimization. In ICLR, 2015.",
+   "doi": null,
+   "year": 2015,
+   "pages": null,
+   "title": "",
+   "authors": "Diederik Kingma and Jimmy Ba. Adam: A method for stochastic optimization. In ICLR",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[21]",
+   "number": 21,
+   "raw": "Oleksii Kuchaiev and Boris Ginsburg. Factorization tricks for LSTM networks. arXiv preprint arXiv:1703.10722, 2017.",
+   "doi": null,
+   "year": 2017,
+   "pages": null,
+   "title": "",
+   "authors": "Oleksii Kuchaiev and Boris Ginsburg. Factorization tricks for LSTM networks. arXiv preprint arXiv:1703.10722",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[22]",
+   "number": 22,
+   "raw": "Zhouhan Lin, Minwei Feng, Cicero Nogueira dos Santos, Mo Yu, Bing Xiang, Bowen Zhou, and Yoshua Bengio. A structured self-attentive sentence embedding. arXiv preprint arXiv:1703.03130, 2017.",
+   "doi": null,
+   "year": 2017,
+   "pages": null,
+   "title": "",
+   "authors": "Zhouhan Lin, Minwei Feng, Cicero Nogueira dos Santos, Mo Yu, Bing Xiang, Bowen Zhou, and Yoshua Bengio. A structured self-attentive sentence embedding. arXiv preprint arXiv:1703.03130",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[24]",
+   "number": 24,
+   "raw": "Minh-Thang Luong, Hieu Pham, and Christopher D Manning. Effective approaches to attention- based neural machine translation. arXiv preprint arXiv:1508.04025, 2015. 11",
+   "doi": null,
+   "year": 2015,
+   "pages": null,
+   "title": "11",
+   "authors": "Minh-Thang Luong, Hieu Pham, and Christopher D Manning. Effective approaches to attention- based neural machine translation. arXiv preprint arXiv:1508.04025",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[25]",
+   "number": 25,
+   "raw": "Mitchell P Marcus, Mary Ann Marcinkiewicz, and Beatrice Santorini. Building a large annotated corpus of english: The penn treebank. Computational linguistics, 19(2):313–330, 1993.",
+   "doi": null,
+   "year": 1993,
+   "pages": "313-330",
+   "title": "",
+   "authors": "Mitchell P Marcus, Mary Ann Marcinkiewicz, and Beatrice Santorini. Building a large annotated corpus of english: The penn treebank. Computational linguistics, 19(2):313–330",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi"
+   ]
+  },
+  {
+   "label": "[27]",
+   "number": 27,
+   "raw": "Ankur Parikh, Oscar Täckström, Dipanjan Das, and Jakob Uszkoreit. A decomposable attention model. In Empirical Methods in Natural Language Processing, 2016.",
+   "doi": null,
+   "year": 2016,
+   "pages": null,
+   "title": "",
+   "authors": "Ankur Parikh, Oscar Täckström, Dipanjan Das, and Jakob Uszkoreit. A decomposable attention model. In Empirical Methods in Natural Language Processing",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[28]",
+   "number": 28,
+   "raw": "Romain Paulus, Caiming Xiong, and Richard Socher. A deep reinforced model for abstractive summarization. arXiv preprint arXiv:1705.04304, 2017.",
+   "doi": null,
+   "year": 2017,
+   "pages": null,
+   "title": "",
+   "authors": "Romain Paulus, Caiming Xiong, and Richard Socher. A deep reinforced model for abstractive summarization. arXiv preprint arXiv:1705.04304",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[30]",
+   "number": 30,
+   "raw": "Ofir Press and Lior Wolf. Using the output embedding to improve language models. arXiv preprint arXiv:1608.05859, 2016.",
+   "doi": null,
+   "year": 2016,
+   "pages": null,
+   "title": "",
+   "authors": "Ofir Press and Lior Wolf. Using the output embedding to improve language models. arXiv preprint arXiv:1608.05859",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[31]",
+   "number": 31,
+   "raw": "Rico Sennrich, Barry Haddow, and Alexandra Birch. Neural machine translation of rare words with subword units. arXiv preprint arXiv:1508.07909, 2015.",
+   "doi": null,
+   "year": 2015,
+   "pages": null,
+   "title": "",
+   "authors": "Rico Sennrich, Barry Haddow, and Alexandra Birch. Neural machine translation of rare words with subword units. arXiv preprint arXiv:1508.07909",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[32]",
+   "number": 32,
+   "raw": "Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, and Jeff Dean. Outrageously large neural networks: The sparsely-gated mixture-of-experts layer. arXiv preprint arXiv:1701.06538, 2017.",
+   "doi": null,
+   "year": 2017,
+   "pages": null,
+   "title": "",
+   "authors": "Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, and Jeff Dean. Outrageously large neural networks: The sparsely-gated mixture-of-experts layer. arXiv preprint",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[33]",
+   "number": 33,
+   "raw": "Nitish Srivastava, Geoffrey E Hinton, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdi- nov. Dropout: a simple way to prevent neural networks from overfitting. Journal of Machine Learning Research, 15(1):1929–1958, 2014.",
+   "doi": null,
+   "year": 1929,
+   "pages": "1929-1958",
+   "title": "–1958, 2014.",
+   "authors": "Nitish Srivastava, Geoffrey E Hinton, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdi- nov. Dropout: a simple way to prevent neural networks from overfitting. Journal of Machine Learning Resear",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "doi"
+   ]
+  },
+  {
+   "label": "[34]",
+   "number": 34,
+   "raw": "Sainbayar Sukhbaatar, Arthur Szlam, Jason Weston, and Rob Fergus. End-to-end memory networks. In C. Cortes, N. D. Lawrence, D. D. Lee, M. Sugiyama, and R. Garnett, editors, Advances in Neural Information Processing Systems 28, pages 2440–2448. Curran Associates, Inc., 2015.",
+   "doi": null,
+   "year": 2015,
+   "pages": "2440-2448",
+   "title": "",
+   "authors": "Sainbayar Sukhbaatar, Arthur Szlam, Jason Weston, and Rob Fergus. End-to-end memory networks. In C. Cortes, N. D. Lawrence, D. D. Lee, M. Sugiyama, and R. Garnett, editors, Advances in Neural Informat",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi"
+   ]
+  },
+  {
+   "label": "[35]",
+   "number": 35,
+   "raw": "Ilya Sutskever, Oriol Vinyals, and Quoc VV Le. Sequence to sequence learning with neural",
+   "doi": null,
+   "year": null,
+   "pages": null,
+   "title": "",
+   "authors": "Ilya Sutskever, Oriol Vinyals, and Quoc VV Le. Sequence to sequence learning with neural",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "year",
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[36]",
+   "number": 36,
+   "raw": "Christian Szegedy, Vincent Vanhoucke, Sergey Ioffe, Jonathon Shlens, and Zbigniew Wojna.",
+   "doi": null,
+   "year": null,
+   "pages": null,
+   "title": "",
+   "authors": "Christian Szegedy, Vincent Vanhoucke, Sergey Ioffe, Jonathon Shlens, and Zbigniew Wojna.",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "year",
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[38]",
+   "number": 38,
+   "raw": "Yonghui Wu, Mike Schuster, Zhifeng Chen, Quoc V Le, Mohammad Norouzi, Wolfgang Macherey, Maxim Krikun, Yuan Cao, Qin Gao, Klaus Macherey, et al. Google’s neural machine translation system: Bridging the gap between human and machine translation. arXiv preprint arXiv:1609.08144, 2016.",
+   "doi": null,
+   "year": 2016,
+   "pages": null,
+   "title": "",
+   "authors": "Yonghui Wu, Mike Schuster, Zhifeng Chen, Quoc V Le, Mohammad Norouzi, Wolfgang Macherey, Maxim Krikun, Yuan Cao, Qin Gao, Klaus Macherey, et al. Google’s neural machine translation system: Bridging th",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[39]",
+   "number": 39,
+   "raw": "Jie Zhou, Ying Cao, Xuguang Wang, Peng Li, and Wei Xu. Deep recurrent models with fast-forward connections for neural machine translation. CoRR, abs/1606.04199, 2016.",
+   "doi": null,
+   "year": 2016,
+   "pages": null,
+   "title": "",
+   "authors": "Jie Zhou, Ying Cao, Xuguang Wang, Peng Li, and Wei Xu. Deep recurrent models with fast-forward connections for neural machine translation. CoRR, abs/1606.04199",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "sentence": "Our model achieves 28.4 BLEU on the WMT 2014 Englishto-German translation task, improving over the existing best results, including ensembles, by over 2 BLEU.",
+   "style": "author-year",
+   "label": "WMT, 2014",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 1,
+   "anchor": "p01-b017"
+  },
+  {
+   "sentence": "On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the trai",
+   "style": "author-year",
+   "label": "WMT, 2014",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 1,
+   "anchor": "p01-b017"
+  },
+  {
+   "sentence": "31st Conference on Neural Information Processing Systems (NIPS 2017), Long Beach, CA, USA.",
+   "style": "author-year",
+   "label": "NIPS, 2017",
+   "resolved": true,
+   "entry_label": "[16]",
+   "year_match": false,
+   "page": 1,
+   "anchor": "p01-b020"
+  },
+  {
+   "sentence": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and trans",
+   "style": "numeric",
+   "label": "[13]",
+   "resolved": true,
+   "entry_label": "[13]",
+   "page": 2,
+   "anchor": "p02-b002"
+  },
+  {
+   "sentence": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and trans",
+   "style": "numeric",
+   "label": "[7]",
+   "resolved": true,
+   "entry_label": "[7]",
+   "page": 2,
+   "anchor": "p02-b002"
+  },
+  {
+   "sentence": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and trans",
+   "style": "numeric",
+   "label": "[35]",
+   "resolved": true,
+   "entry_label": "[35]",
+   "page": 2,
+   "anchor": "p02-b002"
+  },
+  {
+   "sentence": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and trans",
+   "style": "numeric",
+   "label": "[2]",
+   "resolved": true,
+   "entry_label": "[2]",
+   "page": 2,
+   "anchor": "p02-b002"
+  },
+  {
+   "sentence": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and trans",
+   "style": "numeric",
+   "label": "[5]",
+   "resolved": true,
+   "entry_label": "[5]",
+   "page": 2,
+   "anchor": "p02-b002"
+  },
+  {
+   "sentence": "Numerous efforts have since continued to push the boundaries of recurrent language models and encoder-decoder architectures [38, 24, 15].",
+   "style": "numeric",
+   "label": "[38]",
+   "resolved": true,
+   "entry_label": "[38]",
+   "page": 2,
+   "anchor": "p02-b002"
+  },
+  {
+   "sentence": "Numerous efforts have since continued to push the boundaries of recurrent language models and encoder-decoder architectures [38, 24, 15].",
+   "style": "numeric",
+   "label": "[24]",
+   "resolved": true,
+   "entry_label": "[24]",
+   "page": 2,
+   "anchor": "p02-b002"
+  },
+  {
+   "sentence": "Numerous efforts have since continued to push the boundaries of recurrent language models and encoder-decoder architectures [38, 24, 15].",
+   "style": "numeric",
+   "label": "[15]",
+   "resolved": true,
+   "entry_label": "[15]",
+   "page": 2,
+   "anchor": "p02-b002"
+  },
+  {
+   "sentence": "Recent work has achieved significant improvements in computational efficiency through factorization tricks [21] and conditional computation [32], while also improving model performance in case of the ",
+   "style": "numeric",
+   "label": "[21]",
+   "resolved": true,
+   "entry_label": "[21]",
+   "page": 2,
+   "anchor": "p02-b003"
+  },
+  {
+   "sentence": "Recent work has achieved significant improvements in computational efficiency through factorization tricks [21] and conditional computation [32], while also improving model performance in case of the ",
+   "style": "numeric",
+   "label": "[32]",
+   "resolved": true,
+   "entry_label": "[32]",
+   "page": 2,
+   "anchor": "p02-b003"
+  },
+  {
+   "sentence": "Attention mechanisms have become an integral part of compelling sequence modeling and transduction models in various tasks, allowing modeling of dependencies without regard to their distance in the in",
+   "style": "numeric",
+   "label": "[2]",
+   "resolved": true,
+   "entry_label": "[2]",
+   "page": 2,
+   "anchor": "p02-b004"
+  },
+  {
+   "sentence": "Attention mechanisms have become an integral part of compelling sequence modeling and transduction models in various tasks, allowing modeling of dependencies without regard to their distance in the in",
+   "style": "numeric",
+   "label": "[19]",
+   "resolved": true,
+   "entry_label": "[19]",
+   "page": 2,
+   "anchor": "p02-b004"
+  },
+  {
+   "sentence": "In all but a few cases [27], however, such attention mechanisms are used in conjunction with a recurrent network.",
+   "style": "numeric",
+   "label": "[27]",
+   "resolved": true,
+   "entry_label": "[27]",
+   "page": 2,
+   "anchor": "p02-b004"
+  },
+  {
+   "sentence": "The goal of reducing sequential computation also forms the foundation of the Extended Neural GPU [16], ByteNet [18] and ConvS2S [9], all of which use convolutional neural networks as basic building bl",
+   "style": "numeric",
+   "label": "[16]",
+   "resolved": true,
+   "entry_label": "[16]",
+   "page": 2,
+   "anchor": "p02-b007"
+  },
+  {
+   "sentence": "The goal of reducing sequential computation also forms the foundation of the Extended Neural GPU [16], ByteNet [18] and ConvS2S [9], all of which use convolutional neural networks as basic building bl",
+   "style": "numeric",
+   "label": "[18]",
+   "resolved": true,
+   "entry_label": "[18]",
+   "page": 2,
+   "anchor": "p02-b007"
+  },
+  {
+   "sentence": "The goal of reducing sequential computation also forms the foundation of the Extended Neural GPU [16], ByteNet [18] and ConvS2S [9], all of which use convolutional neural networks as basic building bl",
+   "style": "numeric",
+   "label": "[9]",
+   "resolved": true,
+   "entry_label": "[9]",
+   "page": 2,
+   "anchor": "p02-b007"
+  },
+  {
+   "sentence": "This makes it more difficult to learn dependencies between distant positions [12].",
+   "style": "numeric",
+   "label": "[12]",
+   "resolved": true,
+   "entry_label": "[12]",
+   "page": 2,
+   "anchor": "p02-b007"
+  },
+  {
+   "sentence": "Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarization, textual entailment and learning task-independent sentence representations [4",
+   "style": "numeric",
+   "label": "[4]",
+   "resolved": true,
+   "entry_label": "[4]",
+   "page": 2,
+   "anchor": "p02-b008"
+  },
+  {
+   "sentence": "Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarization, textual entailment and learning task-independent sentence representations [4",
+   "style": "numeric",
+   "label": "[27]",
+   "resolved": true,
+   "entry_label": "[27]",
+   "page": 2,
+   "anchor": "p02-b008"
+  },
+  {
+   "sentence": "Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarization, textual entailment and learning task-independent sentence representations [4",
+   "style": "numeric",
+   "label": "[28]",
+   "resolved": true,
+   "entry_label": "[28]",
+   "page": 2,
+   "anchor": "p02-b008"
+  },
+  {
+   "sentence": "Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarization, textual entailment and learning task-independent sentence representations [4",
+   "style": "numeric",
+   "label": "[22]",
+   "resolved": true,
+   "entry_label": "[22]",
+   "page": 2,
+   "anchor": "p02-b008"
+  },
+  {
+   "sentence": "End-to-end memory networks are based on a recurrent attention mechanism instead of sequencealigned recurrence and have been shown to perform well on simple-language question answering and language mod",
+   "style": "numeric",
+   "label": "[34]",
+   "resolved": true,
+   "entry_label": "[34]",
+   "page": 2,
+   "anchor": "p02-b009"
+  },
+  {
+   "sentence": "In the following sections, we will describe the Transformer, motivate self-attention and discuss its advantages over models such as [17, 18] and [9].",
+   "style": "numeric",
+   "label": "[17]",
+   "resolved": true,
+   "entry_label": "[17]",
+   "page": 2,
+   "anchor": "p02-b010"
+  },
+  {
+   "sentence": "In the following sections, we will describe the Transformer, motivate self-attention and discuss its advantages over models such as [17, 18] and [9].",
+   "style": "numeric",
+   "label": "[18]",
+   "resolved": true,
+   "entry_label": "[18]",
+   "page": 2,
+   "anchor": "p02-b010"
+  },
+  {
+   "sentence": "In the following sections, we will describe the Transformer, motivate self-attention and discuss its advantages over models such as [17, 18] and [9].",
+   "style": "numeric",
+   "label": "[9]",
+   "resolved": true,
+   "entry_label": "[9]",
+   "page": 2,
+   "anchor": "p02-b010"
+  },
+  {
+   "sentence": "Most competitive neural sequence transduction models have an encoder-decoder structure [5, 2, 35].",
+   "style": "numeric",
+   "label": "[5]",
+   "resolved": true,
+   "entry_label": "[5]",
+   "page": 2,
+   "anchor": "p02-b012"
+  },
+  {
+   "sentence": "Most competitive neural sequence transduction models have an encoder-decoder structure [5, 2, 35].",
+   "style": "numeric",
+   "label": "[2]",
+   "resolved": true,
+   "entry_label": "[2]",
+   "page": 2,
+   "anchor": "p02-b012"
+  },
+  {
+   "sentence": "Most competitive neural sequence transduction models have an encoder-decoder structure [5, 2, 35].",
+   "style": "numeric",
+   "label": "[35]",
+   "resolved": true,
+   "entry_label": "[35]",
+   "page": 2,
+   "anchor": "p02-b012"
+  },
+  {
+   "sentence": "At each step the model is auto-regressive [10], consuming the previously generated symbols as additional input when generating the next.",
+   "style": "numeric",
+   "label": "[10]",
+   "resolved": true,
+   "entry_label": "[7]",
+   "page": 2,
+   "anchor": "p02-b012"
+  },
+  {
+   "sentence": "We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1].",
+   "style": "numeric",
+   "label": "[11]",
+   "resolved": true,
+   "entry_label": "[11]",
+   "page": 3,
+   "anchor": "p03-b004"
+  },
+  {
+   "sentence": "We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1].",
+   "style": "numeric",
+   "label": "[1]",
+   "resolved": true,
+   "entry_label": "[1]",
+   "page": 3,
+   "anchor": "p03-b004"
+  },
+  {
+   "sentence": "The two most commonly used attention functions are additive attention [2], and dot-product (multiplicative) attention.",
+   "style": "numeric",
+   "label": "[2]",
+   "resolved": true,
+   "entry_label": "[2]",
+   "page": 4,
+   "anchor": "p04-b011"
+  },
+  {
+   "sentence": "While for small values of dk the two mechanisms perform similarly, additive attention outperforms dot product attention without scaling for larger values of dk [3].",
+   "style": "numeric",
+   "label": "[3]",
+   "resolved": true,
+   "entry_label": "[3]",
+   "page": 4,
+   "anchor": "p04-b012"
+  },
+  {
+   "sentence": "This mimics the typical encoder-decoder attention mechanisms in sequence-to-sequence models such as [38, 2, 9].",
+   "style": "numeric",
+   "label": "[38]",
+   "resolved": true,
+   "entry_label": "[38]",
+   "page": 5,
+   "anchor": "p05-b015"
+  },
+  {
+   "sentence": "This mimics the typical encoder-decoder attention mechanisms in sequence-to-sequence models such as [38, 2, 9].",
+   "style": "numeric",
+   "label": "[2]",
+   "resolved": true,
+   "entry_label": "[2]",
+   "page": 5,
+   "anchor": "p05-b015"
+  },
+  {
+   "sentence": "This mimics the typical encoder-decoder attention mechanisms in sequence-to-sequence models such as [38, 2, 9].",
+   "style": "numeric",
+   "label": "[9]",
+   "resolved": true,
+   "entry_label": "[9]",
+   "page": 5,
+   "anchor": "p05-b015"
+  },
+  {
+   "sentence": "In our model, we share the same weight matrix between the two embedding layers and the pre-softmax linear transformation, similar to [30].",
+   "style": "numeric",
+   "label": "[30]",
+   "resolved": true,
+   "entry_label": "[30]",
+   "page": 5,
+   "anchor": "p05-b023"
+  },
+  {
+   "sentence": "There are many choices of positional encodings, learned and fixed [9].",
+   "style": "numeric",
+   "label": "[9]",
+   "resolved": true,
+   "entry_label": "[9]",
+   "page": 6,
+   "anchor": "p06-b003"
+  },
+  {
+   "sentence": "We also experimented with using learned positional embeddings [9] instead, and found that the two versions produced nearly identical results (see Table 3 row (E)).",
+   "style": "numeric",
+   "label": "[9]",
+   "resolved": true,
+   "entry_label": "[9]",
+   "page": 6,
+   "anchor": "p06-b006"
+  },
+  {
+   "sentence": "The shorter these paths between any combination of positions in the input and output sequences, the easier it is to learn long-range dependencies [12].",
+   "style": "numeric",
+   "label": "[12]",
+   "resolved": true,
+   "entry_label": "[12]",
+   "page": 6,
+   "anchor": "p06-b011"
+  },
+  {
+   "sentence": "length n is smaller than the representation dimensionality d, which is most often the case with sentence representations used by state-of-the-art models in machine translations, such as word-piece [38",
+   "style": "numeric",
+   "label": "[38]",
+   "resolved": true,
+   "entry_label": "[38]",
+   "page": 7,
+   "anchor": "p07-b001"
+  },
+  {
+   "sentence": "length n is smaller than the representation dimensionality d, which is most often the case with sentence representations used by state-of-the-art models in machine translations, such as word-piece [38",
+   "style": "numeric",
+   "label": "[31]",
+   "resolved": true,
+   "entry_label": "[31]",
+   "page": 7,
+   "anchor": "p07-b001"
+  },
+  {
+   "sentence": "Doing so requires a stack of O(n/k) convolutional layers in the case of contiguous kernels, or O(logk(n)) in the case of dilated convolutions [18], increasing the length of the longest paths between a",
+   "style": "numeric",
+   "label": "[18]",
+   "resolved": true,
+   "entry_label": "[18]",
+   "page": 7,
+   "anchor": "p07-b002"
+  },
+  {
+   "sentence": "Separable convolutions [6], however, decrease the complexity considerably, to O(k · n · d + n · d2).",
+   "style": "numeric",
+   "label": "[6]",
+   "resolved": true,
+   "entry_label": "[29]",
+   "page": 7,
+   "anchor": "p07-b002"
+  },
+  {
+   "sentence": "We trained on the standard WMT 2014 English-German dataset consisting of about 4.5 million sentence pairs.",
+   "style": "author-year",
+   "label": "WMT, 2014",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 7,
+   "anchor": "p07-b007"
+  },
+  {
+   "sentence": "Sentences were encoded using byte-pair encoding [3], which has a shared sourcetarget vocabulary of about 37000 tokens.",
+   "style": "numeric",
+   "label": "[3]",
+   "resolved": true,
+   "entry_label": "[3]",
+   "page": 7,
+   "anchor": "p07-b007"
+  },
+  {
+   "sentence": "For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and split tokens into a 32000 word-piece vocabulary [38].",
+   "style": "numeric",
+   "label": "[38]",
+   "resolved": true,
+   "entry_label": "[38]",
+   "page": 7,
+   "anchor": "p07-b007"
+  },
+  {
+   "sentence": "For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and split tokens into a 32000 word-piece vocabulary [38].",
+   "style": "author-year",
+   "label": "WMT, 2014",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 7,
+   "anchor": "p07-b007"
+  },
+  {
+   "sentence": "We used the Adam optimizer [20] with β1 = 0.9, β2 = 0.98 and ϵ = 10−9.",
+   "style": "numeric",
+   "label": "[20]",
+   "resolved": true,
+   "entry_label": "[20]",
+   "page": 7,
+   "anchor": "p07-b011"
+  },
+  {
+   "sentence": "EN-DE EN-FR EN-DE EN-FR ByteNet [18] 23.75 Deep-Att + PosUnk [39] 39.2 1.0 · 1020",
+   "style": "numeric",
+   "label": "[18]",
+   "resolved": true,
+   "entry_label": "[18]",
+   "page": 8,
+   "anchor": "p08-b003"
+  },
+  {
+   "sentence": "EN-DE EN-FR EN-DE EN-FR ByteNet [18] 23.75 Deep-Att + PosUnk [39] 39.2 1.0 · 1020",
+   "style": "numeric",
+   "label": "[39]",
+   "resolved": true,
+   "entry_label": "[39]",
+   "page": 8,
+   "anchor": "p08-b003"
+  },
+  {
+   "sentence": "GNMT + RL [38] 24.6 39.92 2.3 · 1019 1.4 · 1020",
+   "style": "numeric",
+   "label": "[38]",
+   "resolved": true,
+   "entry_label": "[38]",
+   "page": 8,
+   "anchor": "p08-b004"
+  },
+  {
+   "sentence": "ConvS2S [9] 25.16 40.46 9.6 · 1018 1.5 · 1020",
+   "style": "numeric",
+   "label": "[9]",
+   "resolved": true,
+   "entry_label": "[9]",
+   "page": 8,
+   "anchor": "p08-b005"
+  },
+  {
+   "sentence": "MoE [32] 26.03 40.56 2.0 · 1019 1.2 · 1020",
+   "style": "numeric",
+   "label": "[32]",
+   "resolved": true,
+   "entry_label": "[32]",
+   "page": 8,
+   "anchor": "p08-b006"
+  },
+  {
+   "sentence": "Deep-Att + PosUnk Ensemble [39] 40.4 8.0 · 1020",
+   "style": "numeric",
+   "label": "[39]",
+   "resolved": true,
+   "entry_label": "[39]",
+   "page": 8,
+   "anchor": "p08-b007"
+  },
+  {
+   "sentence": "GNMT + RL Ensemble [38] 26.30 41.16 1.8 · 1020 1.1 · 1021",
+   "style": "numeric",
+   "label": "[38]",
+   "resolved": true,
+   "entry_label": "[38]",
+   "page": 8,
+   "anchor": "p08-b008"
+  },
+  {
+   "sentence": "ConvS2S Ensemble [9] 26.36 41.29 7.7 · 1019 1.2 · 1021",
+   "style": "numeric",
+   "label": "[9]",
+   "resolved": true,
+   "entry_label": "[9]",
+   "page": 8,
+   "anchor": "p08-b009"
+  },
+  {
+   "sentence": "Residual Dropout We apply dropout [33] to the output of each sub-layer, before it is added to the sub-layer input and normalized.",
+   "style": "numeric",
+   "label": "[33]",
+   "resolved": true,
+   "entry_label": "[33]",
+   "page": 8,
+   "anchor": "p08-b012"
+  },
+  {
+   "sentence": "Label Smoothing During training, we employed label smoothing of value ϵls = 0.1 [36].",
+   "style": "numeric",
+   "label": "[36]",
+   "resolved": true,
+   "entry_label": "[36]",
+   "page": 8,
+   "anchor": "p08-b013"
+  },
+  {
+   "sentence": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU",
+   "style": "author-year",
+   "label": "WMT, 2014",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 8,
+   "anchor": "p08-b016"
+  },
+  {
+   "sentence": "On the WMT 2014 English-to-French translation task, our big model achieves a BLEU score of 41.0, outperforming all of the previously published single models, at less than 1/4 the training cost of the ",
+   "style": "author-year",
+   "label": "WMT, 2014",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 8,
+   "anchor": "p08-b017"
+  },
+  {
+   "sentence": "We used beam search with a beam size of 4 and length penalty α = 0.6 [38].",
+   "style": "numeric",
+   "label": "[38]",
+   "resolved": true,
+   "entry_label": "[38]",
+   "page": 8,
+   "anchor": "p08-b018"
+  },
+  {
+   "sentence": "We set the maximum output length during inference to input length + 50, but terminate early when possible [38].",
+   "style": "numeric",
+   "label": "[38]",
+   "resolved": true,
+   "entry_label": "[38]",
+   "page": 8,
+   "anchor": "p08-b018"
+  },
+  {
+   "sentence": "In row (E) we replace our sinusoidal positional encoding with learned positional embeddings [9], and observe nearly identical results to the base model.",
+   "style": "numeric",
+   "label": "[9]",
+   "resolved": true,
+   "entry_label": "[9]",
+   "page": 9,
+   "anchor": "p09-b010"
+  },
+  {
+   "sentence": "Furthermore, RNN sequence-to-sequence models have not been able to attain state-of-the-art results in small-data regimes [37].",
+   "style": "numeric",
+   "label": "[37]",
+   "resolved": true,
+   "entry_label": "[37]",
+   "page": 9,
+   "anchor": "p09-b012"
+  },
+  {
+   "sentence": "We trained a 4-layer transformer with dmodel = 1024 on the Wall Street Journal (WSJ) portion of the Penn Treebank [25], about 40K training sentences.",
+   "style": "numeric",
+   "label": "[25]",
+   "resolved": true,
+   "entry_label": "[25]",
+   "page": 9,
+   "anchor": "p09-b013"
+  },
+  {
+   "sentence": "We also trained it in a semi-supervised setting, using the larger high-confidence and BerkleyParser corpora from with approximately 17M sentences [37].",
+   "style": "numeric",
+   "label": "[37]",
+   "resolved": true,
+   "entry_label": "[37]",
+   "page": 9,
+   "anchor": "p09-b013"
+  },
+  {
+   "sentence": "Our results in Table 4 show that despite the lack of task-specific tuning our model performs surprisingly well, yielding better results than all previously reported models with the exception of the Re",
+   "style": "numeric",
+   "label": "[8]",
+   "resolved": true,
+   "entry_label": "[8]",
+   "page": 10,
+   "anchor": "p10-b003"
+  },
+  {
+   "sentence": "In contrast to RNN sequence-to-sequence models [37], the Transformer outperforms the Berkeley- Parser [29] even when training only on the WSJ training set of 40K sentences.",
+   "style": "numeric",
+   "label": "[37]",
+   "resolved": true,
+   "entry_label": "[37]",
+   "page": 10,
+   "anchor": "p10-b004"
+  },
+  {
+   "sentence": "In contrast to RNN sequence-to-sequence models [37], the Transformer outperforms the Berkeley- Parser [29] even when training only on the WSJ training set of 40K sentences.",
+   "style": "numeric",
+   "label": "[29]",
+   "resolved": true,
+   "entry_label": "[29]",
+   "page": 10,
+   "anchor": "p10-b004"
+  },
+  {
+   "sentence": "On both WMT 2014 English-to-German and WMT 2014 English-to-French translation tasks, we achieve a new state of the art.",
+   "style": "author-year",
+   "label": "WMT, 2014",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 10,
+   "anchor": "p10-b007"
+  },
+  {
+   "sentence": "[1] Jimmy Lei Ba, Jamie Ryan Kiros, and Geoffrey E Hinton.",
+   "style": "numeric",
+   "label": "[1]",
+   "resolved": true,
+   "entry_label": "[1]",
+   "page": 10,
+   "anchor": "p10-b012"
+  },
+  {
+   "sentence": "[2] Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Bengio.",
+   "style": "numeric",
+   "label": "[2]",
+   "resolved": true,
+   "entry_label": "[2]",
+   "page": 10,
+   "anchor": "p10-b014"
+  },
+  {
+   "sentence": "[3] Denny Britz, Anna Goldie, Minh-Thang Luong, and Quoc V.",
+   "style": "numeric",
+   "label": "[3]",
+   "resolved": true,
+   "entry_label": "[3]",
+   "page": 10,
+   "anchor": "p10-b016"
+  },
+  {
+   "sentence": "[4] Jianpeng Cheng, Li Dong, and Mirella Lapata.",
+   "style": "numeric",
+   "label": "[4]",
+   "resolved": true,
+   "entry_label": "[4]",
+   "page": 10,
+   "anchor": "p10-b018"
+  },
+  {
+   "sentence": "(2014) [37] WSJ only, discriminative 88.3 Petrov et al.",
+   "style": "numeric",
+   "label": "[37]",
+   "resolved": true,
+   "entry_label": "[37]",
+   "page": 10,
+   "anchor": "p10-b020"
+  },
+  {
+   "sentence": "(2006) [29] WSJ only, discriminative 90.4 Zhu et al.",
+   "style": "numeric",
+   "label": "[29]",
+   "resolved": true,
+   "entry_label": "[29]",
+   "page": 10,
+   "anchor": "p10-b020"
+  },
+  {
+   "sentence": "(2013) [40] WSJ only, discriminative 90.4 Dyer et al.",
+   "style": "numeric",
+   "label": "[40]",
+   "resolved": true,
+   "entry_label": "[40]",
+   "page": 10,
+   "anchor": "p10-b020"
+  },
+  {
+   "sentence": "(2016) [8] WSJ only, discriminative 91.7 Transformer (4 layers) WSJ only, discriminative 91.3 Zhu et al.",
+   "style": "numeric",
+   "label": "[8]",
+   "resolved": true,
+   "entry_label": "[8]",
+   "page": 10,
+   "anchor": "p10-b020"
+  },
+  {
+   "sentence": "(2013) [40] semi-supervised 91.3 Huang & Harper (2009) [14] semi-supervised 91.3 McClosky et al.",
+   "style": "numeric",
+   "label": "[40]",
+   "resolved": true,
+   "entry_label": "[40]",
+   "page": 10,
+   "anchor": "p10-b020"
+  },
+  {
+   "sentence": "(2013) [40] semi-supervised 91.3 Huang & Harper (2009) [14] semi-supervised 91.3 McClosky et al.",
+   "style": "numeric",
+   "label": "[14]",
+   "resolved": true,
+   "entry_label": "[13]",
+   "page": 10,
+   "anchor": "p10-b020"
+  },
+  {
+   "sentence": "(2006) [26] semi-supervised 92.1 Vinyals & Kaiser el al.",
+   "style": "numeric",
+   "label": "[26]",
+   "resolved": true,
+   "entry_label": "[28]",
+   "page": 10,
+   "anchor": "p10-b020"
+  },
+  {
+   "sentence": "(2014) [37] semi-supervised 92.1 Transformer (4 layers) semi-supervised 92.7 Luong et al.",
+   "style": "numeric",
+   "label": "[37]",
+   "resolved": true,
+   "entry_label": "[37]",
+   "page": 10,
+   "anchor": "p10-b020"
+  },
+  {
+   "sentence": "(2015) [23] multi-task 93.0 Dyer et al.",
+   "style": "numeric",
+   "label": "[23]",
+   "resolved": true,
+   "entry_label": "[24]",
+   "page": 10,
+   "anchor": "p10-b020"
+  },
+  {
+   "sentence": "(2016) [8] generative 93.3",
+   "style": "numeric",
+   "label": "[8]",
+   "resolved": true,
+   "entry_label": "[8]",
+   "page": 10,
+   "anchor": "p10-b020"
+  },
+  {
+   "sentence": "[5] Kyunghyun Cho, Bart van Merrienboer, Caglar Gulcehre, Fethi Bougares, Holger Schwenk,",
+   "style": "numeric",
+   "label": "[5]",
+   "resolved": true,
+   "entry_label": "[5]",
+   "page": 11,
+   "anchor": "p11-b001"
+  },
+  {
+   "sentence": "[6] Francois Chollet.",
+   "style": "numeric",
+   "label": "[6]",
+   "resolved": true,
+   "entry_label": "[29]",
+   "page": 11,
+   "anchor": "p11-b003"
+  },
+  {
+   "sentence": "[7] Junyoung Chung, Çaglar Gülçehre, Kyunghyun Cho, and Yoshua Bengio.",
+   "style": "numeric",
+   "label": "[7]",
+   "resolved": true,
+   "entry_label": "[7]",
+   "page": 11,
+   "anchor": "p11-b005"
+  },
+  {
+   "sentence": "[8] Chris Dyer, Adhiguna Kuncoro, Miguel Ballesteros, and Noah A.",
+   "style": "numeric",
+   "label": "[8]",
+   "resolved": true,
+   "entry_label": "[8]",
+   "page": 11,
+   "anchor": "p11-b007"
+  },
+  {
+   "sentence": "[9] Jonas Gehring, Michael Auli, David Grangier, Denis Yarats, and Yann N.",
+   "style": "numeric",
+   "label": "[9]",
+   "resolved": true,
+   "entry_label": "[9]",
+   "page": 11,
+   "anchor": "p11-b009"
+  },
+  {
+   "sentence": "[10] Alex Graves.",
+   "style": "numeric",
+   "label": "[10]",
+   "resolved": true,
+   "entry_label": "[7]",
+   "page": 11,
+   "anchor": "p11-b011"
+  },
+  {
+   "sentence": "[11] Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun.",
+   "style": "numeric",
+   "label": "[11]",
+   "resolved": true,
+   "entry_label": "[11]",
+   "page": 11,
+   "anchor": "p11-b012"
+  },
+  {
+   "sentence": "[12] Sepp Hochreiter, Yoshua Bengio, Paolo Frasconi, and Jürgen Schmidhuber.",
+   "style": "numeric",
+   "label": "[12]",
+   "resolved": true,
+   "entry_label": "[12]",
+   "page": 11,
+   "anchor": "p11-b014"
+  },
+  {
+   "sentence": "[13] Sepp Hochreiter and Jürgen Schmidhuber.",
+   "style": "numeric",
+   "label": "[13]",
+   "resolved": true,
+   "entry_label": "[13]",
+   "page": 11,
+   "anchor": "p11-b016"
+  },
+  {
+   "sentence": "[14] Zhongqiang Huang and Mary Harper.",
+   "style": "numeric",
+   "label": "[14]",
+   "resolved": true,
+   "entry_label": "[13]",
+   "page": 11,
+   "anchor": "p11-b018"
+  },
+  {
+   "sentence": "ACL, August 2009.",
+   "style": "author-year",
+   "label": "August, 2009",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 11,
+   "anchor": "p11-b019"
+  },
+  {
+   "sentence": "[15] Rafal Jozefowicz, Oriol Vinyals, Mike Schuster, Noam Shazeer, and Yonghui Wu.",
+   "style": "numeric",
+   "label": "[15]",
+   "resolved": true,
+   "entry_label": "[15]",
+   "page": 11,
+   "anchor": "p11-b020"
+  },
+  {
+   "sentence": "[16] Łukasz Kaiser and Samy Bengio.",
+   "style": "numeric",
+   "label": "[16]",
+   "resolved": true,
+   "entry_label": "[16]",
+   "page": 11,
+   "anchor": "p11-b022"
+  },
+  {
+   "sentence": "[17] Łukasz Kaiser and Ilya Sutskever.",
+   "style": "numeric",
+   "label": "[17]",
+   "resolved": true,
+   "entry_label": "[17]",
+   "page": 11,
+   "anchor": "p11-b024"
+  },
+  {
+   "sentence": "[18] Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, Aaron van den Oord, Alex Graves, and Ko-",
+   "style": "numeric",
+   "label": "[18]",
+   "resolved": true,
+   "entry_label": "[18]",
+   "page": 11,
+   "anchor": "p11-b026"
+  },
+  {
+   "sentence": "[19] Yoon Kim, Carl Denton, Luong Hoang, and Alexander M.",
+   "style": "numeric",
+   "label": "[19]",
+   "resolved": true,
+   "entry_label": "[19]",
+   "page": 11,
+   "anchor": "p11-b028"
+  },
+  {
+   "sentence": "In International Conference on Learning Representations, 2017.",
+   "style": "author-year",
+   "label": "Representations, 2017",
+   "resolved": true,
+   "entry_label": "[19]",
+   "year_match": true,
+   "page": 11,
+   "anchor": "p11-b029"
+  },
+  {
+   "sentence": "[20] Diederik Kingma and Jimmy Ba.",
+   "style": "numeric",
+   "label": "[20]",
+   "resolved": true,
+   "entry_label": "[20]",
+   "page": 11,
+   "anchor": "p11-b030"
+  },
+  {
+   "sentence": "In ICLR, 2015.",
+   "style": "author-year",
+   "label": "ICLR, 2015",
+   "resolved": true,
+   "entry_label": "[20]",
+   "year_match": true,
+   "page": 11,
+   "anchor": "p11-b030"
+  },
+  {
+   "sentence": "[21] Oleksii Kuchaiev and Boris Ginsburg.",
+   "style": "numeric",
+   "label": "[21]",
+   "resolved": true,
+   "entry_label": "[21]",
+   "page": 11,
+   "anchor": "p11-b031"
+  },
+  {
+   "sentence": "[22] Zhouhan Lin, Minwei Feng, Cicero Nogueira dos Santos, Mo Yu, Bing Xiang, Bowen",
+   "style": "numeric",
+   "label": "[22]",
+   "resolved": true,
+   "entry_label": "[22]",
+   "page": 11,
+   "anchor": "p11-b033"
+  },
+  {
+   "sentence": "[23] Minh-Thang Luong, Quoc V.",
+   "style": "numeric",
+   "label": "[23]",
+   "resolved": true,
+   "entry_label": "[24]",
+   "page": 11,
+   "anchor": "p11-b035"
+  },
+  {
+   "sentence": "[24] Minh-Thang Luong, Hieu Pham, and Christopher D Manning.",
+   "style": "numeric",
+   "label": "[24]",
+   "resolved": true,
+   "entry_label": "[24]",
+   "page": 11,
+   "anchor": "p11-b037"
+  },
+  {
+   "sentence": "[25] Mitchell P Marcus, Mary Ann Marcinkiewicz, and Beatrice Santorini.",
+   "style": "numeric",
+   "label": "[25]",
+   "resolved": true,
+   "entry_label": "[25]",
+   "page": 12,
+   "anchor": "p12-b001"
+  },
+  {
+   "sentence": "[26] David McClosky, Eugene Charniak, and Mark Johnson.",
+   "style": "numeric",
+   "label": "[26]",
+   "resolved": true,
+   "entry_label": "[28]",
+   "page": 12,
+   "anchor": "p12-b003"
+  },
+  {
+   "sentence": "[27] Ankur Parikh, Oscar Täckström, Dipanjan Das, and Jakob Uszkoreit.",
+   "style": "numeric",
+   "label": "[27]",
+   "resolved": true,
+   "entry_label": "[27]",
+   "page": 12,
+   "anchor": "p12-b005"
+  },
+  {
+   "sentence": "In Empirical Methods in Natural Language Processing, 2016.",
+   "style": "author-year",
+   "label": "Processing, 2016",
+   "resolved": true,
+   "entry_label": "[16]",
+   "year_match": true,
+   "page": 12,
+   "anchor": "p12-b006"
+  },
+  {
+   "sentence": "[28] Romain Paulus, Caiming Xiong, and Richard Socher.",
+   "style": "numeric",
+   "label": "[28]",
+   "resolved": true,
+   "entry_label": "[28]",
+   "page": 12,
+   "anchor": "p12-b007"
+  },
+  {
+   "sentence": "[29] Slav Petrov, Leon Barrett, Romain Thibaux, and Dan Klein.",
+   "style": "numeric",
+   "label": "[29]",
+   "resolved": true,
+   "entry_label": "[29]",
+   "page": 12,
+   "anchor": "p12-b009"
+  },
+  {
+   "sentence": "ACL, July 2006.",
+   "style": "author-year",
+   "label": "July, 2006",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 12,
+   "anchor": "p12-b010"
+  },
+  {
+   "sentence": "[30] Ofir Press and Lior Wolf.",
+   "style": "numeric",
+   "label": "[30]",
+   "resolved": true,
+   "entry_label": "[30]",
+   "page": 12,
+   "anchor": "p12-b011"
+  },
+  {
+   "sentence": "[31] Rico Sennrich, Barry Haddow, and Alexandra Birch.",
+   "style": "numeric",
+   "label": "[31]",
+   "resolved": true,
+   "entry_label": "[31]",
+   "page": 12,
+   "anchor": "p12-b013"
+  },
+  {
+   "sentence": "[32] Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton,",
+   "style": "numeric",
+   "label": "[32]",
+   "resolved": true,
+   "entry_label": "[32]",
+   "page": 12,
+   "anchor": "p12-b015"
+  },
+  {
+   "sentence": "[33] Nitish Srivastava, Geoffrey E Hinton, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdi-",
+   "style": "numeric",
+   "label": "[33]",
+   "resolved": true,
+   "entry_label": "[33]",
+   "page": 12,
+   "anchor": "p12-b017"
+  },
+  {
+   "sentence": "[34] Sainbayar Sukhbaatar, Arthur Szlam, Jason Weston, and Rob Fergus.",
+   "style": "numeric",
+   "label": "[34]",
+   "resolved": true,
+   "entry_label": "[34]",
+   "page": 12,
+   "anchor": "p12-b019"
+  },
+  {
+   "sentence": "[35] Ilya Sutskever, Oriol Vinyals, and Quoc VV Le.",
+   "style": "numeric",
+   "label": "[35]",
+   "resolved": true,
+   "entry_label": "[35]",
+   "page": 12,
+   "anchor": "p12-b022"
+  },
+  {
+   "sentence": "[36] Christian Szegedy, Vincent Vanhoucke, Sergey Ioffe, Jonathon Shlens, and Zbigniew Wojna.",
+   "style": "numeric",
+   "label": "[36]",
+   "resolved": true,
+   "entry_label": "[36]",
+   "page": 12,
+   "anchor": "p12-b023"
+  },
+  {
+   "sentence": "[37] Vinyals & Kaiser, Koo, Petrov, Sutskever, and Hinton.",
+   "style": "numeric",
+   "label": "[37]",
+   "resolved": true,
+   "entry_label": "[37]",
+   "page": 12,
+   "anchor": "p12-b024"
+  },
+  {
+   "sentence": "Advances in Neural Information Processing Systems, 2015.",
+   "style": "author-year",
+   "label": "Systems, 2015",
+   "resolved": true,
+   "entry_label": "[16]",
+   "year_match": false,
+   "page": 12,
+   "anchor": "p12-b025"
+  },
+  {
+   "sentence": "[38] Yonghui Wu, Mike Schuster, Zhifeng Chen, Quoc V Le, Mohammad Norouzi, Wolfgang",
+   "style": "numeric",
+   "label": "[38]",
+   "resolved": true,
+   "entry_label": "[38]",
+   "page": 12,
+   "anchor": "p12-b026"
+  },
+  {
+   "sentence": "[39] Jie Zhou, Ying Cao, Xuguang Wang, Peng Li, and Wei Xu.",
+   "style": "numeric",
+   "label": "[39]",
+   "resolved": true,
+   "entry_label": "[39]",
+   "page": 12,
+   "anchor": "p12-b028"
+  },
+  {
+   "sentence": "[40] Muhua Zhu, Yue Zhang, Wenliang Chen, Min Zhang, and Jingbo Zhu.",
+   "style": "numeric",
+   "label": "[40]",
+   "resolved": true,
+   "entry_label": "[40]",
+   "page": 12,
+   "anchor": "p12-b030"
+  },
+  {
+   "sentence": "ACL, August 2013.",
+   "style": "author-year",
+   "label": "August, 2013",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 12,
+   "anchor": "p12-b031"
+  }
+ ],
+ "issues": [
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 1,
+   "anchor": "p01-b017",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 1,
+   "anchor": "p01-b017",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "year_mismatch",
+   "severity": "warn",
+   "label": "NIPS, 2017",
+   "anchor": "p01-b020",
+   "detail": "正文年份与文献条目年份不一致"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 7,
+   "anchor": "p07-b007",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 7,
+   "anchor": "p07-b007",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 8,
+   "anchor": "p08-b016",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 8,
+   "anchor": "p08-b017",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 10,
+   "anchor": "p10-b007",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "August, 2009",
+   "page": 11,
+   "anchor": "p11-b019",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "July, 2006",
+   "page": 12,
+   "anchor": "p12-b010",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "year_mismatch",
+   "severity": "warn",
+   "label": "Systems, 2015",
+   "anchor": "p12-b025",
+   "detail": "正文年份与文献条目年份不一致"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "August, 2013",
+   "page": 12,
+   "anchor": "p12-b031",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[1]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[2]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[3]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[4]",
+   "page": 10,
+   "detail": "缺字段：doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[37]",
+   "page": 10,
+   "detail": "缺字段：doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[29]",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[40]",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[8]",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[5]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[7]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[9]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[11]",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[12]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[13]",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[15]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[16]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[17]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[18]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[19]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[20]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[21]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[22]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[24]",
+   "page": 10,
+   "detail": "缺字段：doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[25]",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[27]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[28]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[30]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[31]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[32]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[33]",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[34]",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[35]",
+   "page": 10,
+   "detail": "缺字段：year、title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[36]",
+   "page": 10,
+   "detail": "缺字段：year、title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[38]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[39]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "numbering_gap",
+   "severity": "error",
+   "detail": "编号不连续，缺 [6, 10, 14, 23, 26]"
+  }
+ ],
+ "counts": {
+  "entries": 35,
+  "citations": 131,
+  "resolved": 121,
+  "issues": 48,
+  "by_type": {
+   "dangling_citation": 10,
+   "missing_fields": 35,
+   "numbering_gap": 1,
+   "year_mismatch": 2
+  }
+ },
+ "status": "ok"
+}

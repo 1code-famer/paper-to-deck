@@ -1,0 +1,378 @@
+{
+ "style": "gbt7714",
+ "renumber": {
+  "[1]": "[1]",
+  "[2]": "[2]",
+  "[3]": "[3]",
+  "[4]": "[4]",
+  "[37]": "[38]",
+  "[29]": "[30]",
+  "[40]": "[41]",
+  "[8]": "[11]",
+  "[5]": "[9]",
+  "[7]": "[10]",
+  "[9]": "[12]",
+  "[11]": "[13]",
+  "[13]": "[14]",
+  "[14]": "[15]",
+  "[15]": "[16]",
+  "[16]": "[17]",
+  "[17]": "[18]",
+  "[18]": "[19]",
+  "[19]": "[20]",
+  "[20]": "[21]",
+  "[21]": "[22]",
+  "[22]": "[23]",
+  "[23]": "[24]",
+  "[24]": "[25]",
+  "[25]": "[26]",
+  "[26]": "[27]",
+  "[27]": "[28]",
+  "[28]": "[29]",
+  "[30]": "[31]",
+  "[31]": "[32]",
+  "[32]": "[33]",
+  "[33]": "[34]",
+  "[34]": "[35]",
+  "[35]": "[36]",
+  "[36]": "[37]",
+  "[38]": "[39]",
+  "[39]": "[40]",
+  "[6]": "[9]"
+ },
+ "merges": [
+  {
+   "merged": "[6]",
+   "into": "[5]",
+   "basis": "declared_by_operator"
+  }
+ ],
+ "deleted": [
+  "[12]"
+ ],
+ "missing_fields": [
+  {
+   "label": "[1]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[2]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[3]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[4]",
+   "missing": [
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[5]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[6]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[7]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[8]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[9]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[10]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[11]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[12]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[13]",
+   "missing": [
+    "title",
+    "venue"
+   ]
+  },
+  {
+   "label": "[14]",
+   "missing": [
+    "title",
+    "venue"
+   ]
+  },
+  {
+   "label": "[15]",
+   "missing": [
+    "venue"
+   ]
+  },
+  {
+   "label": "[16]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[17]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[18]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[19]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[20]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[21]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[22]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[23]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[24]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[25]",
+   "missing": [
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[26]",
+   "missing": [
+    "title",
+    "venue"
+   ]
+  },
+  {
+   "label": "[27]",
+   "missing": [
+    "title",
+    "venue"
+   ]
+  },
+  {
+   "label": "[28]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[29]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[30]",
+   "missing": [
+    "title",
+    "venue"
+   ]
+  },
+  {
+   "label": "[31]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[32]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[33]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[34]",
+   "missing": [
+    "venue"
+   ]
+  },
+  {
+   "label": "[35]",
+   "missing": [
+    "title",
+    "venue"
+   ]
+  },
+  {
+   "label": "[36]",
+   "missing": [
+    "year",
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[37]",
+   "missing": [
+    "year",
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[38]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[39]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[40]",
+   "missing": [
+    "title",
+    "venue",
+    "pages"
+   ]
+  },
+  {
+   "label": "[41]",
+   "missing": [
+    "venue"
+   ]
+  }
+ ],
+ "counts": {
+  "in": 42,
+  "out": 41,
+  "merged": 1,
+  "deleted": 1,
+  "entries_with_missing_fields": 41
+ }
+}

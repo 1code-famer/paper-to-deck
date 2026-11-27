@@ -1,0 +1,142 @@
+{
+ "refs": "refs.json",
+ "cites": "cites.json",
+ "checks": {
+  "C1_resolve": {
+   "pass": false,
+   "detail": [
+    "Radford, 2018 at p.1 does not resolve to an entry",
+    "Radford, 2018 at p.1 does not resolve to an entry",
+    "Ruder, 2018 at p.1 does not resolve to an entry",
+    "Bowman, 2015 at p.1 does not resolve to an entry",
+    "Radford, 2018 at p.1 does not resolve to an entry",
+    "Vaswani, 2017 at p.1 does not resolve to an entry",
+    "Taylor, 1953 at p.1 does not resolve to an entry",
+    "Turian, 2010 at p.2 does not resolve to an entry",
+    "Hinton, 2009 at p.2 does not resolve to an entry",
+    "Ruder, 2018 at p.2 does not resolve to an entry",
+    "Radford, 2018 at p.2 does not resolve to an entry",
+    "Radford, 2018 at p.2 does not resolve to an entry",
+    "Ruder, 2018 at p.3 does not resolve to an entry",
+    "Radford, 2018 at p.3 does not resolve to an entry",
+    "Conneau, 2017 at p.3 does not resolve to an entry",
+    "Taylor, 1953 at p.4 does not resolve to an entry",
+    "Chelba, 2013 at p.5 does not resolve to an entry",
+    "Seo, 2017 at p.6 does not resolve to an entry",
+    "Sun, 2018 at p.7 does not resolve to an entry",
+    "Warstadt, 2018 at p.15 does not resolve to an entry"
+   ],
+   "coverage": 0.7468
+  },
+  "C2_identifiers": {
+   "pass": false,
+   "detail": [
+    "Alan Akbik, Duncan Blyth: no title",
+    "Contextual string embedd: no title",
+    "Character-level language: no title",
+    "A framework for learning: no title",
+    "A large annotated corpus: no title",
+    "One billion word benchma: no title",
+    "Quora question pairs. Ch: no title",
+    "Ronan Collobert and Jaso: no title",
+    "Semi-supervised sequence: no title",
+    "Maskgan: Better text gen: no title",
+    "Universal language model: no title",
+    "Reinforced mnemonic read: no title",
+    "Discourse-based objectiv: no title",
+    "Triviaqa: A large scale : no title",
+    "Skip-thought vectors. In: no title",
+    "Distributed rep- resenta: no title",
+    "The winograd schema chal: no title",
+    "An efﬁcient framework fo: no title",
+    "Distributed representati: no title",
+    "A scal- able hierarchica: no title",
+    "A decomposable attention: no title",
+    "Glove: Global vectors fo: no title",
+    "Improving language under: no title",
+    "Word representations: A : no title",
+    "Attention is all you nee: no title",
+    "Neural network acceptabi: no title",
+    "A broad-coverage challen: no title",
+    "Google’s neural machine : no title",
+    "How transferable are fea: no title"
+   ]
+  },
+  "C3_duplicates": {
+   "pass": true,
+   "detail": []
+  },
+  "C4_uncited": {
+   "pass": true,
+   "detail": [],
+   "notes": [
+    "9 entries are not cited in the body"
+   ]
+  },
+  "C5_numbering": {
+   "pass": true,
+   "detail": []
+  },
+  "C6_styles": {
+   "pass": true,
+   "detail": []
+  },
+  "C7_anchors": {
+   "pass": true,
+   "detail": []
+  },
+  "C8_counts": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "issues": [
+  {
+   "check": "C1_resolve",
+   "detail": [
+    "Radford, 2018 at p.1 does not resolve to an entry",
+    "Radford, 2018 at p.1 does not resolve to an entry",
+    "Ruder, 2018 at p.1 does not resolve to an entry",
+    "Bowman, 2015 at p.1 does not resolve to an entry",
+    "Radford, 2018 at p.1 does not resolve to an entry",
+    "Vaswani, 2017 at p.1 does not resolve to an entry",
+    "Taylor, 1953 at p.1 does not resolve to an entry",
+    "Turian, 2010 at p.2 does not resolve to an entry"
+   ],
+   "severity": "soft"
+  },
+  {
+   "check": "C2_identifiers",
+   "detail": [
+    "Alan Akbik, Duncan Blyth: no title",
+    "Contextual string embedd: no title",
+    "Character-level language: no title",
+    "A framework for learning: no title",
+    "A large annotated corpus: no title",
+    "One billion word benchma: no title",
+    "Quora question pairs. Ch: no title",
+    "Ronan Collobert and Jaso: no title"
+   ],
+   "severity": "soft"
+  }
+ ],
+ "passed": true,
+ "summary": {
+  "C1_resolve": "fail",
+  "C2_identifiers": "fail",
+  "C3_duplicates": "pass",
+  "C4_uncited": "pass",
+  "C5_numbering": "pass",
+  "C6_styles": "pass",
+  "C7_anchors": "pass",
+  "C8_counts": "pass"
+ },
+ "counts": {
+  "entries": 43,
+  "citations": 79,
+  "resolved": 59,
+  "uncited": 9,
+  "duplicates": 0,
+  "coverage": 0.7468
+ }
+}

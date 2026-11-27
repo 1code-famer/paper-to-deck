@@ -1,0 +1,185 @@
+{
+ "_comment": "示例数据：截取一次真实解析的前 5 条文献与 5 个引用点，仅说明字段结构，不是正式案例结果。",
+ "paper": "Attention Is All You Need",
+ "style": "numeric",
+ "entries": [
+  {
+   "label": "[1]",
+   "number": 1,
+   "raw": "Jimmy Lei Ba, Jamie Ryan Kiros, and Geoffrey E Hinton. Layer normalization. arXiv preprint arXiv:1607.06450, 2016.",
+   "doi": null,
+   "year": 2016,
+   "pages": null,
+   "title": "",
+   "authors": "Jimmy Lei Ba, Jamie Ryan Kiros, and Geoffrey E Hinton. Layer normalization. arXiv preprint arXiv:1607.06450",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[2]",
+   "number": 2,
+   "raw": "Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Bengio. Neural machine translation by jointly learning to align and translate. CoRR, abs/1409.0473, 2014.",
+   "doi": null,
+   "year": 2014,
+   "pages": null,
+   "title": "",
+   "authors": "Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Bengio. Neural machine translation by jointly learning to align and translate. CoRR, abs/1409.0473",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[3]",
+   "number": 3,
+   "raw": "Denny Britz, Anna Goldie, Minh-Thang Luong, and Quoc V. Le. Massive exploration of neural machine translation architectures. CoRR, abs/1703.03906, 2017.",
+   "doi": null,
+   "year": 2017,
+   "pages": null,
+   "title": "",
+   "authors": "Denny Britz, Anna Goldie, Minh-Thang Luong, and Quoc V. Le. Massive exploration of neural machine translation architectures. CoRR, abs/1703.03906",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "title",
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[4]",
+   "number": 4,
+   "raw": "Jianpeng Cheng, Li Dong, and Mirella Lapata. Long short-term memory-networks for machine reading. arXiv preprint arXiv:1601.06733, 2016. Parser Training WSJ 23 F1 Vinyals & Kaiser el al. (2014)",
+   "doi": null,
+   "year": 2016,
+   "pages": null,
+   "title": "Parser Training WSJ 23 F1 Vinyals & Kaiser el al",
+   "authors": "Jianpeng Cheng, Li Dong, and Mirella Lapata. Long short-term memory-networks for machine reading. arXiv preprint arXiv:1601.06733",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "doi",
+    "pages"
+   ]
+  },
+  {
+   "label": "[37]",
+   "number": 37,
+   "raw": "WSJ only, discriminative 88.3 Petrov et al. (2006) semi-supervised 92.1 Transformer (4 layers) semi-supervised 92.7 Luong et al. (2015) Vinyals & Kaiser, Koo, Petrov, Sutskever, and Hinton. Grammar as a foreign language. In Advances in Neural Information Processing Systems, 2015.",
+   "doi": null,
+   "year": 2006,
+   "pages": null,
+   "title": "semi-supervised 92.1 Transformer (4 layers) semi-supervised 92.7 Luong et al.",
+   "authors": "WSJ only, discriminative 88.3 Petrov et al",
+   "page": 10,
+   "anchor": "p10-b012",
+   "missing": [
+    "doi",
+    "pages"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "sentence": "Our model achieves 28.4 BLEU on the WMT 2014 Englishto-German translation task, improving over the existing best results, including ensembles, by over 2 BLEU.",
+   "style": "author-year",
+   "label": "WMT, 2014",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 1,
+   "anchor": "p01-b017"
+  },
+  {
+   "sentence": "On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the trai",
+   "style": "author-year",
+   "label": "WMT, 2014",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 1,
+   "anchor": "p01-b017"
+  },
+  {
+   "sentence": "31st Conference on Neural Information Processing Systems (NIPS 2017), Long Beach, CA, USA.",
+   "style": "author-year",
+   "label": "NIPS, 2017",
+   "resolved": true,
+   "entry_label": "[16]",
+   "year_match": false,
+   "page": 1,
+   "anchor": "p01-b020"
+  },
+  {
+   "sentence": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and trans",
+   "style": "numeric",
+   "label": "[13]",
+   "resolved": true,
+   "entry_label": "[13]",
+   "page": 2,
+   "anchor": "p02-b002"
+  },
+  {
+   "sentence": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and trans",
+   "style": "numeric",
+   "label": "[7]",
+   "resolved": true,
+   "entry_label": "[7]",
+   "page": 2,
+   "anchor": "p02-b002"
+  }
+ ],
+ "issues": [
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 1,
+   "anchor": "p01-b017",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 1,
+   "anchor": "p01-b017",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "year_mismatch",
+   "severity": "warn",
+   "label": "NIPS, 2017",
+   "anchor": "p01-b020",
+   "detail": "正文年份与文献条目年份不一致"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 7,
+   "anchor": "p07-b007",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 7,
+   "anchor": "p07-b007",
+   "detail": "正文引用了文献表里不存在的条目"
+  }
+ ],
+ "counts": {
+  "entries": 5,
+  "citations": 5
+ }
+}

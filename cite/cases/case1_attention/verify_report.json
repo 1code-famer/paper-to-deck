@@ -1,0 +1,150 @@
+{
+ "refs": "refs.json",
+ "cites": "cites.json",
+ "checks": {
+  "C1_resolve": {
+   "pass": false,
+   "detail": [
+    "WMT, 2014 at p.1 does not resolve to an entry",
+    "WMT, 2014 at p.1 does not resolve to an entry",
+    "WMT, 2014 at p.7 does not resolve to an entry",
+    "WMT, 2014 at p.7 does not resolve to an entry",
+    "WMT, 2014 at p.8 does not resolve to an entry",
+    "WMT, 2014 at p.8 does not resolve to an entry",
+    "WMT, 2014 at p.10 does not resolve to an entry",
+    "August, 2009 at p.11 does not resolve to an entry",
+    "July, 2006 at p.12 does not resolve to an entry",
+    "August, 2013 at p.12 does not resolve to an entry"
+   ],
+   "coverage": 0.9237
+  },
+  "C2_identifiers": {
+   "pass": false,
+   "detail": [
+    "[1]: no title",
+    "[2]: no title",
+    "[3]: no title",
+    "[5]: no title",
+    "[7]: no title",
+    "[9]: no title",
+    "[11]: no title",
+    "[12]: no title",
+    "[13]: no title",
+    "[15]: no title",
+    "[16]: no title",
+    "[17]: no title",
+    "[18]: no title",
+    "[19]: no title",
+    "[20]: no title",
+    "[21]: no title",
+    "[22]: no title",
+    "[25]: no title",
+    "[27]: no title",
+    "[28]: no title",
+    "[30]: no title",
+    "[31]: no title",
+    "[32]: no title",
+    "[34]: no title",
+    "[35]: no year",
+    "[35]: no title",
+    "[36]: no year",
+    "[36]: no title",
+    "[38]: no title",
+    "[39]: no title"
+   ]
+  },
+  "C3_duplicates": {
+   "pass": true,
+   "detail": []
+  },
+  "C4_uncited": {
+   "pass": true,
+   "detail": []
+  },
+  "C5_numbering": {
+   "pass": false,
+   "detail": [
+    "list numbering is not 1..35: [1, 2, 3, 4, 5, 7, 8, 9]",
+    "citation [40] exceeds 35 entries"
+   ]
+  },
+  "C6_styles": {
+   "pass": false,
+   "detail": [
+    "mixed citation styles: {'numeric': 116, 'author-year': 15}"
+   ]
+  },
+  "C7_anchors": {
+   "pass": true,
+   "detail": []
+  },
+  "C8_counts": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "issues": [
+  {
+   "check": "C1_resolve",
+   "detail": [
+    "WMT, 2014 at p.1 does not resolve to an entry",
+    "WMT, 2014 at p.1 does not resolve to an entry",
+    "WMT, 2014 at p.7 does not resolve to an entry",
+    "WMT, 2014 at p.7 does not resolve to an entry",
+    "WMT, 2014 at p.8 does not resolve to an entry",
+    "WMT, 2014 at p.8 does not resolve to an entry",
+    "WMT, 2014 at p.10 does not resolve to an entry",
+    "August, 2009 at p.11 does not resolve to an entry"
+   ],
+   "severity": "soft"
+  },
+  {
+   "check": "C2_identifiers",
+   "detail": [
+    "[1]: no title",
+    "[2]: no title",
+    "[3]: no title",
+    "[5]: no title",
+    "[7]: no title",
+    "[9]: no title",
+    "[11]: no title",
+    "[12]: no title"
+   ],
+   "severity": "soft"
+  },
+  {
+   "check": "C5_numbering",
+   "detail": [
+    "list numbering is not 1..35: [1, 2, 3, 4, 5, 7, 8, 9]",
+    "citation [40] exceeds 35 entries"
+   ],
+   "severity": "soft"
+  },
+  {
+   "check": "C6_styles",
+   "detail": [
+    "mixed citation styles: {'numeric': 116, 'author-year': 15}"
+   ],
+   "severity": "soft"
+  }
+ ],
+ "passed": true,
+ "summary": {
+  "C1_resolve": "fail",
+  "C2_identifiers": "fail",
+  "C3_duplicates": "pass",
+  "C4_uncited": "pass",
+  "C5_numbering": "fail",
+  "C6_styles": "fail",
+  "C7_anchors": "pass",
+  "C8_counts": "pass"
+ },
+ "counts": {
+  "entries": 35,
+  "citations": 131,
+  "resolved": 121,
+  "uncited": 0,
+  "duplicates": 0,
+  "coverage": 0.9237
+ }
+}

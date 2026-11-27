@@ -1,0 +1,794 @@
+{
+ "citations": [
+  {
+   "sentence": "Unlike recent language representation models (Peters et al., 2018a; Radford et al., 2018), BERT is designed to pretrain deep bidirectional representations from unlabeled text by jointly conditioning o",
+   "style": "author-year",
+   "label": "Peters, 2018",
+   "resolved": true,
+   "entry_label": "Semi-supervised sequence",
+   "year_match": true,
+   "page": 1,
+   "anchor": "p01-b005"
+  },
+  {
+   "sentence": "Unlike recent language representation models (Peters et al., 2018a; Radford et al., 2018), BERT is designed to pretrain deep bidirectional representations from unlabeled text by jointly conditioning o",
+   "style": "author-year",
+   "label": "Radford, 2018",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 1,
+   "anchor": "p01-b005"
+  },
+  {
+   "sentence": "Language model pre-training has been shown to be effective for improving many natural language processing tasks (Dai and Le, 2015; Peters et al., 2018a; Radford et al., 2018; Howard and Ruder, 2018).",
+   "style": "author-year",
+   "label": "Le, 2015",
+   "resolved": true,
+   "entry_label": "Triviaqa: A large scale ",
+   "year_match": true,
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "sentence": "Language model pre-training has been shown to be effective for improving many natural language processing tasks (Dai and Le, 2015; Peters et al., 2018a; Radford et al., 2018; Howard and Ruder, 2018).",
+   "style": "author-year",
+   "label": "Peters, 2018",
+   "resolved": true,
+   "entry_label": "Semi-supervised sequence",
+   "year_match": true,
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "sentence": "Language model pre-training has been shown to be effective for improving many natural language processing tasks (Dai and Le, 2015; Peters et al., 2018a; Radford et al., 2018; Howard and Ruder, 2018).",
+   "style": "author-year",
+   "label": "Radford, 2018",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "sentence": "Language model pre-training has been shown to be effective for improving many natural language processing tasks (Dai and Le, 2015; Peters et al., 2018a; Radford et al., 2018; Howard and Ruder, 2018).",
+   "style": "author-year",
+   "label": "Ruder, 2018",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "sentence": "These include sentence-level tasks such as natural language inference (Bowman et al., 2015; Williams et al., 2018) and paraphrasing (Dolan and Brockett, 2005), which aim to predict the relationships b",
+   "style": "author-year",
+   "label": "Bowman, 2015",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "sentence": "These include sentence-level tasks such as natural language inference (Bowman et al., 2015; Williams et al., 2018) and paraphrasing (Dolan and Brockett, 2005), which aim to predict the relationships b",
+   "style": "author-year",
+   "label": "Williams, 2018",
+   "resolved": true,
+   "entry_label": "Neural network acceptabi",
+   "year_match": true,
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "sentence": "These include sentence-level tasks such as natural language inference (Bowman et al., 2015; Williams et al., 2018) and paraphrasing (Dolan and Brockett, 2005), which aim to predict the relationships b",
+   "style": "author-year",
+   "label": "Brockett, 2005",
+   "resolved": true,
+   "entry_label": "ImageNet: A Large-Scale ",
+   "year_match": true,
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "sentence": "These include sentence-level tasks such as natural language inference (Bowman et al., 2015; Williams et al., 2018) and paraphrasing (Dolan and Brockett, 2005), which aim to predict the relationships b",
+   "style": "author-year",
+   "label": "Meulder, 2003",
+   "resolved": true,
+   "entry_label": "Cloze procedure: A new t",
+   "year_match": true,
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "sentence": "These include sentence-level tasks such as natural language inference (Bowman et al., 2015; Williams et al., 2018) and paraphrasing (Dolan and Brockett, 2005), which aim to predict the relationships b",
+   "style": "author-year",
+   "label": "Rajpurkar, 2016",
+   "resolved": true,
+   "entry_label": "Improving language under",
+   "year_match": true,
+   "page": 1,
+   "anchor": "p01-b009"
+  },
+  {
+   "sentence": "The feature-based approach, such as ELMo (Peters et al., 2018a), uses task-speciﬁc architectures that include the pre-trained representations as additional features.",
+   "style": "author-year",
+   "label": "Peters, 2018",
+   "resolved": true,
+   "entry_label": "Semi-supervised sequence",
+   "year_match": true,
+   "page": 1,
+   "anchor": "p01-b010"
+  },
+  {
+   "sentence": "The ﬁne-tuning approach, such as the Generative Pre-trained Transformer (OpenAI GPT) (Radford et al., 2018), introduces minimal task-speciﬁc parameters, and is trained on the downstream tasks by simpl",
+   "style": "author-year",
+   "label": "Radford, 2018",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 1,
+   "anchor": "p01-b010"
+  },
+  {
+   "sentence": "For example, in OpenAI GPT, the authors use a left-toright architecture, where every token can only attend to previous tokens in the self-attention layers of the Transformer (Vaswani et al., 2017).",
+   "style": "author-year",
+   "label": "Vaswani, 2017",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 1,
+   "anchor": "p01-b011"
+  },
+  {
+   "sentence": "BERT alleviates the previously mentioned unidirectionality constraint by using a “masked language model” (MLM) pre-training objective, inspired by the Cloze task (Taylor, 1953).",
+   "style": "author-year",
+   "label": "Taylor, 1953",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 1,
+   "anchor": "p01-b012"
+  },
+  {
+   "sentence": "Learning widely applicable representations of words has been an active area of research for decades, including non-neural (Brown et al., 1992; Ando and Zhang, 2005; Blitzer et al., 2006) and neural (M",
+   "style": "author-year",
+   "label": "Brown, 1992",
+   "resolved": true,
+   "entry_label": "A large annotated corpus",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b008"
+  },
+  {
+   "sentence": "Learning widely applicable representations of words has been an active area of research for decades, including non-neural (Brown et al., 1992; Ando and Zhang, 2005; Blitzer et al., 2006) and neural (M",
+   "style": "author-year",
+   "label": "Zhang, 2005",
+   "resolved": true,
+   "entry_label": "Character-level language",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b008"
+  },
+  {
+   "sentence": "Learning widely applicable representations of words has been an active area of research for decades, including non-neural (Brown et al., 1992; Ando and Zhang, 2005; Blitzer et al., 2006) and neural (M",
+   "style": "author-year",
+   "label": "Blitzer, 2006",
+   "resolved": true,
+   "entry_label": "The ﬁfth PASCAL recogniz",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b008"
+  },
+  {
+   "sentence": "Learning widely applicable representations of words has been an active area of research for decades, including non-neural (Brown et al., 1992; Ando and Zhang, 2005; Blitzer et al., 2006) and neural (M",
+   "style": "author-year",
+   "label": "Mikolov, 2013",
+   "resolved": true,
+   "entry_label": "Skip-thought vectors. In",
+   "year_match": false,
+   "page": 2,
+   "anchor": "p02-b008"
+  },
+  {
+   "sentence": "Learning widely applicable representations of words has been an active area of research for decades, including non-neural (Brown et al., 1992; Ando and Zhang, 2005; Blitzer et al., 2006) and neural (M",
+   "style": "author-year",
+   "label": "Pennington, 2014",
+   "resolved": true,
+   "entry_label": "A decomposable attention",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b008"
+  },
+  {
+   "sentence": "Pre-trained word embeddings are an integral part of modern NLP systems, offering signiﬁcant improvements over embeddings learned from scratch (Turian et al., 2010).",
+   "style": "author-year",
+   "label": "Turian, 2010",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 2,
+   "anchor": "p02-b008"
+  },
+  {
+   "sentence": "To pretrain word embedding vectors, left-to-right language modeling objectives have been used (Mnih and Hinton, 2009), as well as objectives to discriminate correct from incorrect words in left and ri",
+   "style": "author-year",
+   "label": "Hinton, 2009",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 2,
+   "anchor": "p02-b008"
+  },
+  {
+   "sentence": "To pretrain word embedding vectors, left-to-right language modeling objectives have been used (Mnih and Hinton, 2009), as well as objectives to discriminate correct from incorrect words in left and ri",
+   "style": "author-year",
+   "label": "Mikolov, 2013",
+   "resolved": true,
+   "entry_label": "Skip-thought vectors. In",
+   "year_match": false,
+   "page": 2,
+   "anchor": "p02-b008"
+  },
+  {
+   "sentence": "These approaches have been generalized to coarser granularities, such as sentence embeddings (Kiros et al., 2015; Logeswaran and Lee, 2018) or paragraph embeddings (Le and Mikolov, 2014).",
+   "style": "author-year",
+   "label": "Kiros, 2015",
+   "resolved": true,
+   "entry_label": "Triviaqa: A large scale ",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b009"
+  },
+  {
+   "sentence": "These approaches have been generalized to coarser granularities, such as sentence embeddings (Kiros et al., 2015; Logeswaran and Lee, 2018) or paragraph embeddings (Le and Mikolov, 2014).",
+   "style": "author-year",
+   "label": "Lee, 2018",
+   "resolved": true,
+   "entry_label": "The winograd schema chal",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b009"
+  },
+  {
+   "sentence": "These approaches have been generalized to coarser granularities, such as sentence embeddings (Kiros et al., 2015; Logeswaran and Lee, 2018) or paragraph embeddings (Le and Mikolov, 2014).",
+   "style": "author-year",
+   "label": "Mikolov, 2014",
+   "resolved": true,
+   "entry_label": "Skip-thought vectors. In",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b009"
+  },
+  {
+   "sentence": "To train sentence representations, prior work has used objectives to rank candidate next sentences (Jernite et al., 2017; Logeswaran and Lee, 2018), left-to-right generation of next sentence words giv",
+   "style": "author-year",
+   "label": "Jernite, 2017",
+   "resolved": true,
+   "entry_label": "Reinforced mnemonic read",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b009"
+  },
+  {
+   "sentence": "To train sentence representations, prior work has used objectives to rank candidate next sentences (Jernite et al., 2017; Logeswaran and Lee, 2018), left-to-right generation of next sentence words giv",
+   "style": "author-year",
+   "label": "Lee, 2018",
+   "resolved": true,
+   "entry_label": "The winograd schema chal",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b009"
+  },
+  {
+   "sentence": "To train sentence representations, prior work has used objectives to rank candidate next sentences (Jernite et al., 2017; Logeswaran and Lee, 2018), left-to-right generation of next sentence words giv",
+   "style": "author-year",
+   "label": "Kiros, 2015",
+   "resolved": true,
+   "entry_label": "Triviaqa: A large scale ",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b009"
+  },
+  {
+   "sentence": "To train sentence representations, prior work has used objectives to rank candidate next sentences (Jernite et al., 2017; Logeswaran and Lee, 2018), left-to-right generation of next sentence words giv",
+   "style": "author-year",
+   "label": "Hill, 2016",
+   "resolved": true,
+   "entry_label": "Bridging nonlinearities ",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b009"
+  },
+  {
+   "sentence": "ELMo and its predecessor (Peters et al., 2017, 2018a) generalize traditional word embedding research along a different dimension.",
+   "style": "author-year",
+   "label": "Peters, 2017",
+   "resolved": true,
+   "entry_label": "Glove: Global vectors fo",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b010"
+  },
+  {
+   "sentence": "When integrating contextual word embeddings with existing task-speciﬁc architectures, ELMo advances the state of the art for several major NLP benchmarks (Peters et al., 2018a) including question answ",
+   "style": "author-year",
+   "label": "Peters, 2018",
+   "resolved": true,
+   "entry_label": "Semi-supervised sequence",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b010"
+  },
+  {
+   "sentence": "When integrating contextual word embeddings with existing task-speciﬁc architectures, ELMo advances the state of the art for several major NLP benchmarks (Peters et al., 2018a) including question answ",
+   "style": "author-year",
+   "label": "Rajpurkar, 2016",
+   "resolved": true,
+   "entry_label": "Improving language under",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b010"
+  },
+  {
+   "sentence": "When integrating contextual word embeddings with existing task-speciﬁc architectures, ELMo advances the state of the art for several major NLP benchmarks (Peters et al., 2018a) including question answ",
+   "style": "author-year",
+   "label": "Socher, 2013",
+   "resolved": true,
+   "entry_label": "Bidirectional attention ",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b010"
+  },
+  {
+   "sentence": "When integrating contextual word embeddings with existing task-speciﬁc architectures, ELMo advances the state of the art for several major NLP benchmarks (Peters et al., 2018a) including question answ",
+   "style": "author-year",
+   "label": "Meulder, 2003",
+   "resolved": true,
+   "entry_label": "Cloze procedure: A new t",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b010"
+  },
+  {
+   "sentence": "As with the feature-based approaches, the ﬁrst works in this direction only pre-trained word embedding parameters from unlabeled text (Collobert and Weston, 2008).",
+   "style": "author-year",
+   "label": "Weston, 2008",
+   "resolved": true,
+   "entry_label": "Ronan Collobert and Jaso",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b012"
+  },
+  {
+   "sentence": "More recently, sentence or document encoders which produce contextual token representations have been pre-trained from unlabeled text and ﬁne-tuned for a supervised downstream task (Dai and Le, 2015; ",
+   "style": "author-year",
+   "label": "Le, 2015",
+   "resolved": true,
+   "entry_label": "Triviaqa: A large scale ",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b013"
+  },
+  {
+   "sentence": "More recently, sentence or document encoders which produce contextual token representations have been pre-trained from unlabeled text and ﬁne-tuned for a supervised downstream task (Dai and Le, 2015; ",
+   "style": "author-year",
+   "label": "Ruder, 2018",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 2,
+   "anchor": "p02-b013"
+  },
+  {
+   "sentence": "More recently, sentence or document encoders which produce contextual token representations have been pre-trained from unlabeled text and ﬁne-tuned for a supervised downstream task (Dai and Le, 2015; ",
+   "style": "author-year",
+   "label": "Radford, 2018",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 2,
+   "anchor": "p02-b013"
+  },
+  {
+   "sentence": "At least partly due to this advantage, OpenAI GPT (Radford et al., 2018) achieved previously state-of-the-art results on many sentencelevel tasks from the GLUE benchmark (Wang et al., 2018a).",
+   "style": "author-year",
+   "label": "Radford, 2018",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 2,
+   "anchor": "p02-b013"
+  },
+  {
+   "sentence": "At least partly due to this advantage, OpenAI GPT (Radford et al., 2018) achieved previously state-of-the-art results on many sentencelevel tasks from the GLUE benchmark (Wang et al., 2018a).",
+   "style": "author-year",
+   "label": "Wang, 2018",
+   "resolved": true,
+   "entry_label": "Extracting and composing",
+   "year_match": true,
+   "page": 2,
+   "anchor": "p02-b013"
+  },
+  {
+   "sentence": "ing and auto-encoder objectives have been used for pre-training such models (Howard and Ruder, 2018; Radford et al., 2018; Dai and Le, 2015).",
+   "style": "author-year",
+   "label": "Ruder, 2018",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 3,
+   "anchor": "p03-b029"
+  },
+  {
+   "sentence": "ing and auto-encoder objectives have been used for pre-training such models (Howard and Ruder, 2018; Radford et al., 2018; Dai and Le, 2015).",
+   "style": "author-year",
+   "label": "Radford, 2018",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 3,
+   "anchor": "p03-b029"
+  },
+  {
+   "sentence": "ing and auto-encoder objectives have been used for pre-training such models (Howard and Ruder, 2018; Radford et al., 2018; Dai and Le, 2015).",
+   "style": "author-year",
+   "label": "Le, 2015",
+   "resolved": true,
+   "entry_label": "Triviaqa: A large scale ",
+   "year_match": true,
+   "page": 3,
+   "anchor": "p03-b029"
+  },
+  {
+   "sentence": "There has also been work showing effective transfer from supervised tasks with large datasets, such as natural language inference (Conneau et al., 2017) and machine translation (McCann et al., 2017).",
+   "style": "author-year",
+   "label": "Conneau, 2017",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 3,
+   "anchor": "p03-b031"
+  },
+  {
+   "sentence": "There has also been work showing effective transfer from supervised tasks with large datasets, such as natural language inference (Conneau et al., 2017) and machine translation (McCann et al., 2017).",
+   "style": "author-year",
+   "label": "McCann, 2017",
+   "resolved": true,
+   "entry_label": "An efﬁcient framework fo",
+   "year_match": true,
+   "page": 3,
+   "anchor": "p03-b031"
+  },
+  {
+   "sentence": "Computer vision research has also demonstrated the importance of transfer learning from large pre-trained models, where an effective recipe is to ﬁne-tune models pre-trained with ImageNet (Deng et al.",
+   "style": "author-year",
+   "label": "Deng, 2009",
+   "resolved": true,
+   "entry_label": "Semi-supervised sequence",
+   "year_match": true,
+   "page": 3,
+   "anchor": "p03-b031"
+  },
+  {
+   "sentence": "Computer vision research has also demonstrated the importance of transfer learning from large pre-trained models, where an effective recipe is to ﬁne-tune models pre-trained with ImageNet (Deng et al.",
+   "style": "author-year",
+   "label": "Yosinski, 2014",
+   "resolved": true,
+   "entry_label": "Google’s neural machine ",
+   "year_match": true,
+   "page": 3,
+   "anchor": "p03-b031"
+  },
+  {
+   "sentence": "We use WordPiece embeddings (Wu et al., 2016) with a 30,000 token vocabulary.",
+   "style": "author-year",
+   "label": "Wu, 2016",
+   "resolved": true,
+   "entry_label": "A broad-coverage challen",
+   "year_match": true,
+   "page": 4,
+   "anchor": "p04-b002"
+  },
+  {
+   "sentence": "We refer to this procedure as a “masked LM” (MLM), although it is often referred to as a Cloze task in the literature (Taylor, 1953).",
+   "style": "author-year",
+   "label": "Taylor, 1953",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 4,
+   "anchor": "p04-b008"
+  },
+  {
+   "sentence": "In contrast to denoising auto-encoders (Vincent et al., 2008), we only predict the masked words rather than reconstructing the entire input.",
+   "style": "author-year",
+   "label": "Vincent, 2008",
+   "resolved": true,
+   "entry_label": "Attention is all you nee",
+   "year_match": true,
+   "page": 4,
+   "anchor": "p04-b008"
+  },
+  {
+   "sentence": "For the pre-training corpus we use the BooksCorpus (800M words) (Zhu et al., 2015) and English Wikipedia (2,500M words).",
+   "style": "author-year",
+   "label": "Zhu, 2015",
+   "resolved": true,
+   "entry_label": "Triviaqa: A large scale ",
+   "year_match": true,
+   "page": 5,
+   "anchor": "p05-b007"
+  },
+  {
+   "sentence": "It is critical to use a document-level corpus rather than a shufﬂed sentence-level corpus such as the Billion Word Benchmark (Chelba et al., 2013) in order to extract long contiguous sequences.",
+   "style": "author-year",
+   "label": "Chelba, 2013",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 5,
+   "anchor": "p05-b007"
+  },
+  {
+   "sentence": "The General Language Understanding Evaluation (GLUE) benchmark (Wang et al., 2018a) is a collection of diverse natural language understanding tasks.",
+   "style": "author-year",
+   "label": "Wang, 2018",
+   "resolved": true,
+   "entry_label": "Extracting and composing",
+   "year_match": true,
+   "page": 5,
+   "anchor": "p05-b016"
+  },
+  {
+   "sentence": "The Stanford Question Answering Dataset (SQuAD v1.1) is a collection of 100k crowdsourced question/answer pairs (Rajpurkar et al., 2016).",
+   "style": "author-year",
+   "label": "Rajpurkar, 2016",
+   "resolved": true,
+   "entry_label": "Improving language under",
+   "year_match": true,
+   "page": 6,
+   "anchor": "p06-b006"
+  },
+  {
+   "sentence": "Table 2 shows top leaderboard entries as well as results from top published systems (Seo et al., 2017; Clark and Gardner, 2018; Peters et al., 2018a; Hu et al., 2018).",
+   "style": "author-year",
+   "label": "Seo, 2017",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 6,
+   "anchor": "p06-b013"
+  },
+  {
+   "sentence": "Table 2 shows top leaderboard entries as well as results from top published systems (Seo et al., 2017; Clark and Gardner, 2018; Peters et al., 2018a; Hu et al., 2018).",
+   "style": "author-year",
+   "label": "Gardner, 2018",
+   "resolved": true,
+   "entry_label": "Quora question pairs. Ch",
+   "year_match": true,
+   "page": 6,
+   "anchor": "p06-b013"
+  },
+  {
+   "sentence": "Table 2 shows top leaderboard entries as well as results from top published systems (Seo et al., 2017; Clark and Gardner, 2018; Peters et al., 2018a; Hu et al., 2018).",
+   "style": "author-year",
+   "label": "Peters, 2018",
+   "resolved": true,
+   "entry_label": "Semi-supervised sequence",
+   "year_match": true,
+   "page": 6,
+   "anchor": "p06-b013"
+  },
+  {
+   "sentence": "Table 2 shows top leaderboard entries as well as results from top published systems (Seo et al., 2017; Clark and Gardner, 2018; Peters et al., 2018a; Hu et al., 2018).",
+   "style": "author-year",
+   "label": "Hu, 2018",
+   "resolved": true,
+   "entry_label": "Universal language model",
+   "year_match": true,
+   "page": 6,
+   "anchor": "p06-b013"
+  },
+  {
+   "sentence": "We therefore use modest data augmentation in our system by ﬁrst ﬁne-tuning on TriviaQA (Joshi et al., 2017) befor ﬁne-tuning on SQuAD.",
+   "style": "author-year",
+   "label": "Joshi, 2017",
+   "resolved": true,
+   "entry_label": "Discourse-based objectiv",
+   "year_match": true,
+   "page": 6,
+   "anchor": "p06-b013"
+  },
+  {
+   "sentence": "The results compared to prior leaderboard entries and top published work (Sun et al., 2018; Wang et al., 2018b) are shown in Table 3, excluding systems that use BERT as one of their components.",
+   "style": "author-year",
+   "label": "Sun, 2018",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 7,
+   "anchor": "p07-b022"
+  },
+  {
+   "sentence": "The results compared to prior leaderboard entries and top published work (Sun et al., 2018; Wang et al., 2018b) are shown in Table 3, excluding systems that use BERT as one of their components.",
+   "style": "author-year",
+   "label": "Wang, 2018",
+   "resolved": true,
+   "entry_label": "Extracting and composing",
+   "year_match": true,
+   "page": 7,
+   "anchor": "p07-b022"
+  },
+  {
+   "sentence": "The Situations With Adversarial Generations (SWAG) dataset contains 113k sentence-pair completion examples that evaluate grounded commonsense inference (Zellers et al., 2018).",
+   "style": "author-year",
+   "label": "Zellers, 2018",
+   "resolved": true,
+   "entry_label": "QANet: Combining local c",
+   "year_match": true,
+   "page": 7,
+   "anchor": "p07-b024"
+  },
+  {
+   "sentence": "(2017) is (L=6, H=1024, A=16) with 100M parameters for the encoder, and the largest Transformer we have found in the literature is (L=64, H=512, A=2) with 235M parameters (Al-Rfou et al., 2018).",
+   "style": "author-year",
+   "label": "Al-Rfou, 2018",
+   "resolved": true,
+   "entry_label": "Contextual string embedd",
+   "year_match": true,
+   "page": 8,
+   "anchor": "p08-b015"
+  },
+  {
+   "sentence": "In this section, we compare the two approaches by applying BERT to the CoNLL-2003 Named Entity Recognition (NER) task (Tjong Kim Sang and De Meulder, 2003).",
+   "style": "author-year",
+   "label": "Meulder, 2003",
+   "resolved": true,
+   "entry_label": "Cloze procedure: A new t",
+   "year_match": true,
+   "page": 9,
+   "anchor": "p09-b004"
+  },
+  {
+   "sentence": "ELMo (Peters et al., 2018a) 95.7 92.2 CVT (Clark et al., 2018) - 92.6 CSE (Akbik et al., 2018) - 93.1",
+   "style": "author-year",
+   "label": "Peters, 2018",
+   "resolved": true,
+   "entry_label": "Semi-supervised sequence",
+   "year_match": true,
+   "page": 9,
+   "anchor": "p09-b010"
+  },
+  {
+   "sentence": "ELMo (Peters et al., 2018a) 95.7 92.2 CVT (Clark et al., 2018) - 92.6 CSE (Akbik et al., 2018) - 93.1",
+   "style": "author-year",
+   "label": "Clark, 2018",
+   "resolved": true,
+   "entry_label": "Quora question pairs. Ch",
+   "year_match": true,
+   "page": 9,
+   "anchor": "p09-b010"
+  },
+  {
+   "sentence": "ELMo (Peters et al., 2018a) 95.7 92.2 CVT (Clark et al., 2018) - 92.6 CSE (Akbik et al., 2018) - 93.1",
+   "style": "author-year",
+   "label": "Akbik, 2018",
+   "resolved": true,
+   "entry_label": "Alan Akbik, Duncan Blyth",
+   "year_match": true,
+   "page": 9,
+   "anchor": "p09-b010"
+  },
+  {
+   "sentence": "We use a gelu activation (Hendrycks and Gimpel, 2016) rather than the standard relu, following OpenAI GPT.",
+   "style": "author-year",
+   "label": "Gimpel, 2016",
+   "resolved": true,
+   "entry_label": "Maskgan: Better text gen",
+   "year_match": true,
+   "page": 13,
+   "anchor": "p13-b039"
+  },
+  {
+   "sentence": "MNLI Multi-Genre Natural Language Inference is a large-scale, crowdsourced entailment classiﬁ- cation task (Williams et al., 2018).",
+   "style": "author-year",
+   "label": "Williams, 2018",
+   "resolved": true,
+   "entry_label": "Neural network acceptabi",
+   "year_match": true,
+   "page": 14,
+   "anchor": "p14-b016"
+  },
+  {
+   "sentence": "QQP Quora Question Pairs is a binary classiﬁ- cation task where the goal is to determine if two questions asked on Quora are semantically equivalent (Chen et al., 2018).",
+   "style": "author-year",
+   "label": "Chen, 2018",
+   "resolved": true,
+   "entry_label": "One billion word benchma",
+   "year_match": true,
+   "page": 14,
+   "anchor": "p14-b017"
+  },
+  {
+   "sentence": "QNLI Question Natural Language Inference is a version of the Stanford Question Answering Dataset (Rajpurkar et al., 2016) which has been converted to a binary classiﬁcation task (Wang et al., 2018a).",
+   "style": "author-year",
+   "label": "Rajpurkar, 2016",
+   "resolved": true,
+   "entry_label": "Improving language under",
+   "year_match": true,
+   "page": 14,
+   "anchor": "p14-b018"
+  },
+  {
+   "sentence": "QNLI Question Natural Language Inference is a version of the Stanford Question Answering Dataset (Rajpurkar et al., 2016) which has been converted to a binary classiﬁcation task (Wang et al., 2018a).",
+   "style": "author-year",
+   "label": "Wang, 2018",
+   "resolved": true,
+   "entry_label": "Extracting and composing",
+   "year_match": true,
+   "page": 14,
+   "anchor": "p14-b018"
+  },
+  {
+   "sentence": "SST-2 The Stanford Sentiment Treebank is a binary single-sentence classiﬁcation task consisting of sentences extracted from movie reviews with human annotations of their sentiment (Socher et al., 2013",
+   "style": "author-year",
+   "label": "Socher, 2013",
+   "resolved": true,
+   "entry_label": "Bidirectional attention ",
+   "year_match": true,
+   "page": 15,
+   "anchor": "p15-b043"
+  },
+  {
+   "sentence": "CoLA The Corpus of Linguistic Acceptability is a binary single-sentence classiﬁcation task, where the goal is to predict whether an English sentence is linguistically “acceptable” or not (Warstadt et ",
+   "style": "author-year",
+   "label": "Warstadt, 2018",
+   "resolved": false,
+   "entry_label": null,
+   "year_match": false,
+   "page": 15,
+   "anchor": "p15-b044"
+  },
+  {
+   "sentence": "STS-B The Semantic Textual Similarity Benchmark is a collection of sentence pairs drawn from news headlines and other sources (Cer et al., 2017).",
+   "style": "author-year",
+   "label": "Cer, 2017",
+   "resolved": true,
+   "entry_label": "Class-based n-gram model",
+   "year_match": true,
+   "page": 15,
+   "anchor": "p15-b045"
+  },
+  {
+   "sentence": "for whether the sentences in the pair are semantically equivalent (Dolan and Brockett, 2005).",
+   "style": "author-year",
+   "label": "Brockett, 2005",
+   "resolved": true,
+   "entry_label": "ImageNet: A Large-Scale ",
+   "year_match": true,
+   "page": 15,
+   "anchor": "p15-b061"
+  },
+  {
+   "sentence": "RTE Recognizing Textual Entailment is a binary entailment task similar to MNLI, but with much less training data (Bentivogli et al., 2009).14",
+   "style": "author-year",
+   "label": "Bentivogli, 2009",
+   "resolved": true,
+   "entry_label": "A framework for learning",
+   "year_match": true,
+   "page": 15,
+   "anchor": "p15-b062"
+  },
+  {
+   "sentence": "WNLI Winograd NLI is a small natural language inference dataset (Levesque et al., 2011).",
+   "style": "author-year",
+   "label": "Levesque, 2011",
+   "resolved": true,
+   "entry_label": "Distributed rep- resenta",
+   "year_match": true,
+   "page": 15,
+   "anchor": "p15-b063"
+  }
+ ]
+}

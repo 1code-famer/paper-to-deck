@@ -1,0 +1,479 @@
+{
+ "issues": [
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Radford, 2018",
+   "page": 1,
+   "anchor": "p01-b005",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Radford, 2018",
+   "page": 1,
+   "anchor": "p01-b009",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Ruder, 2018",
+   "page": 1,
+   "anchor": "p01-b009",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Bowman, 2015",
+   "page": 1,
+   "anchor": "p01-b009",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Radford, 2018",
+   "page": 1,
+   "anchor": "p01-b010",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Vaswani, 2017",
+   "page": 1,
+   "anchor": "p01-b011",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Taylor, 1953",
+   "page": 1,
+   "anchor": "p01-b012",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "year_mismatch",
+   "severity": "warn",
+   "label": "Mikolov, 2013",
+   "anchor": "p02-b008",
+   "detail": "正文年份与文献条目年份不一致"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Turian, 2010",
+   "page": 2,
+   "anchor": "p02-b008",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Hinton, 2009",
+   "page": 2,
+   "anchor": "p02-b008",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "year_mismatch",
+   "severity": "warn",
+   "label": "Mikolov, 2013",
+   "anchor": "p02-b008",
+   "detail": "正文年份与文献条目年份不一致"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Ruder, 2018",
+   "page": 2,
+   "anchor": "p02-b013",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Radford, 2018",
+   "page": 2,
+   "anchor": "p02-b013",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Radford, 2018",
+   "page": 2,
+   "anchor": "p02-b013",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Ruder, 2018",
+   "page": 3,
+   "anchor": "p03-b029",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Radford, 2018",
+   "page": 3,
+   "anchor": "p03-b029",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Conneau, 2017",
+   "page": 3,
+   "anchor": "p03-b031",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Taylor, 1953",
+   "page": 4,
+   "anchor": "p04-b008",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Chelba, 2013",
+   "page": 5,
+   "anchor": "p05-b007",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Seo, 2017",
+   "page": 6,
+   "anchor": "p06-b013",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Sun, 2018",
+   "page": 7,
+   "anchor": "p07-b022",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "Warstadt, 2018",
+   "page": 15,
+   "anchor": "p15-b044",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Alan Akbik, Duncan Blyth",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Contextual string embedd",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Character-level language",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "A framework for learning",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "The ﬁfth PASCAL recogniz",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "A large annotated corpus",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Class-based n-gram model",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "One billion word benchma",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Quora question pairs. Ch",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Simple and effective mul",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Ronan Collobert and Jaso",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "A uniﬁed architecture fo",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Semi-supervised sequence",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "ImageNet: A Large-Scale ",
+   "page": 10,
+   "detail": "缺字段：doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Maskgan: Better text gen",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Bridging nonlinearities ",
+   "page": 10,
+   "detail": "缺字段：doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Universal language model",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Reinforced mnemonic read",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Discourse-based objectiv",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Triviaqa: A large scale ",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Skip-thought vectors. In",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Distributed rep- resenta",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "The winograd schema chal",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "An efﬁcient framework fo",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Learned in translation: ",
+   "page": 10,
+   "detail": "缺字段：doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Distributed representati",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "A scal- able hierarchica",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "A decomposable attention",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Glove: Global vectors fo",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Semi-supervised sequence",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Improving language under",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Squad: 100,000+ question",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Bidirectional attention ",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Cloze procedure: A new t",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Word representations: A ",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Attention is all you nee",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Extracting and composing",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Neural network acceptabi",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "A broad-coverage challen",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Google’s neural machine ",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "How transferable are fea",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "QANet: Combining local c",
+   "page": 10,
+   "detail": "缺字段：doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "Aligning books and movie",
+   "page": 10,
+   "detail": "缺字段：doi"
+  }
+ ]
+}

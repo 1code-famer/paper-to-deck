@@ -1,0 +1,348 @@
+{
+ "issues": [
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 1,
+   "anchor": "p01-b017",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 1,
+   "anchor": "p01-b017",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "year_mismatch",
+   "severity": "warn",
+   "label": "NIPS, 2017",
+   "anchor": "p01-b020",
+   "detail": "正文年份与文献条目年份不一致"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 7,
+   "anchor": "p07-b007",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 7,
+   "anchor": "p07-b007",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 8,
+   "anchor": "p08-b016",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 8,
+   "anchor": "p08-b017",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "WMT, 2014",
+   "page": 10,
+   "anchor": "p10-b007",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "August, 2009",
+   "page": 11,
+   "anchor": "p11-b019",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "July, 2006",
+   "page": 12,
+   "anchor": "p12-b010",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "year_mismatch",
+   "severity": "warn",
+   "label": "Systems, 2015",
+   "anchor": "p12-b025",
+   "detail": "正文年份与文献条目年份不一致"
+  },
+  {
+   "type": "dangling_citation",
+   "severity": "error",
+   "label": "August, 2013",
+   "page": 12,
+   "anchor": "p12-b031",
+   "detail": "正文引用了文献表里不存在的条目"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[1]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[2]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[3]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[4]",
+   "page": 10,
+   "detail": "缺字段：doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[37]",
+   "page": 10,
+   "detail": "缺字段：doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[29]",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[40]",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[8]",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[5]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[7]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[9]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[11]",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[12]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[13]",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[15]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[16]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[17]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[18]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[19]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[20]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[21]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[22]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[24]",
+   "page": 10,
+   "detail": "缺字段：doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[25]",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[27]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[28]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[30]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[31]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[32]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[33]",
+   "page": 10,
+   "detail": "缺字段：doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[34]",
+   "page": 10,
+   "detail": "缺字段：title、doi"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[35]",
+   "page": 10,
+   "detail": "缺字段：year、title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[36]",
+   "page": 10,
+   "detail": "缺字段：year、title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[38]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "missing_fields",
+   "severity": "info",
+   "label": "[39]",
+   "page": 10,
+   "detail": "缺字段：title、doi、pages"
+  },
+  {
+   "type": "numbering_gap",
+   "severity": "error",
+   "detail": "编号不连续，缺 [6, 10, 14, 23, 26]"
+  }
+ ]
+}
