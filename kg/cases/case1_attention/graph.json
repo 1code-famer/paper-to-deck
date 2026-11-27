@@ -1,0 +1,800 @@
+{
+ "schema": "paper-kg/v1",
+ "entity_types": [
+  "author",
+  "dataset",
+  "method",
+  "metric",
+  "result",
+  "task"
+ ],
+ "relation_types": [
+  "causes",
+  "evaluated_on",
+  "outperforms",
+  "part_of",
+  "reports_metric",
+  "uses"
+ ],
+ "nodes": [
+  {
+   "id": "N0001",
+   "label": "Attention Is All You Need",
+   "type": "result",
+   "surface_forms": [
+    {
+     "form": "Attention Is All You Need",
+     "page": 1,
+     "anchor": "p01-b002"
+    }
+   ],
+   "merge_basis": "paper_title_block"
+  },
+  {
+   "id": "N0002",
+   "label": "Ashish Vaswani",
+   "type": "author",
+   "surface_forms": [
+    {
+     "form": "Ashish Vaswani",
+     "page": 1,
+     "anchor": "p01-b004"
+    }
+   ],
+   "merge_basis": "paper_author_line"
+  },
+  {
+   "id": "N0003",
+   "label": "Noam Shazeer",
+   "type": "author",
+   "surface_forms": [
+    {
+     "form": "Noam Shazeer",
+     "page": 1,
+     "anchor": "p01-b005"
+    }
+   ],
+   "merge_basis": "paper_author_line"
+  },
+  {
+   "id": "N0004",
+   "label": "Google Research",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Llion Jones∗ Google Research llion@google.com",
+     "page": 1,
+     "anchor": "p01-b008"
+    },
+    {
+     "form": "Niki Parmar∗ Google Research nikip@google.com",
+     "page": 1,
+     "anchor": "p01-b011"
+    },
+    {
+     "form": "Jakob Uszkoreit∗ Google Research usz@google.com",
+     "page": 1,
+     "anchor": "p01-b012"
+    },
+    {
+     "form": "‡Work performed while at Google Research",
+     "page": 1,
+     "anchor": "p01-b019"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0005",
+   "label": "USA",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "USA",
+     "page": 1,
+     "anchor": "p01-b020"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0006",
+   "label": "ByteNet",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "linearly for ConvS2S and logarithmically for ByteNet",
+     "page": 2,
+     "anchor": "p02-b007"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0007",
+   "label": "The Transformer",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "the Transformer this is",
+     "page": 2,
+     "anchor": "p02-b007"
+    },
+    {
+     "form": "The Transformer follows this overall architecture",
+     "page": 3,
+     "anchor": "p03-b002"
+    },
+    {
+     "form": "The Transformer",
+     "page": 5,
+     "anchor": "p05-b014"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0008",
+   "label": "Self-attention",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Self-attention has been",
+     "page": 2,
+     "anchor": "p02-b008"
+    },
+    {
+     "form": "relying entirely on self-attention to compute",
+     "page": 2,
+     "anchor": "p02-b010"
+    },
+    {
+     "form": "g stacked self-attention",
+     "page": 3,
+     "anchor": "p03-b002"
+    },
+    {
+     "form": "• The encoder contains self-attention layers",
+     "page": 5,
+     "anchor": "p05-b016"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0009",
+   "label": "Transformer",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Transformer (base model) 27.3 38.1 3.3 · 1018",
+     "page": 8,
+     "anchor": "p08-b010"
+    },
+    {
+     "form": "the big transformer model (Transformer (big) in Table 2)",
+     "page": 8,
+     "anchor": "p08-b016"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0010",
+   "label": "WMT 2014",
+   "type": "dataset",
+   "surface_forms": [
+    {
+     "form": "WMT 2014",
+     "page": 8,
+     "anchor": "p08-b016"
+    }
+   ],
+   "merge_basis": "dataset_lexicon"
+  },
+  {
+   "id": "N0011",
+   "label": "English-to-French",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "The Transformer (big) model trained for English-to-French",
+     "page": 8,
+     "anchor": "p08-b017"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0012",
+   "label": "Pdrop",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "dropout rate Pdrop = 0.1",
+     "page": 8,
+     "anchor": "p08-b017"
+    }
+   ],
+   "merge_basis": "verb_object_phrase"
+  },
+  {
+   "id": "N0013",
+   "label": "English-to-German",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "performance on English-to-German translation on the",
+     "page": 8,
+     "anchor": "p08-b021"
+    },
+    {
+     "form": "from the English-to-German base translation model",
+     "page": 9,
+     "anchor": "p09-b014"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0014",
+   "label": "RNN",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "RNN sequence-to-sequence models have not been able to",
+     "page": 9,
+     "anchor": "p09-b012"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0015",
+   "label": "BLEU",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "BLEU params steps (dev) (dev) ×106",
+     "page": 9,
+     "anchor": "p09-b015"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0016",
+   "label": "Recurrent",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "replacing the recurrent layers most commonly",
+     "page": 10,
+     "anchor": "p10-b006"
+    },
+    {
+     "form": "of gated recurrent neural networks on sequence modeling",
+     "page": 11,
+     "anchor": "p11-b006"
+    },
+    {
+     "form": "Generating sequences with recurrent neural networks",
+     "page": 11,
+     "anchor": "p11-b011"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0017",
+   "label": "Hinton",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Geoffrey E Hinton",
+     "page": 10,
+     "anchor": "p10-b012"
+    },
+    {
+     "form": "Geoffrey Hinton",
+     "page": 12,
+     "anchor": "p12-b015"
+    },
+    {
+     "form": "Hinton",
+     "page": 12,
+     "anchor": "p12-b024"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0018",
+   "label": "Yoshua Bengio",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Yoshua Bengio",
+     "page": 10,
+     "anchor": "p10-b014"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0019",
+   "label": "Neural",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Neural machine translation by jointly",
+     "page": 10,
+     "anchor": "p10-b014"
+    },
+    {
+     "form": "Neural machine translation in linear time",
+     "page": 11,
+     "anchor": "p11-b027"
+    },
+    {
+     "form": "based neural machine translation",
+     "page": 11,
+     "anchor": "p11-b038"
+    },
+    {
+     "form": "Neural machine translation of rare words",
+     "page": 12,
+     "anchor": "p12-b013"
+    },
+    {
+     "form": "neural networks: The sparsely-gated mixture-of-experts layer",
+     "page": 12,
+     "anchor": "p12-b016"
+    },
+    {
+     "form": "to prevent neural networks from overfitting",
+     "page": 12,
+     "anchor": "p12-b018"
+    },
+    {
+     "form": "Sequence to sequence learning with neural",
+     "page": 12,
+     "anchor": "p12-b022"
+    },
+    {
+     "form": "fast-forward connections for neural machine translation",
+     "page": 12,
+     "anchor": "p12-b029"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0020",
+   "label": "Quoc",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Quoc V",
+     "page": 10,
+     "anchor": "p10-b016"
+    },
+    {
+     "form": "Quoc VV Le",
+     "page": 12,
+     "anchor": "p12-b022"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0021",
+   "label": "Kaiser",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "F1 Vinyals & Kaiser el al",
+     "page": 10,
+     "anchor": "p10-b020"
+    },
+    {
+     "form": "(2006) [26] semi-supervised 92.1 Vinyals & Kaiser el al",
+     "page": 10,
+     "anchor": "p10-b020"
+    },
+    {
+     "form": "[16] Łukasz Kaiser and Samy Bengio",
+     "page": 11,
+     "anchor": "p11-b022"
+    },
+    {
+     "form": "Lukasz Kaiser",
+     "page": 11,
+     "anchor": "p11-b035"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0022",
+   "label": "Deep",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Deep learning with depthwise separable convolutions",
+     "page": 11,
+     "anchor": "p11-b003"
+    },
+    {
+     "form": "Deep residual learning for im-",
+     "page": 11,
+     "anchor": "p11-b012"
+    },
+    {
+     "form": "A deep reinforced model for abstractive",
+     "page": 12,
+     "anchor": "p12-b007"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0023",
+   "label": "Sepp Hochreiter",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "[13] Sepp Hochreiter and Jürgen Schmidhuber",
+     "page": 11,
+     "anchor": "p11-b016"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0024",
+   "label": "Yonghui Wu",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Yonghui Wu",
+     "page": 11,
+     "anchor": "p11-b020"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0025",
+   "label": "Ilya Sutskever",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "[17] Łukasz Kaiser and Ilya Sutskever",
+     "page": 11,
+     "anchor": "p11-b024"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0026",
+   "label": "LSTM",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Factorization tricks for LSTM networks",
+     "page": 11,
+     "anchor": "p11-b031"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0027",
+   "label": "Jakob Uszkoreit",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Jakob Uszkoreit",
+     "page": 12,
+     "anchor": "p12-b005"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  }
+ ],
+ "edges": [
+  {
+   "id": "E0001",
+   "source": "N0002",
+   "relation": "part_of",
+   "target": "N0001",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 1,
+    "anchor": "p01-b004",
+    "quote": "Ashish Vaswani∗"
+   },
+   "evidence_strength": "metadata"
+  },
+  {
+   "id": "E0002",
+   "source": "N0003",
+   "relation": "part_of",
+   "target": "N0001",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 1,
+    "anchor": "p01-b005",
+    "quote": "Noam Shazeer∗"
+   },
+   "evidence_strength": "metadata"
+  },
+  {
+   "id": "E0003",
+   "source": "N0007",
+   "relation": "uses",
+   "target": "N0008",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 3,
+    "anchor": "p03-b002",
+    "quote": "The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively"
+   },
+   "evidence_strength": "direct"
+  },
+  {
+   "id": "E0004",
+   "source": "N0009",
+   "relation": "evaluated_on",
+   "target": "N0010",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 8,
+    "anchor": "p08-b016",
+    "quote": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4"
+   },
+   "evidence_strength": "direct"
+  },
+  {
+   "id": "E0005",
+   "source": "N0009",
+   "relation": "outperforms",
+   "target": "N0001",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 8,
+    "anchor": "p08-b016",
+    "quote": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4"
+   },
+   "evidence_strength": "direct"
+  },
+  {
+   "id": "E0006",
+   "source": "N0011",
+   "relation": "uses",
+   "target": "N0012",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 8,
+    "anchor": "p08-b017",
+    "quote": "The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0.1, instead of 0.3"
+   },
+   "evidence_strength": "direct"
+  }
+ ],
+ "merge_log": [
+  {
+   "node": "N0004",
+   "merged": "Niki Parmar∗ Google Research nikip@google.com",
+   "into": "Google Research",
+   "basis": "surface_form_same_norm_key",
+   "page": 1
+  },
+  {
+   "node": "N0004",
+   "merged": "Jakob Uszkoreit∗ Google Research usz@google.com",
+   "into": "Google Research",
+   "basis": "surface_form_same_norm_key",
+   "page": 1
+  },
+  {
+   "node": "N0004",
+   "merged": "‡Work performed while at Google Research",
+   "into": "Google Research",
+   "basis": "surface_form_same_norm_key",
+   "page": 1
+  },
+  {
+   "node": "N0008",
+   "merged": "relying entirely on self-attention to compute",
+   "into": "Self-attention",
+   "basis": "surface_form_same_norm_key",
+   "page": 2
+  },
+  {
+   "node": "N0007",
+   "merged": "The Transformer follows this overall architecture",
+   "into": "The Transformer",
+   "basis": "surface_form_same_norm_key",
+   "page": 3
+  },
+  {
+   "node": "N0008",
+   "merged": "g stacked self-attention",
+   "into": "Self-attention",
+   "basis": "surface_form_same_norm_key",
+   "page": 3
+  },
+  {
+   "node": "N0007",
+   "merged": "The Transformer",
+   "into": "The Transformer",
+   "basis": "surface_form_same_norm_key",
+   "page": 5
+  },
+  {
+   "node": "N0008",
+   "merged": "• The encoder contains self-attention layers",
+   "into": "Self-attention",
+   "basis": "surface_form_same_norm_key",
+   "page": 5
+  },
+  {
+   "node": "N0009",
+   "merged": "the big transformer model (Transformer (big) in Table 2)",
+   "into": "Transformer",
+   "basis": "surface_form_same_norm_key",
+   "page": 8
+  },
+  {
+   "node": "N0013",
+   "merged": "from the English-to-German base translation model",
+   "into": "English-to-German",
+   "basis": "surface_form_same_norm_key",
+   "page": 9
+  },
+  {
+   "node": "N0021",
+   "merged": "(2006) [26] semi-supervised 92.1 Vinyals & Kaiser el al",
+   "into": "Kaiser",
+   "basis": "surface_form_same_norm_key",
+   "page": 10
+  },
+  {
+   "node": "N0016",
+   "merged": "of gated recurrent neural networks on sequence modeling",
+   "into": "Recurrent",
+   "basis": "surface_form_same_norm_key",
+   "page": 11
+  },
+  {
+   "node": "N0016",
+   "merged": "Generating sequences with recurrent neural networks",
+   "into": "Recurrent",
+   "basis": "surface_form_same_norm_key",
+   "page": 11
+  },
+  {
+   "node": "N0022",
+   "merged": "Deep residual learning for im-",
+   "into": "Deep",
+   "basis": "surface_form_same_norm_key",
+   "page": 11
+  },
+  {
+   "node": "N0021",
+   "merged": "[16] Łukasz Kaiser and Samy Bengio",
+   "into": "Kaiser",
+   "basis": "surface_form_same_norm_key",
+   "page": 11
+  },
+  {
+   "node": "N0019",
+   "merged": "Neural machine translation in linear time",
+   "into": "Neural",
+   "basis": "surface_form_same_norm_key",
+   "page": 11
+  },
+  {
+   "node": "N0021",
+   "merged": "Lukasz Kaiser",
+   "into": "Kaiser",
+   "basis": "surface_form_same_norm_key",
+   "page": 11
+  },
+  {
+   "node": "N0019",
+   "merged": "based neural machine translation",
+   "into": "Neural",
+   "basis": "surface_form_same_norm_key",
+   "page": 11
+  },
+  {
+   "node": "N0022",
+   "merged": "A deep reinforced model for abstractive",
+   "into": "Deep",
+   "basis": "surface_form_same_norm_key",
+   "page": 12
+  },
+  {
+   "node": "N0019",
+   "merged": "Neural machine translation of rare words",
+   "into": "Neural",
+   "basis": "surface_form_same_norm_key",
+   "page": 12
+  },
+  {
+   "node": "N0017",
+   "merged": "Geoffrey Hinton",
+   "into": "Hinton",
+   "basis": "surface_form_same_norm_key",
+   "page": 12
+  },
+  {
+   "node": "N0019",
+   "merged": "neural networks: The sparsely-gated mixture-of-experts layer",
+   "into": "Neural",
+   "basis": "surface_form_same_norm_key",
+   "page": 12
+  },
+  {
+   "node": "N0019",
+   "merged": "to prevent neural networks from overfitting",
+   "into": "Neural",
+   "basis": "surface_form_same_norm_key",
+   "page": 12
+  },
+  {
+   "node": "N0020",
+   "merged": "Quoc VV Le",
+   "into": "Quoc",
+   "basis": "surface_form_same_norm_key",
+   "page": 12
+  },
+  {
+   "node": "N0019",
+   "merged": "Sequence to sequence learning with neural",
+   "into": "Neural",
+   "basis": "surface_form_same_norm_key",
+   "page": 12
+  },
+  {
+   "node": "N0017",
+   "merged": "Hinton",
+   "into": "Hinton",
+   "basis": "surface_form_same_norm_key",
+   "page": 12
+  },
+  {
+   "node": "N0019",
+   "merged": "fast-forward connections for neural machine translation",
+   "into": "Neural",
+   "basis": "surface_form_same_norm_key",
+   "page": 12
+  }
+ ],
+ "conflicts": [],
+ "paper": {
+  "title": "Attention Is All You Need",
+  "paper_id": "pdf:attention",
+  "pages": 15,
+  "extended_from": "graph.json"
+ },
+ "stats": {
+  "clauses_seen": 327,
+  "skipped": 281,
+  "nodes": 27,
+  "edges": 6,
+  "merges": 27,
+  "conflicts": 0
+ },
+ "status": "ok"
+}

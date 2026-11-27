@@ -1,0 +1,36 @@
+@prefix kg: <https://example.org/kg/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+kg:N0001 a kg:result ; rdfs:label "Attention Is All You Need" .
+kg:N0002 a kg:author ; rdfs:label "Ashish Vaswani" .
+kg:N0003 a kg:author ; rdfs:label "Noam Shazeer" .
+kg:N0004 a kg:method ; rdfs:label "Google Research" .
+kg:N0005 a kg:method ; rdfs:label "USA" .
+kg:N0006 a kg:method ; rdfs:label "ByteNet" .
+kg:N0007 a kg:method ; rdfs:label "The Transformer" .
+kg:N0008 a kg:method ; rdfs:label "Self-attention" .
+kg:N0009 a kg:method ; rdfs:label "Transformer" .
+kg:N0010 a kg:dataset ; rdfs:label "WMT 2014" .
+kg:N0011 a kg:method ; rdfs:label "English-to-French" .
+kg:N0012 a kg:method ; rdfs:label "Pdrop" .
+kg:N0013 a kg:method ; rdfs:label "English-to-German" .
+kg:N0014 a kg:method ; rdfs:label "RNN" .
+kg:N0015 a kg:method ; rdfs:label "BLEU" .
+kg:N0016 a kg:method ; rdfs:label "Recurrent" .
+kg:N0017 a kg:method ; rdfs:label "Hinton" .
+kg:N0018 a kg:method ; rdfs:label "Yoshua Bengio" .
+kg:N0019 a kg:method ; rdfs:label "Neural" .
+kg:N0020 a kg:method ; rdfs:label "Quoc" .
+kg:N0021 a kg:method ; rdfs:label "Kaiser" .
+kg:N0022 a kg:method ; rdfs:label "Deep" .
+kg:N0023 a kg:method ; rdfs:label "Sepp Hochreiter" .
+kg:N0024 a kg:method ; rdfs:label "Yonghui Wu" .
+kg:N0025 a kg:method ; rdfs:label "Ilya Sutskever" .
+kg:N0026 a kg:method ; rdfs:label "LSTM" .
+kg:N0027 a kg:method ; rdfs:label "Jakob Uszkoreit" .
+kg:N0002 kg:part_of kg:N0001 ; kg:evidence "p.1 p01-b004" .
+kg:N0003 kg:part_of kg:N0001 ; kg:evidence "p.1 p01-b005" .
+kg:N0007 kg:uses kg:N0008 ; kg:evidence "p.3 p03-b002" .
+kg:N0009 kg:evaluated_on kg:N0010 ; kg:evidence "p.8 p08-b016" .
+kg:N0009 kg:outperforms kg:N0001 ; kg:evidence "p.8 p08-b016" .
+kg:N0011 kg:uses kg:N0012 ; kg:evidence "p.8 p08-b017" .

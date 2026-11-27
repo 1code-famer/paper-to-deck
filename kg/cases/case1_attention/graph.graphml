@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <key id="label" for="node" attr.name="label" attr.type="string"/>
+  <key id="type" for="node" attr.name="type" attr.type="string"/>
+  <key id="evidence" for="edge" attr.name="evidence" attr.type="string"/>
+  <graph id="paper-kg" edgedefault="directed">
+    <node id="N0001"><data key="label">Attention Is All You Need</data><data key="type">result</data></node>
+    <node id="N0002"><data key="label">Ashish Vaswani</data><data key="type">author</data></node>
+    <node id="N0003"><data key="label">Noam Shazeer</data><data key="type">author</data></node>
+    <node id="N0004"><data key="label">Google Research</data><data key="type">method</data></node>
+    <node id="N0005"><data key="label">USA</data><data key="type">method</data></node>
+    <node id="N0006"><data key="label">ByteNet</data><data key="type">method</data></node>
+    <node id="N0007"><data key="label">The Transformer</data><data key="type">method</data></node>
+    <node id="N0008"><data key="label">Self-attention</data><data key="type">method</data></node>
+    <node id="N0009"><data key="label">Transformer</data><data key="type">method</data></node>
+    <node id="N0010"><data key="label">WMT 2014</data><data key="type">dataset</data></node>
+    <node id="N0011"><data key="label">English-to-French</data><data key="type">method</data></node>
+    <node id="N0012"><data key="label">Pdrop</data><data key="type">method</data></node>
+    <node id="N0013"><data key="label">English-to-German</data><data key="type">method</data></node>
+    <node id="N0014"><data key="label">RNN</data><data key="type">method</data></node>
+    <node id="N0015"><data key="label">BLEU</data><data key="type">method</data></node>
+    <node id="N0016"><data key="label">Recurrent</data><data key="type">method</data></node>
+    <node id="N0017"><data key="label">Hinton</data><data key="type">method</data></node>
+    <node id="N0018"><data key="label">Yoshua Bengio</data><data key="type">method</data></node>
+    <node id="N0019"><data key="label">Neural</data><data key="type">method</data></node>
+    <node id="N0020"><data key="label">Quoc</data><data key="type">method</data></node>
+    <node id="N0021"><data key="label">Kaiser</data><data key="type">method</data></node>
+    <node id="N0022"><data key="label">Deep</data><data key="type">method</data></node>
+    <node id="N0023"><data key="label">Sepp Hochreiter</data><data key="type">method</data></node>
+    <node id="N0024"><data key="label">Yonghui Wu</data><data key="type">method</data></node>
+    <node id="N0025"><data key="label">Ilya Sutskever</data><data key="type">method</data></node>
+    <node id="N0026"><data key="label">LSTM</data><data key="type">method</data></node>
+    <node id="N0027"><data key="label">Jakob Uszkoreit</data><data key="type">method</data></node>
+    <edge id="E0001" source="N0002" target="N0001"><data key="evidence">p.1 p01-b004 part_of</data></edge>
+    <edge id="E0002" source="N0003" target="N0001"><data key="evidence">p.1 p01-b005 part_of</data></edge>
+    <edge id="E0003" source="N0007" target="N0008"><data key="evidence">p.3 p03-b002 uses</data></edge>
+    <edge id="E0004" source="N0009" target="N0010"><data key="evidence">p.8 p08-b016 evaluated_on</data></edge>
+    <edge id="E0005" source="N0009" target="N0001"><data key="evidence">p.8 p08-b016 outperforms</data></edge>
+    <edge id="E0006" source="N0011" target="N0012"><data key="evidence">p.8 p08-b017 uses</data></edge>
+  </graph>
+</graphml>

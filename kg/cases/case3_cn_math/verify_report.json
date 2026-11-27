@@ -1,0 +1,71 @@
+{
+ "graph": "graph.json",
+ "checks": {
+  "K1_node_anchor": {
+   "pass": true,
+   "detail": []
+  },
+  "K2_surface": {
+   "pass": true,
+   "detail": []
+  },
+  "K3_topology": {
+   "pass": true,
+   "detail": []
+  },
+  "K4_edge_evidence": {
+   "pass": true,
+   "detail": []
+  },
+  "K5_identity": {
+   "pass": true,
+   "detail": []
+  },
+  "K6_exports": {
+   "pass": true,
+   "detail": []
+  },
+  "K7_queries": {
+   "pass": true,
+   "detail": []
+  },
+  "K8_merges": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "issues": [],
+ "passed": true,
+ "summary": {
+  "K1_node_anchor": "pass",
+  "K2_surface": "pass",
+  "K3_topology": "pass",
+  "K4_edge_evidence": "pass",
+  "K5_identity": "pass",
+  "K6_exports": "pass",
+  "K7_queries": "pass",
+  "K8_merges": "pass"
+ },
+ "counts": {
+  "nodes": 1,
+  "edges": 0,
+  "types": {
+   "author": 0,
+   "dataset": 0,
+   "method": 0,
+   "metric": 0,
+   "result": 1,
+   "task": 0
+  },
+  "relations": {
+   "causes": 0,
+   "evaluated_on": 0,
+   "outperforms": 0,
+   "part_of": 0,
+   "reports_metric": 0,
+   "uses": 0
+  },
+  "merges": 0,
+  "conflicts": 0
+ }
+}

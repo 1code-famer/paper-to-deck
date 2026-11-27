@@ -1,0 +1,277 @@
+{
+ "schema": "paper-kg-queries/v1",
+ "graph": "graph.json",
+ "paper": {
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+  "paper_id": "pdf:bert",
+  "pages": 16,
+  "extended_from": "graph.json"
+ },
+ "queries": [
+  {
+   "id": "Q1",
+   "name": "评估覆盖",
+   "question": "某个方法在哪些数据集/任务上被评估过？",
+   "answer_count": 9,
+   "answers": [
+    {
+     "method": "BERT",
+     "dataset_or_task": "GLUE",
+     "edge": "E0007",
+     "strength": "direct",
+     "evidence": "p.1 [p01-b007]",
+     "quote": "It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement)"
+    },
+    {
+     "method": "BERT",
+     "dataset_or_task": "SQUAD",
+     "edge": "E0008",
+     "strength": "direct",
+     "evidence": "p.1 [p01-b007]",
+     "quote": "It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement)"
+    },
+    {
+     "method": "Appendix",
+     "dataset_or_task": "GLUE",
+     "edge": "E0011",
+     "strength": "direct",
+     "evidence": "p.5 [p05-b016]",
+     "quote": "Detailed descriptions of GLUE datasets are included in Appendix B.1"
+    },
+    {
+     "method": "BERT",
+     "dataset_or_task": "MNLI",
+     "edge": "E0014",
+     "strength": "direct",
+     "evidence": "p.6 [p06-b004]",
+     "quote": "For the largest and most widely reported GLUE task, MNLI, BERT obtains a 4.6% absolute accuracy improvement"
+    },
+    {
+     "method": "BERTLARGE",
+     "dataset_or_task": "GLUE",
+     "edge": "E0015",
+     "strength": "direct",
+     "evidence": "p.6 [p06-b004]",
+     "quote": "On the ofﬁcial GLUE leaderboard10, BERTLARGE obtains a score of 80.5, compared to OpenAI GPT"
+    },
+    {
+     "method": "BERTLARGE",
+     "dataset_or_task": "TriviaQA",
+     "edge": "E0018",
+     "strength": "direct",
+     "evidence": "p.7 [p07-b004]",
+     "quote": "Ours BERTBASE (Single) 80.8 88.5 - - BERTLARGE (Single) 84.1 90.9 - - BERTLARGE (Ensemble) 85.8 91.8 - - BERTLARGE (Sgl.+TriviaQA) 84.2 91.1 85.1 91.8 BERTLARGE"
+    },
+    {
+     "method": "BERT",
+     "dataset_or_task": "QNLI",
+     "edge": "E0019",
+     "strength": "direct",
+     "evidence": "p.8 [p08-b009]",
+     "quote": "In Table 5, we show that removing NSP hurts performance signiﬁcantly on QNLI, MNLI, and SQuAD 1.1"
+    },
+    {
+     "method": "The GLUE",
+     "dataset_or_task": "GLUE",
+     "edge": "E0020",
+     "strength": "direct",
+     "evidence": "p.8 [p08-b011]",
+     "quote": "The BiLSTM hurts performance on the GLUE tasks"
+    },
+    {
+     "method": "Machine",
+     "dataset_or_task": "SQUAD",
+     "edge": "E0021",
+     "strength": "direct",
+     "evidence": "p.11 [p11-b032]",
+     "quote": "Squad: 100,000+ questions for machine comprehension of text"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "Q2",
+   "name": "指标取值",
+   "question": "该指标上报了哪些数值，来源分别是哪里？",
+   "answer_count": 1,
+   "answers": [
+    {
+     "method": "BERT",
+     "metric": "accuracy on GLUE",
+     "value": {
+      "number": 4.6,
+      "unit": "%"
+     },
+     "edge": "E0009",
+     "evidence": "p.1 [p01-b007]",
+     "quote": "It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement)"
+    }
+   ],
+   "conflicts": [],
+   "status": "ok"
+  },
+  {
+   "id": "Q3",
+   "name": "比较关系",
+   "question": "这个方法优于哪些对象？",
+   "answer_count": 3,
+   "answers": [
+    {
+     "method": "BERTLARGE",
+     "outperforms": "BERT: Pre-training of Deep Bidirectional Transformers for",
+     "edge": "E0013",
+     "evidence": "p.6 [p06-b004]",
+     "quote": "Both BERTBASE and BERTLARGE outperform all systems on all tasks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy improvement over th"
+    },
+    {
+     "method": "BERTLARGE",
+     "outperforms": "BERTBASE",
+     "edge": "E0016",
+     "evidence": "p.6 [p06-b004]",
+     "quote": "We ﬁnd that BERTLARGE signiﬁcantly outperforms BERTBASE across all tasks, especially those with very little training data"
+    },
+    {
+     "method": "Single",
+     "outperforms": "Ensemble",
+     "edge": "E0017",
+     "evidence": "p.6 [p06-b014]",
+     "quote": "In fact, our single BERT model outperforms the top ensemble system in terms of F1 score"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "Q4",
+   "name": "证据强度",
+   "question": "哪些关系证据不足或悬空，不能当作结论？",
+   "answer_count": 26,
+   "answers": [
+    {
+     "edge": "E0001",
+     "relation": "part_of",
+     "why": "证据为间接推断（indirect）",
+     "evidence": "p.1 [p01-b002]"
+    },
+    {
+     "edge": "E0002",
+     "relation": "part_of",
+     "why": "证据为间接推断（indirect）",
+     "evidence": "p.1 [p01-b003]"
+    },
+    {
+     "edge": "E0003",
+     "relation": "part_of",
+     "why": "证据为间接推断（indirect）",
+     "evidence": "p.1 [p01-b003]"
+    },
+    {
+     "edge": "E0004",
+     "relation": "part_of",
+     "why": "证据为间接推断（indirect）",
+     "evidence": "p.1 [p01-b003]"
+    },
+    {
+     "edge": "E0005",
+     "relation": "part_of",
+     "why": "证据为间接推断（indirect）",
+     "evidence": "p.1 [p01-b003]"
+    },
+    {
+     "edge": "E0006",
+     "relation": "part_of",
+     "why": "证据为间接推断（indirect）",
+     "evidence": "p.1 [p01-b003]"
+    },
+    {
+     "node": "N0012",
+     "label": "Transformers",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0013",
+     "label": "NLP",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0014",
+     "label": "Given",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0015",
+     "label": "Embeddings",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0017",
+     "label": "OpenAI GPT",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0020",
+     "label": "SEP",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0021",
+     "label": "Masked LM",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0022",
+     "label": "LM",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0023",
+     "label": "MASK",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0024",
+     "label": "Ti",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0026",
+     "label": "NLI",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0027",
+     "label": "NSP",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0028",
+     "label": "Logeswaran",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0029",
+     "label": "Dev",
+     "why": "孤立节点，没有任何边"
+    }
+   ],
+   "status": "ok"
+  }
+ ],
+ "summary": {
+  "Q1": {
+   "count": 9,
+   "status": "ok"
+  },
+  "Q2": {
+   "count": 1,
+   "status": "ok"
+  },
+  "Q3": {
+   "count": 3,
+   "status": "ok"
+  },
+  "Q4": {
+   "count": 26,
+   "status": "ok"
+  }
+ }
+}

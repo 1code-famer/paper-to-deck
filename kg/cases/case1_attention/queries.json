@@ -1,0 +1,183 @@
+{
+ "schema": "paper-kg-queries/v1",
+ "graph": "graph.json",
+ "paper": {
+  "title": "Attention Is All You Need",
+  "paper_id": "pdf:attention",
+  "pages": 15,
+  "extended_from": "graph.json"
+ },
+ "queries": [
+  {
+   "id": "Q1",
+   "name": "评估覆盖",
+   "question": "某个方法在哪些数据集/任务上被评估过？",
+   "answer_count": 1,
+   "answers": [
+    {
+     "method": "Transformer",
+     "dataset_or_task": "WMT 2014",
+     "edge": "E0004",
+     "strength": "direct",
+     "evidence": "p.8 [p08-b016]",
+     "quote": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (in"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "Q2",
+   "name": "指标取值",
+   "question": "该指标上报了哪些数值，来源分别是哪里？",
+   "answer_count": 0,
+   "answers": [],
+   "conflicts": [],
+   "status": "no_answer"
+  },
+  {
+   "id": "Q3",
+   "name": "比较关系",
+   "question": "这个方法优于哪些对象？",
+   "answer_count": 1,
+   "answers": [
+    {
+     "method": "Transformer",
+     "outperforms": "Attention Is All You Need",
+     "edge": "E0005",
+     "evidence": "p.8 [p08-b016]",
+     "quote": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (in"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "Q4",
+   "name": "证据强度",
+   "question": "哪些关系证据不足或悬空，不能当作结论？",
+   "answer_count": 20,
+   "answers": [
+    {
+     "edge": "E0001",
+     "relation": "part_of",
+     "why": "证据为间接推断（indirect）",
+     "evidence": "p.1 [p01-b004]"
+    },
+    {
+     "edge": "E0002",
+     "relation": "part_of",
+     "why": "证据为间接推断（indirect）",
+     "evidence": "p.1 [p01-b005]"
+    },
+    {
+     "node": "N0004",
+     "label": "Google Research",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0005",
+     "label": "USA",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0006",
+     "label": "ByteNet",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0013",
+     "label": "English-to-German",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0014",
+     "label": "RNN",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0015",
+     "label": "BLEU",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0016",
+     "label": "Recurrent",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0017",
+     "label": "Hinton",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0018",
+     "label": "Yoshua Bengio",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0019",
+     "label": "Neural",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0020",
+     "label": "Quoc",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0021",
+     "label": "Kaiser",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0022",
+     "label": "Deep",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0023",
+     "label": "Sepp Hochreiter",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0024",
+     "label": "Yonghui Wu",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0025",
+     "label": "Ilya Sutskever",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0026",
+     "label": "LSTM",
+     "why": "孤立节点，没有任何边"
+    },
+    {
+     "node": "N0027",
+     "label": "Jakob Uszkoreit",
+     "why": "孤立节点，没有任何边"
+    }
+   ],
+   "status": "ok"
+  }
+ ],
+ "summary": {
+  "Q1": {
+   "count": 1,
+   "status": "ok"
+  },
+  "Q2": {
+   "count": 0,
+   "status": "no_answer"
+  },
+  "Q3": {
+   "count": 1,
+   "status": "ok"
+  },
+  "Q4": {
+   "count": 20,
+   "status": "ok"
+  }
+ }
+}

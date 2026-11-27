@@ -1,0 +1,89 @@
+@prefix kg: <https://example.org/kg/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+kg:N0001 a kg:result ; rdfs:label "BERT: Pre-training of Deep Bidirectional Transformers for" .
+kg:N0002 a kg:author ; rdfs:label "Language Understanding" .
+kg:N0003 a kg:author ; rdfs:label "Jacob Devlin" .
+kg:N0004 a kg:author ; rdfs:label "Wei Chang" .
+kg:N0005 a kg:author ; rdfs:label "Kenton Lee" .
+kg:N0006 a kg:author ; rdfs:label "Kristina Toutanova" .
+kg:N0007 a kg:author ; rdfs:label "Google AI" .
+kg:N0008 a kg:method ; rdfs:label "BERT" .
+kg:N0009 a kg:dataset ; rdfs:label "GLUE" .
+kg:N0010 a kg:dataset ; rdfs:label "SQUAD" .
+kg:N0011 a kg:metric ; rdfs:label "accuracy on GLUE" .
+kg:N0012 a kg:method ; rdfs:label "Transformers" .
+kg:N0013 a kg:method ; rdfs:label "NLP" .
+kg:N0014 a kg:method ; rdfs:label "Given" .
+kg:N0015 a kg:method ; rdfs:label "Embeddings" .
+kg:N0016 a kg:method ; rdfs:label "SAME" .
+kg:N0017 a kg:method ; rdfs:label "OpenAI GPT" .
+kg:N0018 a kg:method ; rdfs:label "WordPiece" .
+kg:N0019 a kg:method ; rdfs:label "Single" .
+kg:N0020 a kg:method ; rdfs:label "SEP" .
+kg:N0021 a kg:method ; rdfs:label "Masked LM" .
+kg:N0022 a kg:method ; rdfs:label "LM" .
+kg:N0023 a kg:method ; rdfs:label "MASK" .
+kg:N0024 a kg:method ; rdfs:label "Ti" .
+kg:N0025 a kg:method ; rdfs:label "Appendix" .
+kg:N0026 a kg:method ; rdfs:label "NLI" .
+kg:N0027 a kg:method ; rdfs:label "NSP" .
+kg:N0028 a kg:method ; rdfs:label "Logeswaran" .
+kg:N0029 a kg:method ; rdfs:label "Dev" .
+kg:N0030 a kg:method ; rdfs:label "BERTLARGE" .
+kg:N0031 a kg:dataset ; rdfs:label "MNLI" .
+kg:N0032 a kg:method ; rdfs:label "BERTBASE" .
+kg:N0033 a kg:method ; rdfs:label "In Section" .
+kg:N0034 a kg:method ; rdfs:label "RH" .
+kg:N0035 a kg:method ; rdfs:label "Ensemble" .
+kg:N0036 a kg:dataset ; rdfs:label "TriviaQA" .
+kg:N0037 a kg:method ; rdfs:label "CLS" .
+kg:N0038 a kg:method ; rdfs:label "Human" .
+kg:N0039 a kg:method ; rdfs:label "BiLSTM" .
+kg:N0040 a kg:dataset ; rdfs:label "QNLI" .
+kg:N0041 a kg:method ; rdfs:label "The GLUE" .
+kg:N0042 a kg:method ; rdfs:label "LTR" .
+kg:N0043 a kg:method ; rdfs:label "Zhang" .
+kg:N0044 a kg:method ; rdfs:label "PASCAL" .
+kg:N0045 a kg:method ; rdfs:label "Computational Linguistics" .
+kg:N0046 a kg:method ; rdfs:label "Christopher Potts" .
+kg:N0047 a kg:method ; rdfs:label "Christopher Clark" .
+kg:N0048 a kg:method ; rdfs:label "Christopher" .
+kg:N0049 a kg:method ; rdfs:label "Semi-supervised" .
+kg:N0050 a kg:method ; rdfs:label "Williams" .
+kg:N0051 a kg:method ; rdfs:label "Dai" .
+kg:N0052 a kg:method ; rdfs:label "Howard" .
+kg:N0053 a kg:method ; rdfs:label "Xipeng Qiu" .
+kg:N0054 a kg:method ; rdfs:label "Machine" .
+kg:N0055 a kg:method ; rdfs:label "Sanja Fidler" .
+kg:N0056 a kg:method ; rdfs:label "Conference" .
+kg:N0057 a kg:method ; rdfs:label "Ido Dagan" .
+kg:N0058 a kg:method ; rdfs:label "Luke Zettlemoyer" .
+kg:N0059 a kg:method ; rdfs:label "Cloze" .
+kg:N0060 a kg:method ; rdfs:label "Tjong Kim Sang" .
+kg:N0061 a kg:method ; rdfs:label "Yoshua Bengio" .
+kg:N0062 a kg:method ; rdfs:label "Bowman" .
+kg:N0063 a kg:method ; rdfs:label "Samuel" .
+kg:N0064 a kg:method ; rdfs:label "Quoc" .
+kg:N0065 a kg:method ; rdfs:label "Natural Language Processing" .
+kg:N0002 kg:part_of kg:N0001 ; kg:evidence "p.1 p01-b002" .
+kg:N0003 kg:part_of kg:N0001 ; kg:evidence "p.1 p01-b003" .
+kg:N0004 kg:part_of kg:N0001 ; kg:evidence "p.1 p01-b003" .
+kg:N0005 kg:part_of kg:N0001 ; kg:evidence "p.1 p01-b003" .
+kg:N0006 kg:part_of kg:N0001 ; kg:evidence "p.1 p01-b003" .
+kg:N0007 kg:part_of kg:N0001 ; kg:evidence "p.1 p01-b003" .
+kg:N0008 kg:evaluated_on kg:N0009 ; kg:evidence "p.1 p01-b007" .
+kg:N0008 kg:evaluated_on kg:N0010 ; kg:evidence "p.1 p01-b007" .
+kg:N0008 kg:reports_metric kg:N0011 ; kg:evidence "p.1 p01-b007" .
+kg:N0008 kg:uses kg:N0018 ; kg:evidence "p.4 p04-b002" .
+kg:N0025 kg:evaluated_on kg:N0009 ; kg:evidence "p.5 p05-b016" .
+kg:N0008 kg:uses kg:N0016 ; kg:evidence "p.6 p06-b003" .
+kg:N0030 kg:outperforms kg:N0001 ; kg:evidence "p.6 p06-b004" .
+kg:N0008 kg:evaluated_on kg:N0031 ; kg:evidence "p.6 p06-b004" .
+kg:N0030 kg:evaluated_on kg:N0009 ; kg:evidence "p.6 p06-b004" .
+kg:N0030 kg:outperforms kg:N0032 ; kg:evidence "p.6 p06-b004" .
+kg:N0019 kg:outperforms kg:N0035 ; kg:evidence "p.6 p06-b014" .
+kg:N0030 kg:evaluated_on kg:N0036 ; kg:evidence "p.7 p07-b004" .
+kg:N0008 kg:evaluated_on kg:N0040 ; kg:evidence "p.8 p08-b009" .
+kg:N0041 kg:evaluated_on kg:N0009 ; kg:evidence "p.8 p08-b011" .
+kg:N0054 kg:evaluated_on kg:N0010 ; kg:evidence "p.11 p11-b032" .

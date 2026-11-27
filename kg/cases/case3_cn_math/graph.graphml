@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <key id="label" for="node" attr.name="label" attr.type="string"/>
+  <key id="type" for="node" attr.name="type" attr.type="string"/>
+  <key id="evidence" for="edge" attr.name="evidence" attr.type="string"/>
+  <graph id="paper-kg" edgedefault="directed">
+    <node id="N0001"><data key="label">复数项级数收敛 实部级数 虚部收数都收敛</data><data key="type">result</data></node>
+  </graph>
+</graphml>

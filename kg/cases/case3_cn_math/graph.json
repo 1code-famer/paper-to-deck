@@ -1,0 +1,52 @@
+{
+ "schema": "paper-kg/v1",
+ "entity_types": [
+  "author",
+  "dataset",
+  "method",
+  "metric",
+  "result",
+  "task"
+ ],
+ "relation_types": [
+  "causes",
+  "evaluated_on",
+  "outperforms",
+  "part_of",
+  "reports_metric",
+  "uses"
+ ],
+ "nodes": [
+  {
+   "id": "N0001",
+   "label": "复数项级数收敛 实部级数 虚部收数都收敛",
+   "type": "result",
+   "surface_forms": [
+    {
+     "form": "复数项级数收敛 实部级数 虚部收数都收敛",
+     "page": 1,
+     "anchor": "p01-b001"
+    }
+   ],
+   "merge_basis": "paper_title_block"
+  }
+ ],
+ "edges": [],
+ "merge_log": [],
+ "conflicts": [],
+ "paper": {
+  "title": "复数项级数收敛 实部级数 虚部收数都收敛",
+  "paper_id": "pdf:26-27复变函数与积分变换作业第4章2班",
+  "pages": 5,
+  "extended_from": "graph.json"
+ },
+ "stats": {
+  "clauses_seen": 44,
+  "skipped": 44,
+  "nodes": 1,
+  "edges": 0,
+  "merges": 0,
+  "conflicts": 0
+ },
+ "status": "no_edges"
+}

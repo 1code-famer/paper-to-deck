@@ -1,0 +1,1905 @@
+{
+ "schema": "paper-kg/v1",
+ "entity_types": [
+  "author",
+  "dataset",
+  "method",
+  "metric",
+  "result",
+  "task"
+ ],
+ "relation_types": [
+  "causes",
+  "evaluated_on",
+  "outperforms",
+  "part_of",
+  "reports_metric",
+  "uses"
+ ],
+ "nodes": [
+  {
+   "id": "N0001",
+   "label": "BERT: Pre-training of Deep Bidirectional Transformers for",
+   "type": "result",
+   "surface_forms": [
+    {
+     "form": "BERT: Pre-training of Deep Bidirectional Transformers for",
+     "page": 1,
+     "anchor": "p01-b001"
+    }
+   ],
+   "merge_basis": "paper_title_block"
+  },
+  {
+   "id": "N0002",
+   "label": "Language Understanding",
+   "type": "author",
+   "surface_forms": [
+    {
+     "form": "Language Understanding",
+     "page": 1,
+     "anchor": "p01-b002"
+    }
+   ],
+   "merge_basis": "paper_author_line"
+  },
+  {
+   "id": "N0003",
+   "label": "Jacob Devlin",
+   "type": "author",
+   "surface_forms": [
+    {
+     "form": "Jacob Devlin",
+     "page": 1,
+     "anchor": "p01-b003"
+    }
+   ],
+   "merge_basis": "paper_author_line"
+  },
+  {
+   "id": "N0004",
+   "label": "Wei Chang",
+   "type": "author",
+   "surface_forms": [
+    {
+     "form": "Wei Chang",
+     "page": 1,
+     "anchor": "p01-b003"
+    }
+   ],
+   "merge_basis": "paper_author_line"
+  },
+  {
+   "id": "N0005",
+   "label": "Kenton Lee",
+   "type": "author",
+   "surface_forms": [
+    {
+     "form": "Kenton Lee",
+     "page": 1,
+     "anchor": "p01-b003"
+    }
+   ],
+   "merge_basis": "paper_author_line"
+  },
+  {
+   "id": "N0006",
+   "label": "Kristina Toutanova",
+   "type": "author",
+   "surface_forms": [
+    {
+     "form": "Kristina Toutanova",
+     "page": 1,
+     "anchor": "p01-b003"
+    }
+   ],
+   "merge_basis": "paper_author_line"
+  },
+  {
+   "id": "N0007",
+   "label": "Google AI",
+   "type": "author",
+   "surface_forms": [
+    {
+     "form": "Google AI",
+     "page": 1,
+     "anchor": "p01-b003"
+    }
+   ],
+   "merge_basis": "paper_author_line"
+  },
+  {
+   "id": "N0008",
+   "label": "BERT",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "BERT: Pre-training of Deep Bidirectional Transformers for",
+     "page": 1,
+     "anchor": "p01-b001"
+    },
+    {
+     "form": "BERT is designed to pretrain deep bidirectional",
+     "page": 1,
+     "anchor": "p01-b005"
+    },
+    {
+     "form": "BERT is conceptually simple and empirically powerful",
+     "page": 1,
+     "anchor": "p01-b007"
+    },
+    {
+     "form": "BERT",
+     "page": 1,
+     "anchor": "p01-b007"
+    },
+    {
+     "form": "BERT is the ﬁrst ﬁnetuning based",
+     "page": 2,
+     "anchor": "p02-b003"
+    },
+    {
+     "form": "the input token sequence to BERT",
+     "page": 4,
+     "anchor": "p04-b001"
+    },
+    {
+     "form": "we pre-train BERT",
+     "page": 4,
+     "anchor": "p04-b005"
+    },
+    {
+     "form": "BERT instead",
+     "page": 5,
+     "anchor": "p05-b009"
+    },
+    {
+     "form": "BERT by evaluating two pretraining objectives",
+     "page": 8,
+     "anchor": "p08-b007"
+    },
+    {
+     "form": "All of the BERT results presented so far have",
+     "page": 9,
+     "anchor": "p09-b003"
+    },
+    {
+     "form": "without ﬁne-tuning any parameters of BERT",
+     "page": 9,
+     "anchor": "p09-b017"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0009",
+   "label": "GLUE",
+   "type": "dataset",
+   "surface_forms": [
+    {
+     "form": "GLUE",
+     "page": 1,
+     "anchor": "p01-b007"
+    },
+    {
+     "form": "Results on selected GLUE tasks are",
+     "page": 8,
+     "anchor": "p08-b015"
+    },
+    {
+     "form": "Glue: A multi-task benchmark and analysis platform",
+     "page": 11,
+     "anchor": "p11-b049"
+    }
+   ],
+   "merge_basis": "dataset_lexicon"
+  },
+  {
+   "id": "N0010",
+   "label": "SQUAD",
+   "type": "dataset",
+   "surface_forms": [
+    {
+     "form": "SQUAD",
+     "page": 1,
+     "anchor": "p01-b007"
+    },
+    {
+     "form": "SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute",
+     "page": 1,
+     "anchor": "p01-b007"
+    },
+    {
+     "form": "large drops on MRPC and SQuAD",
+     "page": 8,
+     "anchor": "p08-b009"
+    }
+   ],
+   "merge_basis": "dataset_lexicon"
+  },
+  {
+   "id": "N0011",
+   "label": "accuracy on GLUE",
+   "type": "metric",
+   "surface_forms": [
+    {
+     "form": "80.5%",
+     "page": 1,
+     "anchor": "p01-b007"
+    },
+    {
+     "form": "4.6%",
+     "page": 6,
+     "anchor": "p06-b004"
+    }
+   ],
+   "merge_basis": "numeric_measure_with_unit",
+   "synthesized": true,
+   "slot": "accuracy on GLUE"
+  },
+  {
+   "id": "N0012",
+   "label": "Transformers",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "which allows us to pretrain a deep bidirectional Transformer",
+     "page": 2,
+     "anchor": "p02-b001"
+    },
+    {
+     "form": "is a multi-layer bidirectional Transformer encoder",
+     "page": 3,
+     "anchor": "p03-b036"
+    },
+    {
+     "form": "the BERT Transformer",
+     "page": 3,
+     "anchor": "p03-b039"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0013",
+   "label": "NLP",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "the art for eleven NLP tasks",
+     "page": 2,
+     "anchor": "p02-b004"
+    },
+    {
+     "form": "a broad set of NLP tasks",
+     "page": 9,
+     "anchor": "p09-b020"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0014",
+   "label": "Given",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "left-to-right generation of next sentence words given a",
+     "page": 2,
+     "anchor": "p02-b009"
+    },
+    {
+     "form": "Given a question and a passage from",
+     "page": 6,
+     "anchor": "p06-b006"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0015",
+   "label": "Embeddings",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "embedding research along a different dimension",
+     "page": 2,
+     "anchor": "p02-b010"
+    },
+    {
+     "form": "Edog Eis Ecute E[SEP] Token Embeddings",
+     "page": 5,
+     "anchor": "p05-b002"
+    },
+    {
+     "form": "EA EA EA EA Segment Embeddings",
+     "page": 5,
+     "anchor": "p05-b003"
+    },
+    {
+     "form": "E2 E3 E4 E5 Position Embeddings",
+     "page": 5,
+     "anchor": "p05-b004"
+    },
+    {
+     "form": "generic context embedding with bidirectional LSTM",
+     "page": 11,
+     "anchor": "p11-b014"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0016",
+   "label": "SAME",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "initialized with the same pre-trained parameters",
+     "page": 3,
+     "anchor": "p03-b033"
+    },
+    {
+     "form": "same pre-trained checkpoint",
+     "page": 6,
+     "anchor": "p06-b003"
+    },
+    {
+     "form": "g exactly the same pretraining data",
+     "page": 8,
+     "anchor": "p08-b007"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0017",
+   "label": "OpenAI GPT",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "as OpenAI GPT for comparison purposes",
+     "page": 3,
+     "anchor": "p03-b039"
+    },
+    {
+     "form": "59.1 59.2 OpenAI GPT - 78.0",
+     "page": 7,
+     "anchor": "p07-b017"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0018",
+   "label": "WordPiece",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "WordPiece embeddings (Wu et al",
+     "page": 4,
+     "anchor": "p04-b002"
+    },
+    {
+     "form": "case-preserving WordPiece model",
+     "page": 9,
+     "anchor": "p09-b004"
+    }
+   ],
+   "merge_basis": "verb_object_phrase"
+  },
+  {
+   "id": "N0019",
+   "label": "Single",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Sentence pairs are packed together into a single sequence",
+     "page": 4,
+     "anchor": "p04-b002"
+    },
+    {
+     "form": "our single BERT model",
+     "page": 6,
+     "anchor": "p06-b014"
+    },
+    {
+     "form": "Published BiDAF+ELMo (Single) - 85.6 - 85.8 R.M",
+     "page": 7,
+     "anchor": "p07-b003"
+    },
+    {
+     "form": "74.9 SLQA+ (Single) - 71.4 74.4",
+     "page": 7,
+     "anchor": "p07-b008"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0020",
+   "label": "SEP",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "we separate them with a special token ([SEP])",
+     "page": 4,
+     "anchor": "p04-b002"
+    },
+    {
+     "form": "my dog is cute [SEP] Input",
+     "page": 5,
+     "anchor": "p05-b001"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0021",
+   "label": "Masked LM",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "procedure as a “masked LM” (MLM)",
+     "page": 4,
+     "anchor": "p04-b008"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0022",
+   "label": "LM",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "in a standard LM",
+     "page": 4,
+     "anchor": "p04-b008"
+    },
+    {
+     "form": "LM perplexity of held-out training data",
+     "page": 8,
+     "anchor": "p08-b016"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0023",
+   "label": "MASK",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "words with the actual [MASK] token",
+     "page": 4,
+     "anchor": "p04-b009"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0024",
+   "label": "Ti",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Ti will be",
+     "page": 4,
+     "anchor": "p04-b009"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0025",
+   "label": "Appendix",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "We compare variations of this procedure in Appendix C.2",
+     "page": 4,
+     "anchor": "p04-b009"
+    },
+    {
+     "form": "More details can be found in Appendix A.5",
+     "page": 5,
+     "anchor": "p05-b012"
+    },
+    {
+     "form": "datasets are included in Appendix B.1",
+     "page": 5,
+     "anchor": "p05-b016"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0026",
+   "label": "NLI",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "and Natural Language Inference (NLI) are",
+     "page": 4,
+     "anchor": "p04-b010"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0027",
+   "label": "NSP",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "The NSP task is closely",
+     "page": 5,
+     "anchor": "p05-b006"
+    },
+    {
+     "form": "impact brought by the NSP task",
+     "page": 8,
+     "anchor": "p08-b009"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0028",
+   "label": "Logeswaran",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "(2017) and Logeswaran and Lee (2018)",
+     "page": 5,
+     "anchor": "p05-b006"
+    },
+    {
+     "form": "Lajanugen Logeswaran and Honglak Lee",
+     "page": 11,
+     "anchor": "p11-b009"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0029",
+   "label": "Dev",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "2e-5) on the Dev set",
+     "page": 6,
+     "anchor": "p06-b003"
+    },
+    {
+     "form": "best model on the Dev set",
+     "page": 6,
+     "anchor": "p06-b003"
+    },
+    {
+     "form": "the dev set to maximize F1",
+     "page": 7,
+     "anchor": "p07-b021"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0030",
+   "label": "BERTLARGE",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Both BERTBASE and BERTLARGE",
+     "page": 6,
+     "anchor": "p06-b004"
+    },
+    {
+     "form": "BERTLARGE",
+     "page": 6,
+     "anchor": "p06-b004"
+    },
+    {
+     "form": "BERTLARGE signiﬁcantly",
+     "page": 6,
+     "anchor": "p06-b004"
+    },
+    {
+     "form": "BERTLARGE (Ens.+TriviaQA) 86.2 92.2 87.4 93.2",
+     "page": 7,
+     "anchor": "p07-b004"
+    },
+    {
+     "form": "parameters and BERTLARGE contains 340M parameters",
+     "page": 8,
+     "anchor": "p08-b015"
+    },
+    {
+     "form": "BERTLARGE performs competitively with state-of-the-art methods",
+     "page": 9,
+     "anchor": "p09-b018"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0031",
+   "label": "MNLI",
+   "type": "dataset",
+   "surface_forms": [
+    {
+     "form": "MNLI",
+     "page": 6,
+     "anchor": "p06-b004"
+    }
+   ],
+   "merge_basis": "dataset_lexicon"
+  },
+  {
+   "id": "N0032",
+   "label": "BERTBASE",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "s BERTBASE across all tasks",
+     "page": 6,
+     "anchor": "p06-b004"
+    }
+   ],
+   "merge_basis": "verb_object_phrase"
+  },
+  {
+   "id": "N0033",
+   "label": "In Section",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "explored more thoroughly in Section 5.2",
+     "page": 6,
+     "anchor": "p06-b004"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0034",
+   "label": "RH",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "vector E ∈ RH during ﬁne-tuning",
+     "page": 6,
+     "anchor": "p06-b010"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0035",
+   "label": "Ensemble",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "s the top ensemble system in",
+     "page": 6,
+     "anchor": "p06-b014"
+    },
+    {
+     "form": "Reader (Ensemble) 81.2 87.9 82.3 88.5",
+     "page": 7,
+     "anchor": "p07-b003"
+    }
+   ],
+   "merge_basis": "verb_object_phrase"
+  },
+  {
+   "id": "N0036",
+   "label": "TriviaQA",
+   "type": "dataset",
+   "surface_forms": [
+    {
+     "form": "TriviaQA",
+     "page": 7,
+     "anchor": "p07-b004"
+    }
+   ],
+   "merge_basis": "dataset_lexicon"
+  },
+  {
+   "id": "N0037",
+   "label": "CLS",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "and end at the [CLS] token",
+     "page": 7,
+     "anchor": "p07-b014"
+    },
+    {
+     "form": "the position of the [CLS] token",
+     "page": 7,
+     "anchor": "p07-b014"
+    },
+    {
+     "form": "dot product with the [CLS] token",
+     "page": 7,
+     "anchor": "p07-b025"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0038",
+   "label": "Human",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Human (expert)† - 85.0 Human (5 annotations)† - 88.0",
+     "page": 7,
+     "anchor": "p07-b019"
+    },
+    {
+     "form": "for Computational Linguistics: Human Language Technologies",
+     "page": 10,
+     "anchor": "p10-b038"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0039",
+   "label": "BiLSTM",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "BiLSTM 82.1 84.1 75.7 91.6 84.9",
+     "page": 8,
+     "anchor": "p08-b003"
+    },
+    {
+     "form": "we added a randomly initialized BiLSTM on top",
+     "page": 8,
+     "anchor": "p08-b010"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0040",
+   "label": "QNLI",
+   "type": "dataset",
+   "surface_forms": [
+    {
+     "form": "QNLI",
+     "page": 8,
+     "anchor": "p08-b009"
+    }
+   ],
+   "merge_basis": "dataset_lexicon"
+  },
+  {
+   "id": "N0041",
+   "label": "The GLUE",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "The BiLSTM hurts performance on the GLUE tasks",
+     "page": 8,
+     "anchor": "p08-b011"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0042",
+   "label": "LTR",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "separate LTR and RTL models and",
+     "page": 8,
+     "anchor": "p08-b012"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0043",
+   "label": "Zhang",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Rie Kubota Ando and Tong Zhang",
+     "page": 10,
+     "anchor": "p10-b006"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0044",
+   "label": "PASCAL",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "The ﬁfth PASCAL recognizing textual entailment challenge",
+     "page": 10,
+     "anchor": "p10-b008"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0045",
+   "label": "Computational Linguistics",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Association for Computational Linguistics",
+     "page": 10,
+     "anchor": "p10-b010"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0046",
+   "label": "Christopher Potts",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Christopher Potts",
+     "page": 10,
+     "anchor": "p10-b011"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0047",
+   "label": "Christopher Clark",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Christopher Clark and Matt Gardner",
+     "page": 10,
+     "anchor": "p10-b021"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0048",
+   "label": "Christopher",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Christopher D Man-",
+     "page": 10,
+     "anchor": "p10-b022"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0049",
+   "label": "Semi-supervised",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Semi-supervised sequence modeling with cross-view training",
+     "page": 10,
+     "anchor": "p10-b023"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0050",
+   "label": "Williams",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "William B Dolan and Chris Brockett",
+     "page": 10,
+     "anchor": "p10-b032"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0051",
+   "label": "Dai",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Andrew M Dai",
+     "page": 10,
+     "anchor": "p10-b034"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0052",
+   "label": "Howard",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Jeremy Howard and Sebastian Ruder",
+     "page": 10,
+     "anchor": "p10-b039"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0053",
+   "label": "Xipeng Qiu",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Xipeng Qiu",
+     "page": 10,
+     "anchor": "p10-b041"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0054",
+   "label": "Machine",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Reinforced mnemonic reader for machine reading comprehension",
+     "page": 10,
+     "anchor": "p10-b042"
+    },
+    {
+     "form": "000+ questions for machine comprehension of text",
+     "page": 11,
+     "anchor": "p11-b032"
+    },
+    {
+     "form": "Bidirectional attention ﬂow for machine comprehension",
+     "page": 11,
+     "anchor": "p11-b034"
+    },
+    {
+     "form": "Machine reading comprehension with unanswerable questions",
+     "page": 11,
+     "anchor": "p11-b038"
+    },
+    {
+     "form": "gap between human and machine translation",
+     "page": 12,
+     "anchor": "p12-b009"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0055",
+   "label": "Sanja Fidler",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Sanja Fidler",
+     "page": 11,
+     "anchor": "p11-b004"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0056",
+   "label": "Conference",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "International Conference on Learning",
+     "page": 11,
+     "anchor": "p11-b010"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0057",
+   "label": "Ido Dagan",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Ido Dagan",
+     "page": 11,
+     "anchor": "p11-b013"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0058",
+   "label": "Luke Zettlemoyer",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Luke Zettlemoyer",
+     "page": 11,
+     "anchor": "p11-b026"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0059",
+   "label": "Cloze",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Cloze procedure: A new tool for measuring readability",
+     "page": 11,
+     "anchor": "p11-b039"
+    },
+    {
+     "form": "CLOZE",
+     "page": 11,
+     "anchor": "p11-b039"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0060",
+   "label": "Tjong Kim Sang",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Erik F Tjong Kim Sang and Fien De Meulder",
+     "page": 11,
+     "anchor": "p11-b040"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0061",
+   "label": "Yoshua Bengio",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Yoshua Bengio",
+     "page": 11,
+     "anchor": "p11-b042"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0062",
+   "label": "Bowman",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Samuel Bowman",
+     "page": 11,
+     "anchor": "p11-b049"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0063",
+   "label": "Samuel",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Samuel R Bow-",
+     "page": 12,
+     "anchor": "p12-b004"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0064",
+   "label": "Quoc",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Quoc V",
+     "page": 12,
+     "anchor": "p12-b008"
+    },
+    {
+     "form": "Quoc V Le",
+     "page": 12,
+     "anchor": "p12-b013"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  },
+  {
+   "id": "N0065",
+   "label": "Natural Language Processing",
+   "type": "method",
+   "surface_forms": [
+    {
+     "form": "Methods in Natural Language Processing (EMNLP)",
+     "page": 12,
+     "anchor": "p12-b015"
+    }
+   ],
+   "merge_basis": "subject_from_clause"
+  }
+ ],
+ "edges": [
+  {
+   "id": "E0001",
+   "source": "N0002",
+   "relation": "part_of",
+   "target": "N0001",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 1,
+    "anchor": "p01-b002",
+    "quote": "Language Understanding"
+   },
+   "evidence_strength": "metadata"
+  },
+  {
+   "id": "E0002",
+   "source": "N0003",
+   "relation": "part_of",
+   "target": "N0001",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 1,
+    "anchor": "p01-b003",
+    "quote": "Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com"
+   },
+   "evidence_strength": "metadata"
+  },
+  {
+   "id": "E0003",
+   "source": "N0004",
+   "relation": "part_of",
+   "target": "N0001",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 1,
+    "anchor": "p01-b003",
+    "quote": "Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com"
+   },
+   "evidence_strength": "metadata"
+  },
+  {
+   "id": "E0004",
+   "source": "N0005",
+   "relation": "part_of",
+   "target": "N0001",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 1,
+    "anchor": "p01-b003",
+    "quote": "Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com"
+   },
+   "evidence_strength": "metadata"
+  },
+  {
+   "id": "E0005",
+   "source": "N0006",
+   "relation": "part_of",
+   "target": "N0001",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 1,
+    "anchor": "p01-b003",
+    "quote": "Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com"
+   },
+   "evidence_strength": "metadata"
+  },
+  {
+   "id": "E0006",
+   "source": "N0007",
+   "relation": "part_of",
+   "target": "N0001",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 1,
+    "anchor": "p01-b003",
+    "quote": "Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova Google AI Language {jacobdevlin,mingweichang,kentonl,kristout}@google.com"
+   },
+   "evidence_strength": "metadata"
+  },
+  {
+   "id": "E0007",
+   "source": "N0008",
+   "relation": "evaluated_on",
+   "target": "N0009",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 1,
+    "anchor": "p01-b007",
+    "quote": "It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement)"
+   },
+   "evidence_strength": "direct",
+   "extra_evidence": [
+    {
+     "page": 5,
+     "anchor": "p05-b017",
+     "quote": "To ﬁne-tune on GLUE, we represent the input sequence (for single sentence or sentence pairs) as described in Section 3, and use the ﬁnal hidden vector C ∈ RH corresponding to the ﬁrst input token ([CLS]) as the aggregate representation"
+    },
+    {
+     "page": 6,
+     "anchor": "p06-b003",
+     "quote": "We use a batch size of 32 and ﬁne-tune for 3 epochs over the data for all GLUE tasks"
+    },
+    {
+     "page": 6,
+     "anchor": "p06-b004",
+     "quote": "For the largest and most widely reported GLUE task, MNLI, BERT obtains a 4.6% absolute accuracy improvement"
+    }
+   ]
+  },
+  {
+   "id": "E0008",
+   "source": "N0008",
+   "relation": "evaluated_on",
+   "target": "N0010",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 1,
+    "anchor": "p01-b007",
+    "quote": "It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement)"
+   },
+   "evidence_strength": "direct",
+   "extra_evidence": [
+    {
+     "page": 7,
+     "anchor": "p07-b014",
+     "quote": "We use a simple approach to extend the SQuAD v1.1 BERT model for this task"
+    },
+    {
+     "page": 8,
+     "anchor": "p08-b010",
+     "quote": "This does signiﬁcantly improve results on SQuAD"
+    }
+   ]
+  },
+  {
+   "id": "E0009",
+   "source": "N0008",
+   "relation": "reports_metric",
+   "target": "N0011",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 1,
+    "anchor": "p01-b007",
+    "quote": "It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement)"
+   },
+   "evidence_strength": "direct",
+   "value": {
+    "number": 4.6,
+    "unit": "%"
+   },
+   "extra_evidence": [
+    {
+     "page": 6,
+     "anchor": "p06-b004",
+     "quote": "For the largest and most widely reported GLUE task, MNLI, BERT obtains a 4.6% absolute accuracy improvement"
+    }
+   ]
+  },
+  {
+   "id": "E0010",
+   "source": "N0008",
+   "relation": "uses",
+   "target": "N0018",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 4,
+    "anchor": "p04-b002",
+    "quote": "We use WordPiece embeddings (Wu et al., 2016) with a 30,000 token vocabulary"
+   },
+   "evidence_strength": "direct",
+   "extra_evidence": [
+    {
+     "page": 9,
+     "anchor": "p09-b004",
+     "quote": "In the input to BERT, we use a case-preserving WordPiece model, and we include the maximal document context provided by the data"
+    }
+   ]
+  },
+  {
+   "id": "E0011",
+   "source": "N0025",
+   "relation": "evaluated_on",
+   "target": "N0009",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 5,
+    "anchor": "p05-b016",
+    "quote": "Detailed descriptions of GLUE datasets are included in Appendix B.1"
+   },
+   "evidence_strength": "direct"
+  },
+  {
+   "id": "E0012",
+   "source": "N0008",
+   "relation": "uses",
+   "target": "N0016",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 6,
+    "anchor": "p06-b003",
+    "quote": "With random restarts, we use the same pre-trained checkpoint but perform different ﬁne-tuning data shufﬂing and classiﬁer layer initialization.9"
+   },
+   "evidence_strength": "direct",
+   "extra_evidence": [
+    {
+     "page": 8,
+     "anchor": "p08-b007",
+     "quote": "We demonstrate the importance of the deep bidirectionality of BERT by evaluating two pretraining objectives using exactly the same pretraining data, ﬁne-tuning scheme, and hyperparameters as BERTBASE:"
+    }
+   ]
+  },
+  {
+   "id": "E0013",
+   "source": "N0030",
+   "relation": "outperforms",
+   "target": "N0001",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 6,
+    "anchor": "p06-b004",
+    "quote": "Both BERTBASE and BERTLARGE outperform all systems on all tasks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy improvement over the prior state of the art"
+   },
+   "evidence_strength": "direct",
+   "extra_evidence": [
+    {
+     "page": 7,
+     "anchor": "p07-b026",
+     "quote": "BERTLARGE outperforms the authors’ baseline ESIM+ELMo system by +27.1%"
+    }
+   ]
+  },
+  {
+   "id": "E0014",
+   "source": "N0008",
+   "relation": "evaluated_on",
+   "target": "N0031",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 6,
+    "anchor": "p06-b004",
+    "quote": "For the largest and most widely reported GLUE task, MNLI, BERT obtains a 4.6% absolute accuracy improvement"
+   },
+   "evidence_strength": "direct",
+   "extra_evidence": [
+    {
+     "page": 8,
+     "anchor": "p08-b009",
+     "quote": "In Table 5, we show that removing NSP hurts performance signiﬁcantly on QNLI, MNLI, and SQuAD 1.1"
+    }
+   ]
+  },
+  {
+   "id": "E0015",
+   "source": "N0030",
+   "relation": "evaluated_on",
+   "target": "N0009",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 6,
+    "anchor": "p06-b004",
+    "quote": "On the ofﬁcial GLUE leaderboard10, BERTLARGE obtains a score of 80.5, compared to OpenAI GPT"
+   },
+   "evidence_strength": "direct"
+  },
+  {
+   "id": "E0016",
+   "source": "N0030",
+   "relation": "outperforms",
+   "target": "N0032",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 6,
+    "anchor": "p06-b004",
+    "quote": "We ﬁnd that BERTLARGE signiﬁcantly outperforms BERTBASE across all tasks, especially those with very little training data"
+   },
+   "evidence_strength": "direct"
+  },
+  {
+   "id": "E0017",
+   "source": "N0019",
+   "relation": "outperforms",
+   "target": "N0035",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 6,
+    "anchor": "p06-b014",
+    "quote": "In fact, our single BERT model outperforms the top ensemble system in terms of F1 score"
+   },
+   "evidence_strength": "direct"
+  },
+  {
+   "id": "E0018",
+   "source": "N0030",
+   "relation": "evaluated_on",
+   "target": "N0036",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 7,
+    "anchor": "p07-b004",
+    "quote": "Ours BERTBASE (Single) 80.8 88.5 - - BERTLARGE (Single) 84.1 90.9 - - BERTLARGE (Ensemble) 85.8 91.8 - - BERTLARGE (Sgl.+TriviaQA) 84.2 91.1 85.1 91.8 BERTLARGE (Ens.+TriviaQA) 86.2 92.2 87.4 93.2"
+   },
+   "evidence_strength": "direct",
+   "extra_evidence": [
+    {
+     "page": 7,
+     "anchor": "p07-b004",
+     "quote": "Ours BERTBASE (Single) 80.8 88.5 - - BERTLARGE (Single) 84.1 90.9 - - BERTLARGE (Ensemble) 85.8 91.8 - - BERTLARGE (Sgl.+TriviaQA) 84.2 91.1 85.1 91.8 BERTLARGE (Ens.+TriviaQA) 86.2 92.2 87.4 93.2"
+    }
+   ]
+  },
+  {
+   "id": "E0019",
+   "source": "N0008",
+   "relation": "evaluated_on",
+   "target": "N0040",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 8,
+    "anchor": "p08-b009",
+    "quote": "In Table 5, we show that removing NSP hurts performance signiﬁcantly on QNLI, MNLI, and SQuAD 1.1"
+   },
+   "evidence_strength": "direct"
+  },
+  {
+   "id": "E0020",
+   "source": "N0041",
+   "relation": "evaluated_on",
+   "target": "N0009",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 8,
+    "anchor": "p08-b011",
+    "quote": "The BiLSTM hurts performance on the GLUE tasks"
+   },
+   "evidence_strength": "direct"
+  },
+  {
+   "id": "E0021",
+   "source": "N0054",
+   "relation": "evaluated_on",
+   "target": "N0010",
+   "direction": "forward",
+   "conditions": [],
+   "evidence": {
+    "page": 11,
+    "anchor": "p11-b032",
+    "quote": "Squad: 100,000+ questions for machine comprehension of text"
+   },
+   "evidence_strength": "direct"
+  }
+ ],
+ "merge_log": [
+  {
+   "node": "N0008",
+   "merged": "BERT is designed to pretrain deep bidirectional",
+   "into": "BERT",
+   "basis": "surface_form_same_norm_key",
+   "page": 1
+  },
+  {
+   "node": "N0008",
+   "merged": "BERT is conceptually simple and empirically powerful",
+   "into": "BERT",
+   "basis": "surface_form_same_norm_key",
+   "page": 1
+  },
+  {
+   "node": "N0008",
+   "merged": "BERT",
+   "into": "BERT",
+   "basis": "surface_form_same_norm_key",
+   "page": 1
+  },
+  {
+   "node": "N0010",
+   "merged": "SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute",
+   "into": "SQUAD",
+   "basis": "surface_form_same_norm_key",
+   "page": 1
+  },
+  {
+   "node": "N0008",
+   "merged": "BERT is the ﬁrst ﬁnetuning based",
+   "into": "BERT",
+   "basis": "surface_form_same_norm_key",
+   "page": 2
+  },
+  {
+   "node": "N0012",
+   "merged": "is a multi-layer bidirectional Transformer encoder",
+   "into": "Transformers",
+   "basis": "surface_form_same_norm_key",
+   "page": 3
+  },
+  {
+   "node": "N0012",
+   "merged": "the BERT Transformer",
+   "into": "Transformers",
+   "basis": "surface_form_same_norm_key",
+   "page": 3
+  },
+  {
+   "node": "N0008",
+   "merged": "the input token sequence to BERT",
+   "into": "BERT",
+   "basis": "surface_form_same_norm_key",
+   "page": 4
+  },
+  {
+   "node": "N0008",
+   "merged": "we pre-train BERT",
+   "into": "BERT",
+   "basis": "surface_form_same_norm_key",
+   "page": 4
+  },
+  {
+   "node": "N0020",
+   "merged": "my dog is cute [SEP] Input",
+   "into": "SEP",
+   "basis": "surface_form_same_norm_key",
+   "page": 5
+  },
+  {
+   "node": "N0015",
+   "merged": "Edog Eis Ecute E[SEP] Token Embeddings",
+   "into": "Embeddings",
+   "basis": "surface_form_same_norm_key",
+   "page": 5
+  },
+  {
+   "node": "N0015",
+   "merged": "EA EA EA EA Segment Embeddings",
+   "into": "Embeddings",
+   "basis": "surface_form_same_norm_key",
+   "page": 5
+  },
+  {
+   "node": "N0015",
+   "merged": "E2 E3 E4 E5 Position Embeddings",
+   "into": "Embeddings",
+   "basis": "surface_form_same_norm_key",
+   "page": 5
+  },
+  {
+   "node": "N0008",
+   "merged": "BERT instead",
+   "into": "BERT",
+   "basis": "surface_form_same_norm_key",
+   "page": 5
+  },
+  {
+   "node": "N0025",
+   "merged": "More details can be found in Appendix A.5",
+   "into": "Appendix",
+   "basis": "surface_form_same_norm_key",
+   "page": 5
+  },
+  {
+   "node": "N0025",
+   "merged": "datasets are included in Appendix B.1",
+   "into": "Appendix",
+   "basis": "surface_form_same_norm_key",
+   "page": 5
+  },
+  {
+   "node": "N0029",
+   "merged": "best model on the Dev set",
+   "into": "Dev",
+   "basis": "surface_form_same_norm_key",
+   "page": 6
+  },
+  {
+   "node": "N0016",
+   "merged": "same pre-trained checkpoint",
+   "into": "SAME",
+   "basis": "surface_form_same_norm_key",
+   "page": 6
+  },
+  {
+   "node": "N0011",
+   "merged": "4.6%",
+   "into": "accuracy on GLUE",
+   "basis": "surface_form_same_norm_key",
+   "page": 6
+  },
+  {
+   "node": "N0030",
+   "merged": "BERTLARGE",
+   "into": "BERTLARGE",
+   "basis": "surface_form_same_norm_key",
+   "page": 6
+  },
+  {
+   "node": "N0030",
+   "merged": "BERTLARGE signiﬁcantly",
+   "into": "BERTLARGE",
+   "basis": "surface_form_same_norm_key",
+   "page": 6
+  },
+  {
+   "node": "N0014",
+   "merged": "Given a question and a passage from",
+   "into": "Given",
+   "basis": "surface_form_same_norm_key",
+   "page": 6
+  },
+  {
+   "node": "N0019",
+   "merged": "our single BERT model",
+   "into": "Single",
+   "basis": "surface_form_same_norm_key",
+   "page": 6
+  },
+  {
+   "node": "N0019",
+   "merged": "Published BiDAF+ELMo (Single) - 85.6 - 85.8 R.M",
+   "into": "Single",
+   "basis": "surface_form_same_norm_key",
+   "page": 7
+  },
+  {
+   "node": "N0035",
+   "merged": "Reader (Ensemble) 81.2 87.9 82.3 88.5",
+   "into": "Ensemble",
+   "basis": "surface_form_same_norm_key",
+   "page": 7
+  },
+  {
+   "node": "N0030",
+   "merged": "BERTLARGE (Ens.+TriviaQA) 86.2 92.2 87.4 93.2",
+   "into": "BERTLARGE",
+   "basis": "surface_form_same_norm_key",
+   "page": 7
+  },
+  {
+   "node": "N0019",
+   "merged": "74.9 SLQA+ (Single) - 71.4 74.4",
+   "into": "Single",
+   "basis": "surface_form_same_norm_key",
+   "page": 7
+  },
+  {
+   "node": "N0037",
+   "merged": "the position of the [CLS] token",
+   "into": "CLS",
+   "basis": "surface_form_same_norm_key",
+   "page": 7
+  },
+  {
+   "node": "N0017",
+   "merged": "59.1 59.2 OpenAI GPT - 78.0",
+   "into": "OpenAI GPT",
+   "basis": "surface_form_same_norm_key",
+   "page": 7
+  },
+  {
+   "node": "N0029",
+   "merged": "the dev set to maximize F1",
+   "into": "Dev",
+   "basis": "surface_form_same_norm_key",
+   "page": 7
+  },
+  {
+   "node": "N0037",
+   "merged": "dot product with the [CLS] token",
+   "into": "CLS",
+   "basis": "surface_form_same_norm_key",
+   "page": 7
+  },
+  {
+   "node": "N0008",
+   "merged": "BERT by evaluating two pretraining objectives",
+   "into": "BERT",
+   "basis": "surface_form_same_norm_key",
+   "page": 8
+  },
+  {
+   "node": "N0016",
+   "merged": "g exactly the same pretraining data",
+   "into": "SAME",
+   "basis": "surface_form_same_norm_key",
+   "page": 8
+  },
+  {
+   "node": "N0027",
+   "merged": "impact brought by the NSP task",
+   "into": "NSP",
+   "basis": "surface_form_same_norm_key",
+   "page": 8
+  },
+  {
+   "node": "N0010",
+   "merged": "large drops on MRPC and SQuAD",
+   "into": "SQUAD",
+   "basis": "surface_form_same_norm_key",
+   "page": 8
+  },
+  {
+   "node": "N0039",
+   "merged": "we added a randomly initialized BiLSTM on top",
+   "into": "BiLSTM",
+   "basis": "surface_form_same_norm_key",
+   "page": 8
+  },
+  {
+   "node": "N0009",
+   "merged": "Results on selected GLUE tasks are",
+   "into": "GLUE",
+   "basis": "surface_form_same_norm_key",
+   "page": 8
+  },
+  {
+   "node": "N0030",
+   "merged": "parameters and BERTLARGE contains 340M parameters",
+   "into": "BERTLARGE",
+   "basis": "surface_form_same_norm_key",
+   "page": 8
+  },
+  {
+   "node": "N0022",
+   "merged": "LM perplexity of held-out training data",
+   "into": "LM",
+   "basis": "surface_form_same_norm_key",
+   "page": 8
+  },
+  {
+   "node": "N0008",
+   "merged": "All of the BERT results presented so far have",
+   "into": "BERT",
+   "basis": "surface_form_same_norm_key",
+   "page": 9
+  },
+  {
+   "node": "N0018",
+   "merged": "case-preserving WordPiece model",
+   "into": "WordPiece",
+   "basis": "surface_form_same_norm_key",
+   "page": 9
+  },
+  {
+   "node": "N0008",
+   "merged": "without ﬁne-tuning any parameters of BERT",
+   "into": "BERT",
+   "basis": "surface_form_same_norm_key",
+   "page": 9
+  },
+  {
+   "node": "N0030",
+   "merged": "BERTLARGE performs competitively with state-of-the-art methods",
+   "into": "BERTLARGE",
+   "basis": "surface_form_same_norm_key",
+   "page": 9
+  },
+  {
+   "node": "N0013",
+   "merged": "a broad set of NLP tasks",
+   "into": "NLP",
+   "basis": "surface_form_same_norm_key",
+   "page": 9
+  },
+  {
+   "node": "N0038",
+   "merged": "for Computational Linguistics: Human Language Technologies",
+   "into": "Human",
+   "basis": "surface_form_same_norm_key",
+   "page": 10
+  },
+  {
+   "node": "N0028",
+   "merged": "Lajanugen Logeswaran and Honglak Lee",
+   "into": "Logeswaran",
+   "basis": "surface_form_same_norm_key",
+   "page": 11
+  },
+  {
+   "node": "N0015",
+   "merged": "generic context embedding with bidirectional LSTM",
+   "into": "Embeddings",
+   "basis": "surface_form_same_norm_key",
+   "page": 11
+  },
+  {
+   "node": "N0054",
+   "merged": "000+ questions for machine comprehension of text",
+   "into": "Machine",
+   "basis": "surface_form_same_norm_key",
+   "page": 11
+  },
+  {
+   "node": "N0054",
+   "merged": "Bidirectional attention ﬂow for machine comprehension",
+   "into": "Machine",
+   "basis": "surface_form_same_norm_key",
+   "page": 11
+  },
+  {
+   "node": "N0054",
+   "merged": "Machine reading comprehension with unanswerable questions",
+   "into": "Machine",
+   "basis": "surface_form_same_norm_key",
+   "page": 11
+  },
+  {
+   "node": "N0059",
+   "merged": "CLOZE",
+   "into": "Cloze",
+   "basis": "surface_form_same_norm_key",
+   "page": 11
+  },
+  {
+   "node": "N0009",
+   "merged": "Glue: A multi-task benchmark and analysis platform",
+   "into": "GLUE",
+   "basis": "surface_form_same_norm_key",
+   "page": 11
+  },
+  {
+   "node": "N0054",
+   "merged": "gap between human and machine translation",
+   "into": "Machine",
+   "basis": "surface_form_same_norm_key",
+   "page": 12
+  },
+  {
+   "node": "N0064",
+   "merged": "Quoc V Le",
+   "into": "Quoc",
+   "basis": "surface_form_same_norm_key",
+   "page": 12
+  }
+ ],
+ "conflicts": [],
+ "paper": {
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+  "paper_id": "pdf:bert",
+  "pages": 16,
+  "extended_from": "graph.json"
+ },
+ "stats": {
+  "clauses_seen": 501,
+  "skipped": 278,
+  "nodes": 65,
+  "edges": 21,
+  "merges": 54,
+  "conflicts": 0
+ },
+ "status": "ok"
+}

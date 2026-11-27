@@ -1,0 +1,4 @@
+@prefix kg: <https://example.org/kg/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+kg:N0001 a kg:result ; rdfs:label "复数项级数收敛 实部级数 虚部收数都收敛" .

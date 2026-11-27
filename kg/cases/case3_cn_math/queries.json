@@ -1,0 +1,69 @@
+{
+ "schema": "paper-kg-queries/v1",
+ "graph": "graph.json",
+ "paper": {
+  "title": "复数项级数收敛 实部级数 虚部收数都收敛",
+  "paper_id": "pdf:26-27复变函数与积分变换作业第4章2班",
+  "pages": 5,
+  "extended_from": "graph.json"
+ },
+ "queries": [
+  {
+   "id": "Q1",
+   "name": "评估覆盖",
+   "question": "某个方法在哪些数据集/任务上被评估过？",
+   "answer_count": 0,
+   "answers": [],
+   "status": "no_answer"
+  },
+  {
+   "id": "Q2",
+   "name": "指标取值",
+   "question": "该指标上报了哪些数值，来源分别是哪里？",
+   "answer_count": 0,
+   "answers": [],
+   "conflicts": [],
+   "status": "no_answer"
+  },
+  {
+   "id": "Q3",
+   "name": "比较关系",
+   "question": "这个方法优于哪些对象？",
+   "answer_count": 0,
+   "answers": [],
+   "status": "no_answer"
+  },
+  {
+   "id": "Q4",
+   "name": "证据强度",
+   "question": "哪些关系证据不足或悬空，不能当作结论？",
+   "answer_count": 1,
+   "answers": [
+    {
+     "node": "N0001",
+     "label": "复数项级数收敛 实部级数 虚部收数都收敛",
+     "why": "孤立节点，没有任何边"
+    }
+   ],
+   "status": "ok"
+  }
+ ],
+ "summary": {
+  "Q1": {
+   "count": 0,
+   "status": "no_answer"
+  },
+  "Q2": {
+   "count": 0,
+   "status": "no_answer"
+  },
+  "Q3": {
+   "count": 0,
+   "status": "no_answer"
+  },
+  "Q4": {
+   "count": 1,
+   "status": "ok"
+  }
+ }
+}

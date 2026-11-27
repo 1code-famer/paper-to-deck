@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <key id="label" for="node" attr.name="label" attr.type="string"/>
+  <key id="type" for="node" attr.name="type" attr.type="string"/>
+  <key id="evidence" for="edge" attr.name="evidence" attr.type="string"/>
+  <graph id="paper-kg" edgedefault="directed">
+    <node id="N0001"><data key="label">BERT: Pre-training of Deep Bidirectional Transformers for</data><data key="type">result</data></node>
+    <node id="N0002"><data key="label">Language Understanding</data><data key="type">author</data></node>
+    <node id="N0003"><data key="label">Jacob Devlin</data><data key="type">author</data></node>
+    <node id="N0004"><data key="label">Wei Chang</data><data key="type">author</data></node>
+    <node id="N0005"><data key="label">Kenton Lee</data><data key="type">author</data></node>
+    <node id="N0006"><data key="label">Kristina Toutanova</data><data key="type">author</data></node>
+    <node id="N0007"><data key="label">Google AI</data><data key="type">author</data></node>
+    <node id="N0008"><data key="label">BERT</data><data key="type">method</data></node>
+    <node id="N0009"><data key="label">GLUE</data><data key="type">dataset</data></node>
+    <node id="N0010"><data key="label">SQUAD</data><data key="type">dataset</data></node>
+    <node id="N0011"><data key="label">accuracy on GLUE</data><data key="type">metric</data></node>
+    <node id="N0012"><data key="label">Transformers</data><data key="type">method</data></node>
+    <node id="N0013"><data key="label">NLP</data><data key="type">method</data></node>
+    <node id="N0014"><data key="label">Given</data><data key="type">method</data></node>
+    <node id="N0015"><data key="label">Embeddings</data><data key="type">method</data></node>
+    <node id="N0016"><data key="label">SAME</data><data key="type">method</data></node>
+    <node id="N0017"><data key="label">OpenAI GPT</data><data key="type">method</data></node>
+    <node id="N0018"><data key="label">WordPiece</data><data key="type">method</data></node>
+    <node id="N0019"><data key="label">Single</data><data key="type">method</data></node>
+    <node id="N0020"><data key="label">SEP</data><data key="type">method</data></node>
+    <node id="N0021"><data key="label">Masked LM</data><data key="type">method</data></node>
+    <node id="N0022"><data key="label">LM</data><data key="type">method</data></node>
+    <node id="N0023"><data key="label">MASK</data><data key="type">method</data></node>
+    <node id="N0024"><data key="label">Ti</data><data key="type">method</data></node>
+    <node id="N0025"><data key="label">Appendix</data><data key="type">method</data></node>
+    <node id="N0026"><data key="label">NLI</data><data key="type">method</data></node>
+    <node id="N0027"><data key="label">NSP</data><data key="type">method</data></node>
+    <node id="N0028"><data key="label">Logeswaran</data><data key="type">method</data></node>
+    <node id="N0029"><data key="label">Dev</data><data key="type">method</data></node>
+    <node id="N0030"><data key="label">BERTLARGE</data><data key="type">method</data></node>
+    <node id="N0031"><data key="label">MNLI</data><data key="type">dataset</data></node>
+    <node id="N0032"><data key="label">BERTBASE</data><data key="type">method</data></node>
+    <node id="N0033"><data key="label">In Section</data><data key="type">method</data></node>
+    <node id="N0034"><data key="label">RH</data><data key="type">method</data></node>
+    <node id="N0035"><data key="label">Ensemble</data><data key="type">method</data></node>
+    <node id="N0036"><data key="label">TriviaQA</data><data key="type">dataset</data></node>
+    <node id="N0037"><data key="label">CLS</data><data key="type">method</data></node>
+    <node id="N0038"><data key="label">Human</data><data key="type">method</data></node>
+    <node id="N0039"><data key="label">BiLSTM</data><data key="type">method</data></node>
+    <node id="N0040"><data key="label">QNLI</data><data key="type">dataset</data></node>
+    <node id="N0041"><data key="label">The GLUE</data><data key="type">method</data></node>
+    <node id="N0042"><data key="label">LTR</data><data key="type">method</data></node>
+    <node id="N0043"><data key="label">Zhang</data><data key="type">method</data></node>
+    <node id="N0044"><data key="label">PASCAL</data><data key="type">method</data></node>
+    <node id="N0045"><data key="label">Computational Linguistics</data><data key="type">method</data></node>
+    <node id="N0046"><data key="label">Christopher Potts</data><data key="type">method</data></node>
+    <node id="N0047"><data key="label">Christopher Clark</data><data key="type">method</data></node>
+    <node id="N0048"><data key="label">Christopher</data><data key="type">method</data></node>
+    <node id="N0049"><data key="label">Semi-supervised</data><data key="type">method</data></node>
+    <node id="N0050"><data key="label">Williams</data><data key="type">method</data></node>
+    <node id="N0051"><data key="label">Dai</data><data key="type">method</data></node>
+    <node id="N0052"><data key="label">Howard</data><data key="type">method</data></node>
+    <node id="N0053"><data key="label">Xipeng Qiu</data><data key="type">method</data></node>
+    <node id="N0054"><data key="label">Machine</data><data key="type">method</data></node>
+    <node id="N0055"><data key="label">Sanja Fidler</data><data key="type">method</data></node>
+    <node id="N0056"><data key="label">Conference</data><data key="type">method</data></node>
+    <node id="N0057"><data key="label">Ido Dagan</data><data key="type">method</data></node>
+    <node id="N0058"><data key="label">Luke Zettlemoyer</data><data key="type">method</data></node>
+    <node id="N0059"><data key="label">Cloze</data><data key="type">method</data></node>
+    <node id="N0060"><data key="label">Tjong Kim Sang</data><data key="type">method</data></node>
+    <node id="N0061"><data key="label">Yoshua Bengio</data><data key="type">method</data></node>
+    <node id="N0062"><data key="label">Bowman</data><data key="type">method</data></node>
+    <node id="N0063"><data key="label">Samuel</data><data key="type">method</data></node>
+    <node id="N0064"><data key="label">Quoc</data><data key="type">method</data></node>
+    <node id="N0065"><data key="label">Natural Language Processing</data><data key="type">method</data></node>
+    <edge id="E0001" source="N0002" target="N0001"><data key="evidence">p.1 p01-b002 part_of</data></edge>
+    <edge id="E0002" source="N0003" target="N0001"><data key="evidence">p.1 p01-b003 part_of</data></edge>
+    <edge id="E0003" source="N0004" target="N0001"><data key="evidence">p.1 p01-b003 part_of</data></edge>
+    <edge id="E0004" source="N0005" target="N0001"><data key="evidence">p.1 p01-b003 part_of</data></edge>
+    <edge id="E0005" source="N0006" target="N0001"><data key="evidence">p.1 p01-b003 part_of</data></edge>
+    <edge id="E0006" source="N0007" target="N0001"><data key="evidence">p.1 p01-b003 part_of</data></edge>
+    <edge id="E0007" source="N0008" target="N0009"><data key="evidence">p.1 p01-b007 evaluated_on</data></edge>
+    <edge id="E0008" source="N0008" target="N0010"><data key="evidence">p.1 p01-b007 evaluated_on</data></edge>
+    <edge id="E0009" source="N0008" target="N0011"><data key="evidence">p.1 p01-b007 reports_metric</data></edge>
+    <edge id="E0010" source="N0008" target="N0018"><data key="evidence">p.4 p04-b002 uses</data></edge>
+    <edge id="E0011" source="N0025" target="N0009"><data key="evidence">p.5 p05-b016 evaluated_on</data></edge>
+    <edge id="E0012" source="N0008" target="N0016"><data key="evidence">p.6 p06-b003 uses</data></edge>
+    <edge id="E0013" source="N0030" target="N0001"><data key="evidence">p.6 p06-b004 outperforms</data></edge>
+    <edge id="E0014" source="N0008" target="N0031"><data key="evidence">p.6 p06-b004 evaluated_on</data></edge>
+    <edge id="E0015" source="N0030" target="N0009"><data key="evidence">p.6 p06-b004 evaluated_on</data></edge>
+    <edge id="E0016" source="N0030" target="N0032"><data key="evidence">p.6 p06-b004 outperforms</data></edge>
+    <edge id="E0017" source="N0019" target="N0035"><data key="evidence">p.6 p06-b014 outperforms</data></edge>
+    <edge id="E0018" source="N0030" target="N0036"><data key="evidence">p.7 p07-b004 evaluated_on</data></edge>
+    <edge id="E0019" source="N0008" target="N0040"><data key="evidence">p.8 p08-b009 evaluated_on</data></edge>
+    <edge id="E0020" source="N0041" target="N0009"><data key="evidence">p.8 p08-b011 evaluated_on</data></edge>
+    <edge id="E0021" source="N0054" target="N0010"><data key="evidence">p.11 p11-b032 evaluated_on</data></edge>
+  </graph>
+</graphml>
