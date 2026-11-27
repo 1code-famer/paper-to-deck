@@ -1,0 +1,17 @@
+{
+ "draft": "sections.md",
+ "paper": {
+  "title": "复数项级数收敛 实部级数 虚部收数都收敛",
+  "pages": 5,
+  "pdf": "C:\\Users\\ASUS\\Documents\\WXWork\\1688855264563354\\Cache\\File\\2026-10\\26-27复变函数与积分变换作业第4章2班.pdf"
+ },
+ "claims": [],
+ "counts": {
+  "claims": 0,
+  "by_slot": {
+   "method": 0,
+   "result": 0
+  },
+  "gaps": 7
+ }
+}

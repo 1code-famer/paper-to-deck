@@ -1,0 +1,58 @@
+{
+ "paper": {
+  "title": "复数项级数收敛 实部级数 虚部收数都收敛",
+  "pages": 5,
+  "pdf": "C:\\Users\\ASUS\\Documents\\WXWork\\1688855264563354\\Cache\\File\\2026-10\\26-27复变函数与积分变换作业第4章2班.pdf"
+ },
+ "steps": [],
+ "hyperparameters": [],
+ "datasets": [],
+ "metrics": [],
+ "results": [],
+ "reproducibility": [
+  {
+   "item": "learning rate",
+   "stated": false,
+   "why": "学习率缺失则无法复现训练"
+  },
+  {
+   "item": "batch size",
+   "stated": false,
+   "why": "批大小影响显存与收敛"
+  },
+  {
+   "item": "epochs",
+   "stated": false,
+   "why": "训练轮数缺失则无法界定预算"
+  },
+  {
+   "item": "optimizer",
+   "stated": false,
+   "why": "优化器缺失则无法复现更新规则"
+  },
+  {
+   "item": "warmup",
+   "stated": false,
+   "why": "warmup 策略影响早期稳定性"
+  },
+  {
+   "item": "random seed",
+   "stated": false,
+   "why": "随机种子缺失则结果不可逐位复现"
+  },
+  {
+   "item": "code/data availability",
+   "stated": false,
+   "why": "代码与数据可得性影响可复现性"
+  }
+ ],
+ "counts": {
+  "steps": 0,
+  "hyperparameters": 0,
+  "datasets": 0,
+  "metrics": 0,
+  "results": 0,
+  "gaps": 7
+ },
+ "status": "partial"
+}

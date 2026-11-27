@@ -1,0 +1,114 @@
+{
+ "draft": "sections.md",
+ "paper": {
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+  "pages": 16,
+  "pdf": "D:\\ppt-work\\candidates\\bert.pdf"
+ },
+ "claims": [
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "There are two steps in our framework: pre-training and ﬁne-tuning.",
+   "anchor": "p03-b033",
+   "page": 3,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "During pre-training, the model is trained on unlabeled data over different pre-training tasks.",
+   "anchor": "p03-b033",
+   "page": 3,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "(2017) and released in the tensor2tensor library.1 Because the use of Transformers has become common and our implementation is almost identical to the original, we will omit an exhaustive background description of the model architecture and refer readers to Vaswani et al.",
+   "anchor": "p03-b036",
+   "page": 3,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "Critically, however, the BERT Transformer uses bidirectional self-attention, while the GPT Transformer uses constrained self-attention where every token can only attend to context to its left.4",
+   "anchor": "p03-b039",
+   "page": 3,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "1https://github.com/tensorﬂow/tensor2tensor 2http://nlp.seas.harvard.edu/2018/04/03/attention.html 3In all cases we set the feed-forward/ﬁlter size to be 4H, i.e., 3072 for the H = 768 and 4096 for the H = 1024.",
+   "anchor": "p03-b040",
+   "page": 3,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "We use WordPiece embeddings (Wu et al., 2016) with a 30,000 token vocabulary.",
+   "anchor": "p04-b002",
+   "page": 4,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "Second, we add a learned embedding to every token indicating whether it belongs to sentence A or sentence B.",
+   "anchor": "p04-b002",
+   "page": 4,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "We compute a standard classiﬁcation loss with C and W, i.e., log(softmax(CW T )).",
+   "anchor": "p05-b017",
+   "page": 5,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "We use a batch size of 32 and ﬁne-tune for 3 epochs over the data for all GLUE tasks.",
+   "anchor": "p06-b003",
+   "page": 6,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "With random restarts, we use the same pre-trained checkpoint but perform different ﬁne-tuning data shufﬂing and classiﬁer layer initialization.9",
+   "anchor": "p06-b003",
+   "page": 6,
+   "citations": []
+  },
+  {
+   "slot": "result",
+   "provenance": "extractive",
+   "text": "Our best performing system outperforms the top leaderboard system by +1.5 F1 in ensembling and +1.3 F1 as a single system.",
+   "anchor": "p06-b014",
+   "page": 6,
+   "citations": []
+  },
+  {
+   "slot": "result",
+   "provenance": "extractive",
+   "text": "In this table, we report the average Dev Set accuracy from 5 random restarts of ﬁne-tuning.",
+   "anchor": "p08-b015",
+   "page": 8,
+   "citations": []
+  }
+ ],
+ "counts": {
+  "claims": 12,
+  "by_slot": {
+   "method": 10,
+   "result": 2
+  },
+  "gaps": 3
+ }
+}

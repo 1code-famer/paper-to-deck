@@ -1,0 +1,686 @@
+{
+ "paper": {
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+  "pages": 16,
+  "pdf": "D:\\ppt-work\\candidates\\bert.pdf"
+ },
+ "steps": [
+  {
+   "quote": "There are two steps in our framework: pre-training and ﬁne-tuning.",
+   "page": 3,
+   "anchor": "p03-b033",
+   "section": "method"
+  },
+  {
+   "quote": "During pre-training, the model is trained on unlabeled data over different pre-training tasks.",
+   "page": 3,
+   "anchor": "p03-b033",
+   "section": "method"
+  },
+  {
+   "quote": "(2017) and released in the tensor2tensor library.1 Because the use of Transformers has become common and our implementation is almost identical to the original, we will omit an exhaustive background description of the model architecture and refer readers to Vaswani et al.",
+   "page": 3,
+   "anchor": "p03-b036",
+   "section": "method"
+  },
+  {
+   "quote": "Critically, however, the BERT Transformer uses bidirectional self-attention, while the GPT Transformer uses constrained self-attention where every token can only attend to context to its left.4",
+   "page": 3,
+   "anchor": "p03-b039",
+   "section": "method"
+  },
+  {
+   "quote": "1https://github.com/tensorﬂow/tensor2tensor 2http://nlp.seas.harvard.edu/2018/04/03/attention.html 3In all cases we set the feed-forward/ﬁlter size to be 4H, i.e., 3072 for the H = 768 and 4096 for the H = 1024.",
+   "page": 3,
+   "anchor": "p03-b040",
+   "section": "method"
+  },
+  {
+   "quote": "We use WordPiece embeddings (Wu et al., 2016) with a 30,000 token vocabulary.",
+   "page": 4,
+   "anchor": "p04-b002",
+   "section": "method"
+  },
+  {
+   "quote": "Second, we add a learned embedding to every token indicating whether it belongs to sentence A or sentence B.",
+   "page": 4,
+   "anchor": "p04-b002",
+   "section": "method"
+  },
+  {
+   "quote": "We compute a standard classiﬁcation loss with C and W, i.e., log(softmax(CW T )).",
+   "page": 5,
+   "anchor": "p05-b017",
+   "section": "experiment"
+  },
+  {
+   "quote": "We use a batch size of 32 and ﬁne-tune for 3 epochs over the data for all GLUE tasks.",
+   "page": 6,
+   "anchor": "p06-b003",
+   "section": "experiment"
+  },
+  {
+   "quote": "With random restarts, we use the same pre-trained checkpoint but perform different ﬁne-tuning data shufﬂing and classiﬁer layer initialization.9",
+   "page": 6,
+   "anchor": "p06-b003",
+   "section": "experiment"
+  },
+  {
+   "quote": "We ﬁnd that BERTLARGE signiﬁcantly outperforms BERTBASE across all tasks, especially those with very little training data.",
+   "page": 6,
+   "anchor": "p06-b004",
+   "section": "experiment"
+  },
+  {
+   "quote": "The training objective is the sum of the log-likelihoods of the correct start and end positions.",
+   "page": 6,
+   "anchor": "p06-b012",
+   "section": "experiment"
+  },
+  {
+   "quote": "We use a simple approach to extend the SQuAD v1.1 BERT model for this task.",
+   "page": 7,
+   "anchor": "p07-b014",
+   "section": "experiment"
+  },
+  {
+   "quote": "We ﬁne-tune the model for 3 epochs with a learning rate of 2e-5 and a batch size of 16.",
+   "page": 7,
+   "anchor": "p07-b026",
+   "section": "experiment"
+  },
+  {
+   "quote": "We demonstrate the importance of the deep bidirectionality of BERT by evaluating two pretraining objectives using exactly the same pretraining data, ﬁne-tuning scheme, and hyperparameters as BERTBASE:",
+   "page": 8,
+   "anchor": "p08-b007",
+   "section": "experiment"
+  },
+  {
+   "quote": "This is directly comparable to OpenAI GPT, but using our larger training dataset, our input representation, and our ﬁne-tuning scheme.",
+   "page": 8,
+   "anchor": "p08-b008",
+   "section": "experiment"
+  },
+  {
+   "quote": "Next, we evaluate the impact of training bidirectional representations by comparing “No NSP” to “LTR & No NSP”.",
+   "page": 8,
+   "anchor": "p08-b009",
+   "section": "experiment"
+  },
+  {
+   "quote": "In order to make a good faith attempt at strengthening the LTR system, we added a randomly initialized BiLSTM on top.",
+   "page": 8,
+   "anchor": "p08-b010",
+   "section": "experiment"
+  },
+  {
+   "quote": "We trained a number of BERT models with a differing number of layers, hidden units, and attention heads, while otherwise using the same hyperparameters and training procedure as described previously.",
+   "page": 8,
+   "anchor": "p08-b014",
+   "section": "experiment"
+  },
+  {
+   "quote": "We can see that larger models lead to a strict accuracy improvement across all four datasets, even for MRPC which only has 3,600 labeled training examples, and is substantially different from the pre-training tasks.",
+   "page": 8,
+   "anchor": "p08-b015",
+   "section": "experiment"
+  },
+  {
+   "quote": "It has long been known that increasing the model size will lead to continual improvements on large-scale tasks such as machine translation and language modeling, which is demonstrated by the LM perplexity of held-out training data shown in Table 6.",
+   "page": 8,
+   "anchor": "p08-b016",
+   "section": "experiment"
+  },
+  {
+   "quote": "However, we believe that this is the ﬁrst work to demonstrate convincingly that scaling to extreme model sizes also leads to large improvements on very small scale tasks, provided that the model has been sufﬁ- ciently pre-trained.",
+   "page": 8,
+   "anchor": "p08-b016",
+   "section": "experiment"
+  },
+  {
+   "quote": "Second, there are major computational beneﬁts to pre-compute an expensive representation of the training data once and then run many experiments with cheaper models on top of this representation.",
+   "page": 9,
+   "anchor": "p09-b003",
+   "section": "experiment"
+  },
+  {
+   "quote": "In the input to BERT, we use a case-preserving WordPiece model, and we include the maximal document context provided by the data.",
+   "page": 9,
+   "anchor": "p09-b004",
+   "section": "experiment"
+  },
+  {
+   "quote": "We use the representation of the ﬁrst sub-token as the input to the token-level classiﬁer over the NER label set.",
+   "page": 9,
+   "anchor": "p09-b016",
+   "section": "experiment"
+  },
+  {
+   "quote": "To ablate the ﬁne-tuning approach, we apply the feature-based approach by extracting the activations from one or more layers without ﬁne-tuning any parameters of BERT.",
+   "page": 9,
+   "anchor": "p09-b017",
+   "section": "experiment"
+  },
+  {
+   "quote": "Recent empirical improvements due to transfer learning with language models have demonstrated that rich, unsupervised pre-training is an integral part of many language understanding systems.",
+   "page": 9,
+   "anchor": "p09-b020",
+   "section": "experiment"
+  }
+ ],
+ "hyperparameters": [
+  {
+   "name": "training steps",
+   "value": null,
+   "verbatim": false,
+   "quote": "There are two steps in our framework: pre-training and ﬁne-tuning.",
+   "page": 3,
+   "anchor": "p03-b033"
+  },
+  {
+   "name": "parameters",
+   "value": null,
+   "verbatim": false,
+   "quote": "For ﬁnetuning, the BERT model is ﬁrst initialized with the pre-trained parameters, and all of the parameters are ﬁne-tuned using labeled data from the downstream tasks.",
+   "page": 3,
+   "anchor": "p03-b033"
+  },
+  {
+   "name": "layers",
+   "value": null,
+   "verbatim": false,
+   "quote": "In this work, we denote the number of layers (i.e., Transformer blocks) as L, the hidden size as H, and the number of self-attention heads as A.3",
+   "page": 3,
+   "anchor": "p03-b037"
+  },
+  {
+   "name": "attention heads",
+   "value": null,
+   "verbatim": false,
+   "quote": "In this work, we denote the number of layers (i.e., Transformer blocks) as L, the hidden size as H, and the number of self-attention heads as A.3",
+   "page": 3,
+   "anchor": "p03-b037"
+  },
+  {
+   "name": "hidden size",
+   "value": null,
+   "verbatim": false,
+   "quote": "In this work, we denote the number of layers (i.e., Transformer blocks) as L, the hidden size as H, and the number of self-attention heads as A.3",
+   "page": 3,
+   "anchor": "p03-b037"
+  },
+  {
+   "name": "parameters",
+   "value": "110",
+   "verbatim": true,
+   "quote": "We primarily report results on two model sizes: BERTBASE (L=12, H=768, A=12, Total Parameters=110M) and BERTLARGE (L=24, H=1024, A=16, Total Parameters=340M).",
+   "page": 3,
+   "anchor": "p03-b038"
+  },
+  {
+   "name": "hidden size",
+   "value": "12",
+   "verbatim": true,
+   "quote": "We primarily report results on two model sizes: BERTBASE (L=12, H=768, A=12, Total Parameters=110M) and BERTLARGE (L=24, H=1024, A=16, Total Parameters=340M).",
+   "page": 3,
+   "anchor": "p03-b038"
+  },
+  {
+   "name": "batch size",
+   "value": "32",
+   "verbatim": true,
+   "quote": "We use a batch size of 32 and ﬁne-tune for 3 epochs over the data for all GLUE tasks.",
+   "page": 6,
+   "anchor": "p06-b003"
+  },
+  {
+   "name": "epochs",
+   "value": "32",
+   "verbatim": true,
+   "quote": "We use a batch size of 32 and ﬁne-tune for 3 epochs over the data for all GLUE tasks.",
+   "page": 6,
+   "anchor": "p06-b003"
+  },
+  {
+   "name": "learning rate",
+   "value": "5",
+   "verbatim": true,
+   "quote": "For each task, we selected the best ﬁne-tuning learning rate (among 5e-5, 4e-5, 3e-5, and 2e-5) on the Dev set.",
+   "page": 6,
+   "anchor": "p06-b003"
+  },
+  {
+   "name": "hidden size",
+   "value": "5.2",
+   "verbatim": true,
+   "quote": "The effect of model size is explored more thoroughly in Section 5.2.",
+   "page": 6,
+   "anchor": "p06-b004"
+  },
+  {
+   "name": "epochs",
+   "value": "5",
+   "verbatim": true,
+   "quote": "We ﬁne-tune for 3 epochs with a learning rate of 5e-5 and a batch size of 32.",
+   "page": 6,
+   "anchor": "p06-b012"
+  },
+  {
+   "name": "batch size",
+   "value": "48",
+   "verbatim": true,
+   "quote": "We ﬁne-tuned for 2 epochs with a learning rate of 5e-5 and a batch size of 48.",
+   "page": 7,
+   "anchor": "p07-b021"
+  },
+  {
+   "name": "batch size",
+   "value": "16",
+   "verbatim": true,
+   "quote": "We ﬁne-tune the model for 3 epochs with a learning rate of 2e-5 and a batch size of 16.",
+   "page": 7,
+   "anchor": "p07-b026"
+  },
+  {
+   "name": "learning rate",
+   "value": "2",
+   "verbatim": true,
+   "quote": "We ﬁne-tune the model for 3 epochs with a learning rate of 2e-5 and a batch size of 16.",
+   "page": 7,
+   "anchor": "p07-b026"
+  },
+  {
+   "name": "epochs",
+   "value": "2",
+   "verbatim": true,
+   "quote": "We ﬁne-tune the model for 3 epochs with a learning rate of 2e-5 and a batch size of 16.",
+   "page": 7,
+   "anchor": "p07-b026"
+  },
+  {
+   "name": "parameters",
+   "value": "2017",
+   "verbatim": true,
+   "quote": "(2017) is (L=6, H=1024, A=16) with 100M parameters for the encoder, and the largest Transformer we have found in the literature is (L=64, H=512, A=2) with 235M parameters (Al-Rfou et al., 2018).",
+   "page": 8,
+   "anchor": "p08-b015"
+  },
+  {
+   "name": "parameters",
+   "value": "340",
+   "verbatim": true,
+   "quote": "By contrast, BERTBASE contains 110M parameters and BERTLARGE contains 340M parameters.",
+   "page": 8,
+   "anchor": "p08-b015"
+  },
+  {
+   "name": "hidden size",
+   "value": "200",
+   "verbatim": true,
+   "quote": "(2016) mentioned in passing that increasing hidden dimension size from 200 to 600 helped, but increasing further to 1,000 did not bring further improvements.",
+   "page": 9,
+   "anchor": "p09-b001"
+  },
+  {
+   "name": "layers",
+   "value": "95.5",
+   "verbatim": true,
+   "quote": "Embeddings 91.0 - Second-to-Last Hidden 95.6 - Last Hidden 94.9 - Weighted Sum Last Four Hidden 95.9 - Concat Last Four Hidden 96.1 - Weighted Sum All 12 Layers 95.5 -",
+   "page": 9,
+   "anchor": "p09-b014"
+  },
+  {
+   "name": "layers",
+   "value": "0.3",
+   "verbatim": true,
+   "quote": "The best performing method concatenates the token representations from the top four hidden layers of the pre-trained Transformer, which is only 0.3 F1 behind ﬁne-tuning the entire model.",
+   "page": 9,
+   "anchor": "p09-b018"
+  }
+ ],
+ "datasets": [
+  {
+   "name": "GLUE",
+   "page": 5,
+   "anchor": "p05-b016",
+   "quote": "The General Language Understanding Evaluation (GLUE) benchmark (Wang et al., 2018a) is a collection of diverse natural language understanding tasks."
+  },
+  {
+   "name": "GLUE",
+   "page": 5,
+   "anchor": "p05-b016",
+   "quote": "Detailed descriptions of GLUE datasets are included in Appendix B.1."
+  },
+  {
+   "name": "GLUE",
+   "page": 5,
+   "anchor": "p05-b017",
+   "quote": "To ﬁne-tune on GLUE, we represent the input sequence (for single sentence or sentence pairs) as described in Section 3, and use the ﬁnal hidden vector C ∈ RH corresponding to the ﬁrst input token ([CLS]) as the aggregate representation."
+  },
+  {
+   "name": "MNLI",
+   "page": 6,
+   "anchor": "p06-b001",
+   "quote": "System MNLI-(m/mm) QQP QNLI SST-2 CoLA STS-B MRPC RTE Average 392k 363k 108k 67k 8.5k 5.7k 3.5k 2.5k - Pre-OpenAI SOTA 80.6/80.1 66.1 82.3 93.2 35.0 81.0 86.0 61.7 74.0 BiLSTM+ELMo+Attn 76.4/76.1 64.8 79.8 90.4 36.0 73.3 84.9 56.8 71.0 OpenAI GPT 82.1/81.4 70.3 87.4 91.3 45.4 80.0 82.3 56.0 75.1 BERTBASE 84.6/83.4 71.2 90.5 93.5 52.1 85.8 88.9 66.4 79.6 BERTLARGE 86.7/85.9 72.1 92.7 94.9 60.5 86.5 89.3 70.1 82.1"
+  },
+  {
+   "name": "QQP",
+   "page": 6,
+   "anchor": "p06-b001",
+   "quote": "System MNLI-(m/mm) QQP QNLI SST-2 CoLA STS-B MRPC RTE Average 392k 363k 108k 67k 8.5k 5.7k 3.5k 2.5k - Pre-OpenAI SOTA 80.6/80.1 66.1 82.3 93.2 35.0 81.0 86.0 61.7 74.0 BiLSTM+ELMo+Attn 76.4/76.1 64.8 79.8 90.4 36.0 73.3 84.9 56.8 71.0 OpenAI GPT 82.1/81.4 70.3 87.4 91.3 45.4 80.0 82.3 56.0 75.1 BERTBASE 84.6/83.4 71.2 90.5 93.5 52.1 85.8 88.9 66.4 79.6 BERTLARGE 86.7/85.9 72.1 92.7 94.9 60.5 86.5 89.3 70.1 82.1"
+  },
+  {
+   "name": "QNLI",
+   "page": 6,
+   "anchor": "p06-b001",
+   "quote": "System MNLI-(m/mm) QQP QNLI SST-2 CoLA STS-B MRPC RTE Average 392k 363k 108k 67k 8.5k 5.7k 3.5k 2.5k - Pre-OpenAI SOTA 80.6/80.1 66.1 82.3 93.2 35.0 81.0 86.0 61.7 74.0 BiLSTM+ELMo+Attn 76.4/76.1 64.8 79.8 90.4 36.0 73.3 84.9 56.8 71.0 OpenAI GPT 82.1/81.4 70.3 87.4 91.3 45.4 80.0 82.3 56.0 75.1 BERTBASE 84.6/83.4 71.2 90.5 93.5 52.1 85.8 88.9 66.4 79.6 BERTLARGE 86.7/85.9 72.1 92.7 94.9 60.5 86.5 89.3 70.1 82.1"
+  },
+  {
+   "name": "SST-2",
+   "page": 6,
+   "anchor": "p06-b001",
+   "quote": "System MNLI-(m/mm) QQP QNLI SST-2 CoLA STS-B MRPC RTE Average 392k 363k 108k 67k 8.5k 5.7k 3.5k 2.5k - Pre-OpenAI SOTA 80.6/80.1 66.1 82.3 93.2 35.0 81.0 86.0 61.7 74.0 BiLSTM+ELMo+Attn 76.4/76.1 64.8 79.8 90.4 36.0 73.3 84.9 56.8 71.0 OpenAI GPT 82.1/81.4 70.3 87.4 91.3 45.4 80.0 82.3 56.0 75.1 BERTBASE 84.6/83.4 71.2 90.5 93.5 52.1 85.8 88.9 66.4 79.6 BERTLARGE 86.7/85.9 72.1 92.7 94.9 60.5 86.5 89.3 70.1 82.1"
+  },
+  {
+   "name": "CoLA",
+   "page": 6,
+   "anchor": "p06-b001",
+   "quote": "System MNLI-(m/mm) QQP QNLI SST-2 CoLA STS-B MRPC RTE Average 392k 363k 108k 67k 8.5k 5.7k 3.5k 2.5k - Pre-OpenAI SOTA 80.6/80.1 66.1 82.3 93.2 35.0 81.0 86.0 61.7 74.0 BiLSTM+ELMo+Attn 76.4/76.1 64.8 79.8 90.4 36.0 73.3 84.9 56.8 71.0 OpenAI GPT 82.1/81.4 70.3 87.4 91.3 45.4 80.0 82.3 56.0 75.1 BERTBASE 84.6/83.4 71.2 90.5 93.5 52.1 85.8 88.9 66.4 79.6 BERTLARGE 86.7/85.9 72.1 92.7 94.9 60.5 86.5 89.3 70.1 82.1"
+  },
+  {
+   "name": "RTE",
+   "page": 6,
+   "anchor": "p06-b001",
+   "quote": "System MNLI-(m/mm) QQP QNLI SST-2 CoLA STS-B MRPC RTE Average 392k 363k 108k 67k 8.5k 5.7k 3.5k 2.5k - Pre-OpenAI SOTA 80.6/80.1 66.1 82.3 93.2 35.0 81.0 86.0 61.7 74.0 BiLSTM+ELMo+Attn 76.4/76.1 64.8 79.8 90.4 36.0 73.3 84.9 56.8 71.0 OpenAI GPT 82.1/81.4 70.3 87.4 91.3 45.4 80.0 82.3 56.0 75.1 BERTBASE 84.6/83.4 71.2 90.5 93.5 52.1 85.8 88.9 66.4 79.6 BERTLARGE 86.7/85.9 72.1 92.7 94.9 60.5 86.5 89.3 70.1 82.1"
+  },
+  {
+   "name": "GLUE",
+   "page": 6,
+   "anchor": "p06-b003",
+   "quote": "We use a batch size of 32 and ﬁne-tune for 3 epochs over the data for all GLUE tasks."
+  },
+  {
+   "name": "GLUE",
+   "page": 6,
+   "anchor": "p06-b004",
+   "quote": "For the largest and most widely reported GLUE task, MNLI, BERT obtains a 4.6% absolute accuracy improvement."
+  },
+  {
+   "name": "MNLI",
+   "page": 6,
+   "anchor": "p06-b004",
+   "quote": "For the largest and most widely reported GLUE task, MNLI, BERT obtains a 4.6% absolute accuracy improvement."
+  },
+  {
+   "name": "GLUE",
+   "page": 6,
+   "anchor": "p06-b004",
+   "quote": "On the ofﬁcial GLUE leaderboard10, BERTLARGE obtains a score of 80.5, compared to OpenAI GPT, which obtains 72.8 as of the date of writing."
+  },
+  {
+   "name": "SQuAD v1.1",
+   "page": 6,
+   "anchor": "p06-b006",
+   "quote": "The Stanford Question Answering Dataset (SQuAD v1.1) is a collection of 100k crowdsourced question/answer pairs (Rajpurkar et al., 2016)."
+  },
+  {
+   "name": "TriviaQA",
+   "page": 7,
+   "anchor": "p07-b004",
+   "quote": "Ours BERTBASE (Single) 80.8 88.5 - - BERTLARGE (Single) 84.1 90.9 - - BERTLARGE (Ensemble) 85.8 91.8 - - BERTLARGE (Sgl.+TriviaQA) 84.2 91.1 85.1 91.8 BERTLARGE (Ens.+TriviaQA) 86.2 92.2 87.4 93.2"
+  },
+  {
+   "name": "TriviaQA",
+   "page": 7,
+   "anchor": "p07-b004",
+   "quote": "Ours BERTBASE (Single) 80.8 88.5 - - BERTLARGE (Single) 84.1 90.9 - - BERTLARGE (Ensemble) 85.8 91.8 - - BERTLARGE (Sgl.+TriviaQA) 84.2 91.1 85.1 91.8 BERTLARGE (Ens.+TriviaQA) 86.2 92.2 87.4 93.2"
+  },
+  {
+   "name": "SQuAD 2.0",
+   "page": 7,
+   "anchor": "p07-b013",
+   "quote": "The SQuAD 2.0 task extends the SQuAD 1.1 problem deﬁnition by allowing for the possibility that no short answer exists in the provided paragraph, making the problem more realistic."
+  },
+  {
+   "name": "SQuAD 1.1",
+   "page": 7,
+   "anchor": "p07-b013",
+   "quote": "The SQuAD 2.0 task extends the SQuAD 1.1 problem deﬁnition by allowing for the possibility that no short answer exists in the provided paragraph, making the problem more realistic."
+  },
+  {
+   "name": "SQuAD v1.1",
+   "page": 7,
+   "anchor": "p07-b014",
+   "quote": "We use a simple approach to extend the SQuAD v1.1 BERT model for this task."
+  },
+  {
+   "name": "TriviaQA",
+   "page": 7,
+   "anchor": "p07-b021",
+   "quote": "We did not use TriviaQA data for this model."
+  },
+  {
+   "name": "SWAG",
+   "page": 7,
+   "anchor": "p07-b024",
+   "quote": "The Situations With Adversarial Generations (SWAG) dataset contains 113k sentence-pair completion examples that evaluate grounded commonsense inference (Zellers et al., 2018)."
+  },
+  {
+   "name": "SWAG",
+   "page": 7,
+   "anchor": "p07-b025",
+   "quote": "When ﬁne-tuning on the SWAG dataset, we construct four input sequences, each containing the concatenation of the given sentence (sentence A) and a possible continuation (sentence B)."
+  },
+  {
+   "name": "QNLI",
+   "page": 8,
+   "anchor": "p08-b009",
+   "quote": "In Table 5, we show that removing NSP hurts performance signiﬁcantly on QNLI, MNLI, and SQuAD 1.1."
+  },
+  {
+   "name": "MNLI",
+   "page": 8,
+   "anchor": "p08-b009",
+   "quote": "In Table 5, we show that removing NSP hurts performance signiﬁcantly on QNLI, MNLI, and SQuAD 1.1."
+  },
+  {
+   "name": "SQuAD 1.1",
+   "page": 8,
+   "anchor": "p08-b009",
+   "quote": "In Table 5, we show that removing NSP hurts performance signiﬁcantly on QNLI, MNLI, and SQuAD 1.1."
+  },
+  {
+   "name": "SQuAD",
+   "page": 8,
+   "anchor": "p08-b009",
+   "quote": "The LTR model performs worse than the MLM model on all tasks, with large drops on MRPC and SQuAD."
+  },
+  {
+   "name": "SQuAD",
+   "page": 8,
+   "anchor": "p08-b010",
+   "quote": "For SQuAD it is intuitively clear that a LTR model will perform poorly at token predictions, since the token-level hidden states have no rightside context."
+  },
+  {
+   "name": "SQuAD",
+   "page": 8,
+   "anchor": "p08-b010",
+   "quote": "This does signiﬁcantly improve results on SQuAD, but the"
+  },
+  {
+   "name": "GLUE",
+   "page": 8,
+   "anchor": "p08-b011",
+   "quote": "The BiLSTM hurts performance on the GLUE tasks."
+  },
+  {
+   "name": "GLUE",
+   "page": 8,
+   "anchor": "p08-b015",
+   "quote": "Results on selected GLUE tasks are shown in Table 6."
+  },
+  {
+   "name": "CoNLL",
+   "page": 9,
+   "anchor": "p09-b004",
+   "quote": "In this section, we compare the two approaches by applying BERT to the CoNLL-2003 Named Entity Recognition (NER) task (Tjong Kim Sang and De Meulder, 2003)."
+  }
+ ],
+ "metrics": [
+  {
+   "name": "accuracy",
+   "value": null,
+   "page": 6,
+   "anchor": "p06-b004",
+   "quote": "Both BERTBASE and BERTLARGE outperform all systems on all tasks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy improvement over the prior state of the art."
+  },
+  {
+   "name": "accuracy",
+   "value": null,
+   "page": 6,
+   "anchor": "p06-b004",
+   "quote": "For the largest and most widely reported GLUE task, MNLI, BERT obtains a 4.6% absolute accuracy improvement."
+  },
+  {
+   "name": "F1",
+   "value": "1.3",
+   "page": 6,
+   "anchor": "p06-b014",
+   "quote": "Our best performing system outperforms the top leaderboard system by +1.5 F1 in ensembling and +1.3 F1 as a single system."
+  },
+  {
+   "name": "F1",
+   "value": null,
+   "page": 6,
+   "anchor": "p06-b014",
+   "quote": "Our best performing system outperforms the top leaderboard system by +1.5 F1 in ensembling and +1.3 F1 as a single system."
+  },
+  {
+   "name": "F1",
+   "value": null,
+   "page": 6,
+   "anchor": "p06-b014",
+   "quote": "In fact, our single BERT model outperforms the top ensemble system in terms of F1 score."
+  },
+  {
+   "name": "F1",
+   "value": null,
+   "page": 7,
+   "anchor": "p07-b011",
+   "quote": "tuning data, we only lose 0.1-0.4 F1, still outperforming all existing systems by a wide margin.12"
+  },
+  {
+   "name": "F1",
+   "value": null,
+   "page": 7,
+   "anchor": "p07-b021",
+   "quote": "We predict a non-null answer when ˆ si,j > snull + τ, where the threshold τ is selected on the dev set to maximize F1."
+  },
+  {
+   "name": "F1",
+   "value": null,
+   "page": 7,
+   "anchor": "p07-b022",
+   "quote": "We observe a +5.1 F1 improvement over the previous best system."
+  },
+  {
+   "name": "accuracy",
+   "value": null,
+   "page": 8,
+   "anchor": "p08-b014",
+   "quote": "In this section, we explore the effect of model size on ﬁne-tuning task accuracy."
+  },
+  {
+   "name": "accuracy",
+   "value": "5",
+   "page": 8,
+   "anchor": "p08-b015",
+   "quote": "In this table, we report the average Dev Set accuracy from 5 random restarts of ﬁne-tuning."
+  },
+  {
+   "name": "accuracy",
+   "value": null,
+   "page": 8,
+   "anchor": "p08-b015",
+   "quote": "We can see that larger models lead to a strict accuracy improvement across all four datasets, even for MRPC which only has 3,600 labeled training examples, and is substantially different from the pre-training tasks."
+  },
+  {
+   "name": "perplexity",
+   "value": null,
+   "page": 8,
+   "anchor": "p08-b016",
+   "quote": "It has long been known that increasing the model size will lead to continual improvements on large-scale tasks such as machine translation and language modeling, which is demonstrated by the LM perplexity of held-out training data shown in Table 6."
+  },
+  {
+   "name": "F1",
+   "value": null,
+   "page": 9,
+   "anchor": "p09-b018",
+   "quote": "The best performing method concatenates the token representations from the top four hidden layers of the pre-trained Transformer, which is only 0.3 F1 behind ﬁne-tuning the entire model."
+  }
+ ],
+ "results": [
+  {
+   "dataset": null,
+   "metric": "F1",
+   "value": "1.3",
+   "page": 6,
+   "anchor": "p06-b014",
+   "quote": "Our best performing system outperforms the top leaderboard system by +1.5 F1 in ensembling and +1.3 F1 as a single system."
+  },
+  {
+   "dataset": null,
+   "metric": "accuracy",
+   "value": "5",
+   "page": 8,
+   "anchor": "p08-b015",
+   "quote": "In this table, we report the average Dev Set accuracy from 5 random restarts of ﬁne-tuning."
+  }
+ ],
+ "reproducibility": [
+  {
+   "item": "learning rate",
+   "stated": true,
+   "why": "学习率缺失则无法复现训练"
+  },
+  {
+   "item": "batch size",
+   "stated": true,
+   "why": "批大小影响显存与收敛"
+  },
+  {
+   "item": "epochs",
+   "stated": true,
+   "why": "训练轮数缺失则无法界定预算"
+  },
+  {
+   "item": "optimizer",
+   "stated": false,
+   "why": "优化器缺失则无法复现更新规则"
+  },
+  {
+   "item": "warmup",
+   "stated": false,
+   "why": "warmup 策略影响早期稳定性"
+  },
+  {
+   "item": "random seed",
+   "stated": false,
+   "why": "随机种子缺失则结果不可逐位复现"
+  },
+  {
+   "item": "code/data availability",
+   "stated": true,
+   "why": "代码与数据可得性影响可复现性"
+  }
+ ],
+ "counts": {
+  "steps": 27,
+  "hyperparameters": 21,
+  "datasets": 31,
+  "metrics": 13,
+  "results": 2,
+  "gaps": 3
+ },
+ "status": "ok"
+}

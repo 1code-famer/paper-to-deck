@@ -1,0 +1,81 @@
+{
+ "draft": "sections.md",
+ "checks": {
+  "R1_structure": {
+   "pass": true,
+   "detail": []
+  },
+  "R2_provenance": {
+   "pass": true,
+   "detail": []
+  },
+  "R3_hyperparams": {
+   "pass": true,
+   "detail": []
+  },
+  "R4_results": {
+   "pass": true,
+   "detail": []
+  },
+  "R5_coverage": {
+   "pass": false,
+   "detail": [
+    "no dataset identified",
+    "no metric identified"
+   ]
+  },
+  "R6_numbers": {
+   "pass": false,
+   "detail": [
+    "number 2.1 in draft not found in the paper",
+    "number 2.2 in draft not found in the paper"
+   ]
+  },
+  "R7_gaps": {
+   "pass": true,
+   "detail": []
+  },
+  "R8_counts": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "issues": [
+  {
+   "check": "R5_coverage",
+   "detail": [
+    "no dataset identified",
+    "no metric identified"
+   ],
+   "severity": "soft"
+  },
+  {
+   "check": "R6_numbers",
+   "detail": [
+    "number 2.1 in draft not found in the paper",
+    "number 2.2 in draft not found in the paper"
+   ],
+   "severity": "soft"
+  }
+ ],
+ "passed": true,
+ "summary": {
+  "R1_structure": "pass",
+  "R2_provenance": "pass",
+  "R3_hyperparams": "pass",
+  "R4_results": "pass",
+  "R5_coverage": "fail",
+  "R6_numbers": "fail",
+  "R7_gaps": "pass",
+  "R8_counts": "pass"
+ },
+ "counts": {
+  "claims": 0,
+  "steps": 0,
+  "hyperparameters": 0,
+  "datasets": 0,
+  "metrics": 0,
+  "results": 0,
+  "reproducibility_gaps": 7
+ }
+}

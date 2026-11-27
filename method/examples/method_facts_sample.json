@@ -1,0 +1,192 @@
+{
+ "_comment": "示例数据：截取一次真实抽取的前若干条，仅说明字段结构，不是正式案例结果。",
+ "paper": {
+  "title": "Attention Is All You Need",
+  "pages": 15,
+  "pdf": "D:\\ppt-work\\testdata\\attention.pdf"
+ },
+ "steps": [
+  {
+   "quote": "At each step the model is auto-regressive [10], consuming the previously generated symbols as additional input when generating the next.",
+   "page": 2,
+   "anchor": "p02-b012",
+   "section": "method"
+  },
+  {
+   "quote": "We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1].",
+   "page": 3,
+   "anchor": "p03-b004",
+   "section": "method"
+  },
+  {
+   "quote": "To facilitate these residual connections, all sub-layers in the model, as well as the embedding layers, produce outputs of dimension dmodel = 512.",
+   "page": 3,
+   "anchor": "p03-b004",
+   "section": "method"
+  }
+ ],
+ "hyperparameters": [
+  {
+   "name": "layers",
+   "value": null,
+   "verbatim": false,
+   "quote": "The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively.",
+   "page": 3,
+   "anchor": "p03-b002"
+  },
+  {
+   "name": "layers",
+   "value": "6",
+   "verbatim": true,
+   "quote": "Encoder: The encoder is composed of a stack of N = 6 identical layers.",
+   "page": 3,
+   "anchor": "p03-b004"
+  },
+  {
+   "name": "layers",
+   "value": "1",
+   "verbatim": true,
+   "quote": "We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1].",
+   "page": 3,
+   "anchor": "p03-b004"
+  },
+  {
+   "name": "layers",
+   "value": "8",
+   "verbatim": true,
+   "quote": "In this work we employ h = 8 parallel attention layers, or heads.",
+   "page": 5,
+   "anchor": "p05-b012"
+  },
+  {
+   "name": "attention heads",
+   "value": "8",
+   "verbatim": true,
+   "quote": "In this work we employ h = 8 parallel attention layers, or heads.",
+   "page": 5,
+   "anchor": "p05-b012"
+  },
+  {
+   "name": "parameters",
+   "value": null,
+   "verbatim": false,
+   "quote": "While the linear transformations are the same across different positions, they use different parameters from layer to layer.",
+   "page": 5,
+   "anchor": "p05-b021"
+  }
+ ],
+ "datasets": [
+  {
+   "name": "WMT 2014",
+   "page": 7,
+   "anchor": "p07-b007",
+   "quote": "We trained on the standard WMT 2014 English-German dataset consisting of about 4.5 million sentence pairs."
+  },
+  {
+   "name": "WMT 2014",
+   "page": 7,
+   "anchor": "p07-b007",
+   "quote": "For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and split tokens into a 32000 word-piece vocabulary [38]."
+  },
+  {
+   "name": "WMT 2014",
+   "page": 8,
+   "anchor": "p08-b016",
+   "quote": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4."
+  }
+ ],
+ "metrics": [
+  {
+   "name": "perplexity",
+   "value": null,
+   "page": 8,
+   "anchor": "p08-b013",
+   "quote": "This hurts perplexity, as the model learns to be more unsure, but improves accuracy and BLEU score."
+  },
+  {
+   "name": "accuracy",
+   "value": null,
+   "page": 8,
+   "anchor": "p08-b013",
+   "quote": "This hurts perplexity, as the model learns to be more unsure, but improves accuracy and BLEU score."
+  },
+  {
+   "name": "BLEU",
+   "value": null,
+   "page": 8,
+   "anchor": "p08-b013",
+   "quote": "This hurts perplexity, as the model learns to be more unsure, but improves accuracy and BLEU score."
+  }
+ ],
+ "results": [
+  {
+   "dataset": null,
+   "metric": "BLEU",
+   "value": "106",
+   "page": 9,
+   "anchor": "p09-b015",
+   "quote": "N dmodel dff h dk dv Pdrop ϵls train PPL BLEU params steps (dev) (dev) ×106"
+  },
+  {
+   "dataset": "WMT 2014",
+   "metric": "BLEU",
+   "value": "28.4",
+   "page": 8,
+   "anchor": "p08-b016",
+   "quote": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4."
+  },
+  {
+   "dataset": "WMT 2014",
+   "metric": "BLEU",
+   "value": "41.0",
+   "page": 8,
+   "anchor": "p08-b017",
+   "quote": "On the WMT 2014 English-to-French translation task, our big model achieves a BLEU score of 41.0, outperforming all of the previously published single models, at less than 1/4 the training cost of the previous state-of-the-art model."
+  }
+ ],
+ "reproducibility": [
+  {
+   "item": "learning rate",
+   "stated": true,
+   "why": "学习率缺失则无法复现训练"
+  },
+  {
+   "item": "batch size",
+   "stated": false,
+   "why": "批大小影响显存与收敛"
+  },
+  {
+   "item": "epochs",
+   "stated": false,
+   "why": "训练轮数缺失则无法界定预算"
+  },
+  {
+   "item": "optimizer",
+   "stated": true,
+   "why": "优化器缺失则无法复现更新规则"
+  },
+  {
+   "item": "warmup",
+   "stated": true,
+   "why": "warmup 策略影响早期稳定性"
+  },
+  {
+   "item": "random seed",
+   "stated": false,
+   "why": "随机种子缺失则结果不可逐位复现"
+  },
+  {
+   "item": "code/data availability",
+   "stated": false,
+   "why": "代码与数据可得性影响可复现性"
+  }
+ ],
+ "counts": {
+  "steps": 45,
+  "hyperparameters": 30,
+  "datasets": 6,
+  "metrics": 8,
+  "results": 3,
+  "gaps": 4
+ }
+}

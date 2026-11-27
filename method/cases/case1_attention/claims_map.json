@@ -1,0 +1,122 @@
+{
+ "draft": "sections.md",
+ "paper": {
+  "title": "Attention Is All You Need",
+  "pages": 15,
+  "pdf": "D:\\ppt-work\\testdata\\attention.pdf"
+ },
+ "claims": [
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "At each step the model is auto-regressive [10], consuming the previously generated symbols as additional input when generating the next.",
+   "anchor": "p02-b012",
+   "page": 2,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1].",
+   "anchor": "p03-b004",
+   "page": 3,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "To facilitate these residual connections, all sub-layers in the model, as well as the embedding layers, produce outputs of dimension dmodel = 512.",
+   "anchor": "p03-b004",
+   "page": 3,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "Similar to the encoder, we employ residual connections around each of the sub-layers, followed by layer normalization.",
+   "anchor": "p03-b005",
+   "page": 3,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "We compute the dot products of the query with all keys, divide each by √dk, and apply a softmax function to obtain the weights on the values.",
+   "anchor": "p04-b006",
+   "page": 4,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "In practice, we compute the attention function on a set of queries simultaneously, packed together into a matrix Q.",
+   "anchor": "p04-b007",
+   "page": 4,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "We compute the matrix of outputs as:",
+   "anchor": "p04-b007",
+   "page": 4,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions.",
+   "anchor": "p05-b002",
+   "page": 5,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "In this work we employ h = 8 parallel attention layers, or heads.",
+   "anchor": "p05-b012",
+   "page": 5,
+   "citations": []
+  },
+  {
+   "slot": "method",
+   "provenance": "extractive",
+   "text": "For each of these we use dk = dv = dmodel/h = 64.",
+   "anchor": "p05-b012",
+   "page": 5,
+   "citations": []
+  },
+  {
+   "slot": "result",
+   "provenance": "extractive",
+   "text": "N dmodel dff h dk dv Pdrop ϵls train PPL BLEU params steps (dev) (dev) ×106",
+   "anchor": "p09-b015",
+   "page": 9,
+   "citations": []
+  },
+  {
+   "slot": "result",
+   "provenance": "extractive",
+   "text": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4.",
+   "anchor": "p08-b016",
+   "page": 8,
+   "citations": []
+  },
+  {
+   "slot": "result",
+   "provenance": "extractive",
+   "text": "On the WMT 2014 English-to-French translation task, our big model achieves a BLEU score of 41.0, outperforming all of the previously published single models, at less than 1/4 the training cost of the previous state-of-the-art model.",
+   "anchor": "p08-b017",
+   "page": 8,
+   "citations": []
+  }
+ ],
+ "counts": {
+  "claims": 13,
+  "by_slot": {
+   "method": 10,
+   "result": 3
+  },
+  "gaps": 4
+ }
+}
