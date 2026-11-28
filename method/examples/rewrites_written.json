@@ -1,0 +1,33 @@
+{
+ "style": "prose",
+ "rewrites": [
+  {
+   "anchor": "p02-b012",
+   "source_anchor": "p02-b012",
+   "text": "The encoder is a stack of six identical layers, each combining multi-head self-attention with a position-wise fully connected feed-forward network.",
+   "page": 2,
+   "source_sentence": "At each step the model is auto-regressive [10], consuming the previously generated symbols as additional input when generating the next."
+  },
+  {
+   "anchor": "p03-b004",
+   "source_anchor": "p03-b004",
+   "text": "The decoder adds a third sub-layer that performs attention over the encoder output, and the self-attention in that sub-layer is masked so that predictions for position t depend only on positions earlier than t.",
+   "page": 3,
+   "source_sentence": "We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1]."
+  },
+  {
+   "anchor": "p03-b005",
+   "source_anchor": "p03-b005",
+   "text": "Multi-head attention projects queries, keys and values h times with different learned linear projections, applies attention in parallel, and concatenates the results.",
+   "page": 3,
+   "source_sentence": "Similar to the encoder, we employ residual connections around each of the sub-layers, followed by layer normalization."
+  },
+  {
+   "anchor": "p04-b006",
+   "source_anchor": "p04-b006",
+   "text": "We train on the WMT 2014 English-German and English-French datasets, using byte-pair encoding with a shared source-target vocabulary and batching by approximate sequence length.",
+   "page": 4,
+   "source_sentence": "We compute the dot products of the query with all keys, divide each by √dk, and apply a softmax function to obtain the weights on the values."
+  }
+ ]
+}

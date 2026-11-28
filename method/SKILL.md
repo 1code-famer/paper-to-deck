@@ -43,6 +43,20 @@ license: MIT
 | 结果三元组 | (数据集, 指标, 数值) 同句共现 | 三者都要在引文中逐字出现 |
 | 可复现性 | 学习率/批大小/轮数/优化器/warmup/随机种子/代码可得性 | 缺哪项就标`缺失`，不补 |
 
+## 写作模式（默认交付形态）
+
+```bash
+python scripts/method_extract.py  --model paper_model.json --out method_facts.json
+# 作者按 method_facts 的锚点写方法段，存成 rewrites.json：{"style":"prose","rewrites":[{anchor,text}]}
+python scripts/section_assemble.py --facts method_facts.json --rewrites rewrites.json \
+    --out sections.md --map claims_map.json
+python scripts/verify_method.py    --draft sections.md --map claims_map.json \
+    --facts method_facts.json --model paper_model.json
+```
+
+成稿模式下正文只放改写句，抽到的原文句进 `evidence_appendix.md`。
+**R9 检查**：方法段至少要有一段 ≥30 词的成段文字或 ≥2 句改写，否则判"仍是句子清单"。
+
 ## 校验（verify_method.py）
 
 | 检查 | 内容 | 严重度 |

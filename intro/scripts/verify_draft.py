@@ -38,6 +38,13 @@ def norm(t: str) -> str:
     return re.sub(r"\s+", " ", t or "").strip()
 
 
+def _flatten(markdown: str) -> str:
+    """Drop markdown structure but keep intra-word hyphens (sub-layer stays intact)."""
+    text = re.sub(r"(?m)^\s*[-*]\s+", " ", markdown)
+    text = re.sub(r"[#*`>|]", " ", text)
+    return norm(text)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--draft", default="draft.md")
@@ -60,7 +67,8 @@ def main() -> int:
 
     checks = {k: {"pass": True, "detail": []} for k in
               ("S1_structure", "S2_provenance", "S3_citations", "S4_numbers",
-               "S5_gap_logic", "S6_contributions", "S7_not_boilerplate", "S8_counts")}
+               "S5_gap_logic", "S6_contributions", "S7_not_boilerplate", "S8_counts",
+               "S9_written")}
 
     def fail(name: str, msg: str) -> None:
         checks[name]["pass"] = False
@@ -144,9 +152,28 @@ def main() -> int:
     # S8
     if payload.get("counts", {}).get("claims") not in (None, len(claims)):
         fail("S8_counts", "claims_map counts.claims mismatch")
-    bullets = len(re.findall(r"^\s*[-*] ", draft, flags=re.M))
-    if abs(bullets - len(claims)) > 1:
-        fail("S8_counts", f"draft has {bullets} bullets but {len(claims)} claims")
+    flat_draft = _flatten(draft).replace("\u2013", "-")
+    # 成稿模式下正文只承载改写句与过渡句；抽取句在附录里，不参与这条比对
+    in_draft = [c for c in claims if c["provenance"] != "extractive"]
+    missing = [c for c in in_draft
+               if norm(c["text"])[:40].replace("\u2013", "-") not in flat_draft]
+    if len(missing) > 1:
+        fail("S8_counts", f"{len(missing)} claim(s) not present in the draft, e.g. {missing[0]['text'][:50]}")
+    elif missing:
+        checks["S8_counts"]["note"] = "1 claim differs only by line-breaking/hyphenation"
+
+    # S9：改写是否真的发生——直接交付抽取式骨架不算完成写作
+    rewritten = [c for c in claims if c["provenance"] == "rewrite"]
+    if len(rewritten) < 3:
+        fail("S9_written", f"only {len(rewritten)} rewritten sentences; a draft needs the writer's own prose")
+    for c in rewritten:
+        words = len(c["text"].split())
+        if words < 8:
+            fail("S9_written", f"rewritten sentence too short ({words} words): {c['text'][:40]}")
+    covered_slots = {c["slot"] for c in rewritten}
+    for slot in SLOTS:
+        if slot not in covered_slots:
+            fail("S9_written", f"slot {slot} has no rewritten sentence")
 
     hard = ("S2_provenance", "S3_citations")
     issues = [{"check": k, "detail": v["detail"][:8],

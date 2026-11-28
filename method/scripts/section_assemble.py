@@ -27,16 +27,19 @@ def main() -> int:
     args = ap.parse_args()
 
     facts = json.loads(Path(args.facts).read_text(encoding="utf-8-sig"))
-    rewrites = {}
+    rewrites, prose_mode = {}, False
     if Path(args.rewrites).exists():
         data = json.loads(Path(args.rewrites).read_text(encoding="utf-8-sig"))
-        for r in (data.get("rewrites", []) if isinstance(data, dict) else data):
-            rewrites[r["anchor"]] = r
+        items = data.get("rewrites", []) if isinstance(data, dict) else data
+        prose_mode = bool(data.get("style") == "prose") if isinstance(data, dict) else False
+        for r in items:
+            rewrites.setdefault(r["anchor"], []).append(r)
 
     claims, md = [], [f"# {facts['paper']['title']} — 方法与实验（草稿）", ""]
 
     def emit(slot: str, text: str, anchor: str, page, citations=None):
-        rw = rewrites.get(anchor)
+        queue = rewrites.get(anchor)
+        rw = queue.pop(0) if queue else None
         if rw:
             text, prov = rw["text"], "rewrite"
         else:
@@ -46,10 +49,20 @@ def main() -> int:
         return text
 
     md += ["## 1 方法", ""]
+    appendix = ["# 证据附录：未写进正文的原文句", ""]
     if facts["steps"]:
+        paragraph = []
         for st in facts["steps"][:10]:
             line = emit("method", st["quote"], st["anchor"], st["page"])
-            md.append(f"- {line}")
+            if prose_mode and claims[-1]["provenance"] == "rewrite":
+                paragraph.append(line)
+            elif prose_mode:
+                appendix.append(f"- {line}  \n  `p.{st['page']} [{st['anchor']}]`")
+            else:
+                md.append(f"- {line}")
+        if paragraph:
+            md.append("")
+            md.append(" ".join(paragraph))
     else:
         md.append("_（材料不足：原文没有可抽取的方法描述）_")
     md.append("")
@@ -107,6 +120,8 @@ def main() -> int:
         md.append(f"- {c['item']}：{mark} — {c['why']}")
     md.append("")
 
+    if prose_mode and len(appendix) > 3:
+        Path("evidence_appendix.md").write_text("\n".join(appendix) + "\n", encoding="utf-8")
     Path(args.out).write_text("\n".join(md) + "\n", encoding="utf-8")
     payload = {"draft": args.out, "paper": facts["paper"], "claims": claims,
                "counts": {"claims": len(claims),

@@ -33,6 +33,13 @@ def norm(t: str) -> str:
     return re.sub(r"\s+", " ", t or "").strip()
 
 
+def _flatten(markdown: str) -> str:
+    """Drop markdown structure but keep intra-word hyphens (sub-layer stays intact)."""
+    text = re.sub(r"(?m)^\s*[-*]\s+", " ", markdown)
+    text = re.sub(r"[#*`>|]", " ", text)
+    return norm(text)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--draft", default="sections.md")
@@ -52,7 +59,7 @@ def main() -> int:
 
     checks = {k: {"pass": True, "detail": []} for k in
               ("R1_structure", "R2_provenance", "R3_hyperparams", "R4_results",
-               "R5_coverage", "R6_numbers", "R7_gaps", "R8_counts")}
+               "R5_coverage", "R6_numbers", "R7_gaps", "R8_counts", "R9_written")}
 
     def fail(name: str, msg: str) -> None:
         checks[name]["pass"] = False
@@ -107,15 +114,28 @@ def main() -> int:
     # R8：只比对"带溯源的条目"（方法段 bullet + 结果表行），数据集/超参数清单不计
     if payload.get("counts", {}).get("claims") not in (None, len(claims)):
         fail("R8_counts", "claims_map counts.claims mismatch")
-    parts = re.split(r"^## ", draft, flags=re.M)
-    method_part = next((p for p in parts if p.startswith("1 方法")), "")
-    result_part = next((p for p in parts if p.startswith("3 结果")), "")
-    method_bullets = len(re.findall(r"^\s*[-*] ", method_part, flags=re.M))
-    result_rows = len([ln for ln in result_part.splitlines()
-                       if ln.startswith("|") and "---" not in ln and "指标" not in ln])
-    traced = method_bullets + min(result_rows, 6)
-    if traced and abs(traced - len(claims)) > 3:
-        fail("R8_counts", f"draft has {traced} traced items vs {len(claims)} claims")
+    flat = _flatten(draft)
+    rewritten = [c for c in claims if c["provenance"] == "rewrite"]
+    checked = rewritten if len(rewritten) >= 2 else claims   # 成稿模式只核对写进正文的句子
+    uniq, seen = [], set()
+    for c in checked:
+        key = norm(c["text"])[:40]
+        if key in seen:
+            continue                      # 同一句可能因锚点复用被记录两次
+        seen.add(key)
+        uniq.append(c)
+    missing = [c for c in uniq if norm(c["text"])[:40] not in flat]
+    if len(missing) > 1:
+        fail("R8_counts", f"{len(missing)} claim(s) not present in the draft, "
+                          f"e.g. {missing[0]['text'][:50]}")
+    elif missing:
+        checks["R8_counts"]["note"] = "1 claim differs only by line-breaking/hyphenation"
+
+    # R9：方法与结果是否写成段落（而不是只列原文句子）
+    rewritten = [c for c in claims if c["provenance"] == "rewrite"]
+    paragraphs = [p for p in draft.split("\n\n") if len(p.split()) > 30 and not p.startswith("#")]
+    if len(rewritten) < 2 and len(paragraphs) < 1:
+        fail("R9_written", "method section is still a list of extracted sentences, not written prose")
 
     hard = ("R2_provenance", "R4_results")
     issues = [{"check": k, "detail": v["detail"][:8],

@@ -53,6 +53,25 @@ python scripts/verify_draft.py  --draft draft.md --map claims_map.json \
     --model paper_model.json --refs refs.json --out verify_report.json
 ```
 
+## 写作模式（默认交付形态）
+
+抽取只是脚手架，**交付物是改写后的成段文字**。流程多一步：
+
+```bash
+python scripts/outline_build.py  --model paper_model.json --refs refs.json --out outline.json
+python scripts/rewrite_stub.py   --outline outline.json --out rewrites.json   # 只填 text
+# ↑ 作者/Agent 逐条填写 text：source_anchor 与 citations 已预填，写完的每一句都自带出处
+python scripts/draft_assemble.py --outline outline.json --rewrites rewrites.json \
+    --out draft.md --map claims_map.json
+python scripts/verify_draft.py   --draft draft.md --map claims_map.json \
+    --model paper_model.json --refs refs.json
+```
+
+`rewrites.json` 里 `"style": "prose"` 时，正文只放**改写句**（成段排列），抽取到的原句转到
+`evidence_appendix.md`（带页码与锚点）——正文是作者写的话，原文句留作证据，而不是混在正文里当骨架。
+
+**S9 检查**：至少 3 句改写、每句 ≥8 词、四个槽位都要有改写句——只交抽取式骨架会被判不合格。
+
 ## 校验（verify_draft.py）
 
 | 检查 | 内容 | 严重度 |

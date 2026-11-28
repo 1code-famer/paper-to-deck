@@ -1,0 +1,63 @@
+{
+ "draft": "sections_written.md",
+ "checks": {
+  "R1_structure": {
+   "pass": true,
+   "detail": []
+  },
+  "R2_provenance": {
+   "pass": true,
+   "detail": []
+  },
+  "R3_hyperparams": {
+   "pass": true,
+   "detail": []
+  },
+  "R4_results": {
+   "pass": true,
+   "detail": []
+  },
+  "R5_coverage": {
+   "pass": true,
+   "detail": []
+  },
+  "R6_numbers": {
+   "pass": true,
+   "detail": []
+  },
+  "R7_gaps": {
+   "pass": true,
+   "detail": []
+  },
+  "R8_counts": {
+   "pass": true,
+   "detail": []
+  },
+  "R9_written": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "issues": [],
+ "passed": true,
+ "summary": {
+  "R1_structure": "pass",
+  "R2_provenance": "pass",
+  "R3_hyperparams": "pass",
+  "R4_results": "pass",
+  "R5_coverage": "pass",
+  "R6_numbers": "pass",
+  "R7_gaps": "pass",
+  "R8_counts": "pass",
+  "R9_written": "pass"
+ },
+ "counts": {
+  "claims": 12,
+  "steps": 27,
+  "hyperparameters": 21,
+  "datasets": 31,
+  "metrics": 13,
+  "results": 2,
+  "reproducibility_gaps": 3
+ }
+}

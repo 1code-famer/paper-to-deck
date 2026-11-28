@@ -24,6 +24,10 @@ import json
 import re
 from pathlib import Path
 
+JUNK_RE = re.compile(
+    r"^[†‡\*\u2020\u2021]|work performed while|we thank|grateful|acknowledg|"
+    r"^\d+\s|this work was supported|conference on neural|proceedings of|"
+    r"^\d{1,2}(st|nd|rd|th)\b|designed and implemented|proposed replacing", re.I)
 GAP_CUES = ("however", "but ", "fail", "remain", "lack", "limitation", "do not", "does not",
             "cannot", "unclear", "未", "尚", "但")
 CONTRIB_CUES = ("we propose", "we introduce", "we present", "we show", "we demonstrate",
@@ -71,8 +75,15 @@ def main() -> int:
         for sec in by_kind.get(kind, [])[:2]:
             for a in sec["blocks"]:
                 b = blocks.get(a)
-                if b and b.get("role") == "prose":
-                    out.append(b)
+                if not b or b.get("role") != "prose":
+                    continue
+                if JUNK_RE.search(b["text"].strip()[:60]):
+                    continue          # 致谢、脚注、编号列表不进引言
+                bbox = b.get("bbox") or []
+                page_h = b.get("page_height") or 0
+                if b["page"] == 1 and len(bbox) == 4 and page_h and bbox[1] > 0.80 * page_h:
+                    continue          # 首页底部 20%：作者贡献脚注、会议行
+                out.append(b)
         return out
 
     by_number = {e["number"]: e for e in entries if e.get("number")}
