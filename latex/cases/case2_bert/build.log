@@ -1,0 +1,13 @@
+note: Running TeX ...
+note: Running BibTeX on main.aux ...
+note: Rerunning TeX because bibtex was run ...
+note: Running xdvipdfmx ...
+note: Writing `main.pdf` (34.8837890625 KiB)
+note: Skipped writing 3 intermediate files (use --keep-intermediates to keep them)
+Fontconfig error: Cannot load default config file: No such file: (null)
+warning: main.tex:16: Overfull \hbox (421.31706pt too wide) in paragraph at lines 16--16
+warning: main.tex:76: Underfull \hbox (badness 10000) in paragraph at lines 76--76
+warning: errors were issued by BibTeX, but were ignored; use --print and/or --keep-logs for details.
+warning: main.tex:16: Overfull \hbox (421.31706pt too wide) in paragraph at lines 16--16
+warning: main.tex:76: Underfull \hbox (badness 10000) in paragraph at lines 76--76
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.

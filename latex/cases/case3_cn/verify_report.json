@@ -1,5 +1,5 @@
 {
- "dir": "tex",
+ "dir": "build",
  "checks": {
   "T1_source": {
    "pass": true,
@@ -37,8 +37,7 @@
   },
   "T9_compile": {
    "pass": true,
-   "detail": [],
-   "note": "no TeX engine on PATH — static checks only; the evaluation image provides latex-compiler"
+   "detail": []
   }
  },
  "issues": [],
@@ -55,8 +54,12 @@
   "T9_compile": "pass"
  },
  "compile": {
-  "engine": null,
-  "status": "no_toolchain"
+  "engine": "tectonic",
+  "status": "ok",
+  "errors": [],
+  "undefined": [],
+  "returncode": 0,
+  "pdf": true
  },
  "counts": {
   "sections": 1,
