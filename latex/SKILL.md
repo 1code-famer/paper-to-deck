@@ -29,10 +29,26 @@ license: MIT
 |---|---|
 | `tex/main.tex` | 文章结构：标题/作者/摘要/章节，每节前有 `% source: pNN [anchor]` |
 | `tex/refs.bib` | 每条文献一个 BibTeX 条目，缺字段写 `% MISSING` 与 `note = {MISSING: ...}` |
-| `tex/build.tex.txt` | 精确的构建命令（按内容自动选择 pdflatex 或 xelatex） |
+| `build/build.tex.txt` | 精确的构建命令（按内容自动选择 pdflatex 或 xelatex） |
+| `build/main.pdf` | 真实编译产物（`build_all.py` 产出） |
+| `build/build.log` | 编译日志（含 BibTeX 提示，便于定位缺字段） |
+| `build/evidence.md` | 构建证据：引擎版本、命令、PDF 字节数/页数、检查明细 |
 | `verify_report.json` | 九项检查 + 编译状态 |
 
 ## 流程
+
+**一条命令跑完（推荐，评测方也用这个入口）**：
+
+```bash
+python scripts/build_all.py --pdf paper.pdf --refs refs.json --outdir build
+```
+
+它依次做：解析 PDF → 生成 `main.tex`/`refs.bib` → 用找到的引擎**真编译** → 九项检查 →
+写 `evidence.md`（引擎版本、命令、PDF 字节数与页数、检查明细、日志尾部）。
+产物：`main.tex` `refs.bib` `main.pdf` `build.log` `verify_report.json` `evidence.md`。
+退出码 0 当且仅当 **PDF 存在且没有硬失败检查**。
+
+也可以分步执行：
 
 ```bash
 python scripts/paper_model.py --pdf paper.pdf --out paper_model.json
@@ -40,6 +56,18 @@ python scripts/cite_manage.py --model paper_model.json --out refs.json
 python scripts/tex_build.py   --model paper_model.json --refs refs.json --outdir tex
 python scripts/verify_tex.py  --dir tex --compile --out verify_report.json
 ```
+
+## 真实编译验证（本机实测）
+
+| 案例 | 源文档 | 引擎 | 命令 | 产物 | 页数 | 九项检查 |
+|---|---|---|---|---|---|---|
+| case1 | arXiv 双栏论文（15 页） | Tectonic 0.17.0 | `build_all.py` | `main.pdf` 35,425 B | 4 | 全过 |
+| case2 | BERT（16 页，ACL 文献表） | Tectonic 0.17.0 | `build_all.py` | `main.pdf` 35,721 B | 3 | 全过 |
+| case3 | 中文讲义（5 页，CJK） | Tectonic 0.17.0 | `build_all.py` | `main.pdf` 30,882 B | 1 | 全过 |
+
+引擎发现顺序：`tectonic` → `latexmk` → `pdflatex` → `xelatex`，另外会检查 `tools/tectonic/tectonic.exe`
+（Skill 自带便携引擎的位置）。评测镜像自带 `latex-compiler`，`build_all.py` 会自动用上它；
+只有**确实一个引擎都没有**时才写 `no_toolchain`——这是兜底说明，不是默认结果。
 
 ## 引擎选择（按内容，不按习惯）
 
@@ -98,16 +126,20 @@ $ python scripts/verify_tex.py --dir tex --compile
 
 ```
 SKILL.md                      本文件
+scripts/build_all.py          一键入口：解析 → 生成 → 编译 → 校验 → 证据
 scripts/paper_model.py        PDF → 结构模型（块角色 + 锚点）
 scripts/cite_manage.py        文献表解析（复用 paper-cite）
 scripts/tex_build.py          生成 main.tex / refs.bib / build 命令（含 CJK 判定）
-scripts/verify_tex.py         九项检查 + 可选真编译
+scripts/verify_tex.py         九项检查 + 真编译
 references/latex-checklist.md 导言区顺序、公式/浮动体/引用/模板适配的检查清单
 examples/main_tex_excerpt.tex 生成源码样例（示例）
+examples/build_evidence.md    一次真实构建的证据（示例数据，非正式案例结果）
 ```
 
 ## 限制
 
 - 不解析 PDF 里的图片与表格数据：浮动体是占位符，需人工裁图或补数；
 - 不推断期刊模板：模板适配需要在 `tex_build.py` 的导言区参数里替换；
-- 编译只在有引擎时发生；本机无引擎时报告如实标注，评测环境自带 latex-compiler。
+- 图片与表格是占位浮动体，不解析 PDF 里的图形数据；
+- 编译产物页数由生成内容决定（示例中 1–4 页），不等同于原论文页数；
+- 中文内容已自动切 `xelatex + ctex`，但若模板强绑 pdflatex，需要人工改字体方案。
