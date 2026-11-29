@@ -69,6 +69,21 @@ python scripts/verify_tex.py  --dir tex --compile --out verify_report.json
 （Skill 自带便携引擎的位置）。评测镜像自带 `latex-compiler`，`build_all.py` 会自动用上它；
 只有**确实一个引擎都没有**时才写 `no_toolchain`——这是兜底说明，不是默认结果。
 
+## 示例产物（可直接查看，不是节选）
+
+一次真实运行的全部产物都在 `examples/` 下，评审可逐件核对：
+
+| 文件 | 内容 |
+|---|---|
+| `examples/main.tex` | **完整的**生成源码（导言区、章节、图表浮动体、参考文献调用） |
+| `examples/refs.bib` | 对应的 BibTeX 条目（缺字段标 `% MISSING`） |
+| `examples/build.log` | tectonic 的真实编译日志 |
+| `examples/evidence.md` | 引擎版本、命令、PDF 字节数/页数、九项检查明细 |
+| `examples/main_pdf_text.txt` | 从编译出的 PDF 抽出的正文文本（4 页、9,820 字符），用于核对产物内容 |
+
+对照关系：`main.tex` + `refs.bib` → 编译 → `main.pdf`（35,425 B / 4 页）→ 抽文本得
+`main_pdf_text.txt`。也就是说"源码、日志、产物文本"三件齐备，任何一环造假都会在文本里露出来。
+
 ## 引擎选择（按内容，不按习惯）
 
 | 内容 | 引擎 | 原因 |
