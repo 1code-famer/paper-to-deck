@@ -66,24 +66,29 @@ Instead of performing a single attention function with dmodel-dimensional keys, 
 
 4To illustrate why the dot products get large, assume that the components of q and k are independent random variables with mean 0 and variance 1. Then their dot product, q · k = Pdk
 
-% source: p3 [p03-b001]
+% source: p3 [p03-b001] (cropped figure region)
 \begin{figure}[htbp]
   \centering
-  \fbox{\parbox{0.8\linewidth}{\centering FIGURE PLACEHOLDER\\ (crop from the PDF page and replace)}}
+  \includegraphics[width=0.78\linewidth]{figures/fig1.png}
   \caption{The Transformer - model architecture.}
   \label{fig:1}
 \end{figure}
 
-% source: p6 [p06-b001]
+% table built from numeric claims found verbatim in the source
 \begin{table}[htbp]
   \centering
-  \caption{Maximum path lengths, per-layer complexity and minimum number of sequential operations for different layer types. n is the sequence length, d is the representation dimension, k is the kernel size of c}
+  \caption{Reported values, quoted verbatim from the source text}
   \label{tab:1}
-  \begin{tabular}{lcc}
+  \begin{tabular}{llll}
     \toprule
-    Item & Value & Unit \\
+    Value & Unit & Page & Context (truncated) \\
     \midrule
-    (fill from the paper's table) & -- & -- \\
+    28.4 & BLEU & p.1 &  less time to train. Our model achieves 28.4 BLEU on the WMT \\
+    2 & BLEU & p.1 & t results, including ensembles, by over 2 BLEU. On the WMT 2 \\
+    3.5 & days & p.1 & t BLEU score of 41.8 after training for 3.5 days on eight GP \\
+    3.5 & days & p.7 &  models were trained for 300,000 steps (3.5 days). \\
+    2.0 & BLEU & p.8 & dels (including ensembles) by more than 2.0 BLEU, establishi \\
+    3.5 & days & p.8 & e bottom line of Table 3. Training took 3.5 days on 8 P100 G \\
     \bottomrule
   \end{tabular}
 \end{table}

@@ -116,23 +116,43 @@ linear projections to dk, dk and dv dimensions, respectively. On each of these p
 queries, keys and values we then perform the attention function in parallel, yielding dv-dimensional
 4To illustrate why the dot products get large, assume that the components of q and k are
 independent random variables with mean 0 and variance 1. Then their dot product, q · k = Pdk
-FIGURE PLACEHOLDER
-(crop from the PDF page and replace)
-Figure 1: The Transformer - model architecture.
-Table 1: Maximum path lengths, per-layer complexity and minimum number of sequential opera-
-tions for different layer types. n is the sequence length, d is the representation dimension, k is the
-kernel size of c
-Item
+Table 1: Reported values, quoted verbatim from the source text
 Value
 Unit
-(fill from the paper’s table)
-–
-–
-3
-===== page 4 =====
+Page
+Context (truncated)
+28.4
+BLEU
+p.1
+less time to train. Our model achieves 28.4 BLEU on the WMT
+2
+BLEU
+p.1
+t results, including ensembles, by over 2 BLEU. On the WMT 2
+3.5
+days
+p.1
+t BLEU score of 41.8 after training for 3.5 days on eight GP
+3.5
+days
+p.7
+models were trained for 300,000 steps (3.5 days).
+2.0
+BLEU
+p.8
+dels (including ensembles) by more than 2.0 BLEU, establishi
+3.5
+days
+p.8
+e bottom line of Table 3. Training took 3.5 days on 8 P100 G
 References
 [1] Sepp Hochreiter and 9(8):1735–1780 Jürgen Schmidhuber. Long short-term memory. Neu-
 ral computation.
+3
+===== page 4 =====
+Figure 1: The Transformer - model architecture.
+4
+===== page 5 =====
 [2] Jamie Ryan Kiros Jimmy Lei Ba and Geoffrey E Hinton. Layer normalization. arXiv preprint
 arXiv:1607.06450.
 [3] David Grangier Denis Yarats Jonas Gehring, Michael Auli and Yann N. Dauphin. Convolu
@@ -150,4 +170,4 @@ Kavukcuoglu. Neural machine translation in linear time. arXiv preprint arXiv:161
 recurrent nets: the diﬀiculty of learning long-term dependencies.
 [9] Łukasz Kaiser and (NIPS) Samy Bengio. Can active memory replace attention? In Advances in
 Neural Information Processing Systems.
-4
+5
