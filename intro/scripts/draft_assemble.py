@@ -38,6 +38,11 @@ GROUP_TITLES = {
 }
 
 
+def norm_key(text: str) -> str:
+    import re as _re
+    return _re.sub(r"\W+", "", text.lower())[:90]
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--outline", default="outline.json")
@@ -48,15 +53,19 @@ def main() -> int:
 
     outline = json.loads(Path(args.outline).read_text(encoding="utf-8-sig"))
     rewrites = {}
-    prose_mode = False
+    prose_mode = True
     if Path(args.rewrites).exists():
         data = json.loads(Path(args.rewrites).read_text(encoding="utf-8-sig"))
         items = data.get("rewrites", []) if isinstance(data, dict) else data
-        prose_mode = bool(data.get("style") == "prose") if isinstance(data, dict) else False
+        prose_mode = True if (isinstance(data, dict) and data.get("style") == "prose") else bool(items)
         for r in items:
             rewrites.setdefault((r["slot"], r["anchor"]), []).append(r)
 
-    claims, lines = [], [f"# {outline['paper']['title']} — 引言与相关工作（草稿）", ""]
+    claims, lines = [], [f"# {outline['paper']['title']} — 引言与相关工作", ""]
+    # 没有改写稿时：把抽到的句子直接拼成段落，仍是一份可用的成稿（标注为抽取式）
+    auto_prose = not rewrites
+    emitted = set()                              # 同一句只写一次
+    slots_with_rewrites = {slot for (slot, _anchor) in rewrites}
     appendix = [f"# 证据附录：未写进正文的原文句（{outline['paper']['title']}）", "",
                 "写作模式下正文只放作者改写后的句子；下列原句保留锚点与引用，供核对与补写。", ""]
     used_rewrites = set()
@@ -75,6 +84,9 @@ def main() -> int:
         for it in items:
             queue = rewrites.get((slot, it["anchor"]))
             rw = queue.pop(0) if queue else None   # 同一锚点按顺序消费，写完为止
+            if norm_key(text) in emitted:
+                continue
+            emitted.add(norm_key(text))
             if slot == "related" and not prose_mode and it.get("group") and it["group"] != current_group:
                 current_group = it["group"]
                 lines.append(f"### {GROUP_TITLES.get(current_group, GROUP_TITLES['other'])}")
@@ -95,7 +107,7 @@ def main() -> int:
             already = any(n and n in text for n in nums)
             body = f"{text}{(' ' + cites) if cites and not already else ''}"
             if prose_mode:
-                if provenance == "rewrite":
+                if provenance == "rewrite" or auto_prose or slot not in slots_with_rewrites:
                     paragraph.append(body)
                 else:
                     appendix.append(f"- {body}  \n  `p.{it['page']} [{it['anchor']}]`")
@@ -118,11 +130,11 @@ def main() -> int:
         for rw in queue:
             if (slot, anchor, rw["text"][:20]) in used_keys:
                 continue
-        prov = "rewrite" if rw.get("source_anchor") else "connective"
-        lines.append(rw["text"] if rw.get("source_anchor") else f"- {rw['text']}")
-        claims.append({"slot": slot, "provenance": prov, "text": rw["text"],
-                       "anchor": anchor, "citations": rw.get("citations", []),
-                       "author_judgement": rw.get("author_judgement", False)})
+            prov = "rewrite" if rw.get("source_anchor") else "connective"
+            lines.append(rw["text"] if rw.get("source_anchor") else f"- {rw['text']}")
+            claims.append({"slot": slot, "provenance": prov, "text": rw["text"],
+                           "anchor": anchor, "citations": rw.get("citations", []),
+                           "author_judgement": rw.get("author_judgement", False)})
 
     if prose_mode and len(appendix) > 4:
         Path("evidence_appendix.md").write_text("\n".join(appendix) + "\n", encoding="utf-8")

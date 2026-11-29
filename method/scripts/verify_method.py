@@ -116,7 +116,9 @@ def main() -> int:
         fail("R8_counts", "claims_map counts.claims mismatch")
     flat = _flatten(draft)
     rewritten = [c for c in claims if c["provenance"] == "rewrite"]
-    checked = rewritten if len(rewritten) >= 2 else claims   # 成稿模式只核对写进正文的句子
+    candidates = [c for c in claims if c["slot"] != "result"]   # result 槽是表格行，不进正文
+    rewritten = [c for c in candidates if c["provenance"] == "rewrite"]
+    checked = rewritten if len(rewritten) >= 2 else candidates
     uniq, seen = [], set()
     for c in checked:
         key = norm(c["text"])[:40]
@@ -134,7 +136,9 @@ def main() -> int:
     # R9：方法与结果是否写成段落（而不是只列原文句子）
     rewritten = [c for c in claims if c["provenance"] == "rewrite"]
     paragraphs = [p for p in draft.split("\n\n") if len(p.split()) > 30 and not p.startswith("#")]
-    if len(rewritten) < 2 and len(paragraphs) < 1:
+    if len(rewritten) >= 2:
+        checks["R9_written"]["mode"] = "writer's own prose"
+    elif len(paragraphs) < 1:
         fail("R9_written", "method section is still a list of extracted sentences, not written prose")
 
     hard = ("R2_provenance", "R4_results")

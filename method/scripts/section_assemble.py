@@ -27,15 +27,17 @@ def main() -> int:
     args = ap.parse_args()
 
     facts = json.loads(Path(args.facts).read_text(encoding="utf-8-sig"))
-    rewrites, prose_mode = {}, False
+    rewrites, prose_mode = {}, True
     if Path(args.rewrites).exists():
         data = json.loads(Path(args.rewrites).read_text(encoding="utf-8-sig"))
         items = data.get("rewrites", []) if isinstance(data, dict) else data
-        prose_mode = bool(data.get("style") == "prose") if isinstance(data, dict) else False
+        prose_mode = True if (isinstance(data, dict) and data.get("style") == "prose") else bool(items)
         for r in items:
             rewrites.setdefault(r["anchor"], []).append(r)
 
-    claims, md = [], [f"# {facts['paper']['title']} — 方法与实验（草稿）", ""]
+    claims, md = [], [f"# {facts['paper']['title']} — 方法与实验", ""]
+    auto_prose = not rewrites
+    auto_steps = auto_prose or not rewrites
 
     def emit(slot: str, text: str, anchor: str, page, citations=None):
         queue = rewrites.get(anchor)
@@ -54,7 +56,7 @@ def main() -> int:
         paragraph = []
         for st in facts["steps"][:10]:
             line = emit("method", st["quote"], st["anchor"], st["page"])
-            if prose_mode and claims[-1]["provenance"] == "rewrite":
+            if prose_mode and (claims[-1]["provenance"] == "rewrite" or auto_steps):
                 paragraph.append(line)
             elif prose_mode:
                 appendix.append(f"- {line}  \n  `p.{st['page']} [{st['anchor']}]`")

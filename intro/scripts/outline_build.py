@@ -25,7 +25,7 @@ import re
 from pathlib import Path
 
 JUNK_RE = re.compile(
-    r"^[†‡\*\u2020\u2021]|work performed while|we thank|grateful|acknowledg|"
+    r"^[†‡\*\u2020\u2021\u2217]|equal contribution|work performed while|we thank|grateful|acknowledg|"
     r"^\d+\s|this work was supported|conference on neural|proceedings of|"
     r"^\d{1,2}(st|nd|rd|th)\b|designed and implemented|proposed replacing", re.I)
 GAP_CUES = ("however", "but ", "fail", "remain", "lack", "limitation", "do not", "does not",
@@ -81,7 +81,8 @@ def main() -> int:
                     continue          # 致谢、脚注、编号列表不进引言
                 bbox = b.get("bbox") or []
                 page_h = b.get("page_height") or 0
-                if b["page"] == 1 and len(bbox) == 4 and page_h and bbox[1] > 0.80 * page_h:
+                if (b["page"] == 1 and len(bbox) == 4 and page_h and bbox[1] > 0.70 * page_h
+                        and len(b["text"]) < 220):
                     continue          # 首页底部 20%：作者贡献脚注、会议行
                 out.append(b)
         return out
